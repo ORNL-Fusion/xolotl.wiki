@@ -16,8 +16,6 @@ Click the "Browse Pages" button at the left to view all of our pages. Here are s
 The wiki uses Markdown syntax.
 
 
-[[project_admins]]
-
 ----- Status Meetings -----
 --------
 
@@ -73,4 +71,4 @@ The wiki uses Markdown syntax.
 [November 2017 Morning Status Meetings]
 [December 2017 Morning Status Meetings]
 [January 2018 Morning Status Meetings]
-[February 2018 Morning Status Meetings]
+"February 2018 Morning Status Meetings":https://github.com/ORNL-Fusion/xolotl/wiki/February-2018-Morning-Status-Meetings/
