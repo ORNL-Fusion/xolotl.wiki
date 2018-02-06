@@ -5,7 +5,7 @@ Xolotl is an open-source, high performance plasma-surface interactions simulator
 
 Here are some of the pages that may be of interest to you:
 
-[Build Configuration](https://github.com/ORNL-Fusion/xolotl/wiki/Build-Configuration)
+[Build Configuration](https://github.com/ORNL-Fusion/xolotl/wiki/Build-Configuration)\
 [Preprocessor](https://github.com/ORNL-Fusion/xolotl/wiki/Preprocessor)
 
 The wiki uses Markdown syntax.
