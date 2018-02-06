@@ -1,0 +1,80 @@
+To solve the ADR equations Xolotl uses [PETSc](http://www.mcs.anl.gov/petsc/) (the Portable, Extensible Toolkit for Scientific Computation), and PETSc can be told what to do through PETSc options. The list of these options can be very long but here are gathered the ones that we consider important for Xolotl use. The [Preprocessor] generates default ones, but you can easily modify them by running the preprocessor with the --petscArg option followed by the PETSc options you want to use.
+
+Native PETSc Options
+--------------------
+
+**-ts_final_time:** sets the final time in second of the simulation. PETSc will stop the simulation once it reaches this value, this means that most of the time the real final time will be bigger than this value.
+
+**-ts_dt:** sets the value of the initial time step in second. The PETSc time-stepper method used in Xolotl is an adaptive one, which means that the length of the time step will change from a time step to another. This length is computed by PETSc and depends on the stiffness of the problem at a given time.
+
+**-ts_adapt_dt_max:** sets the maximum value for the time step in second. The default value is 10 s.
+
+**-ts_adapt_wnormtype INFINITY:** switches the type of norm used to determine the size of the adaptive time step to infinite instead of the default norm two.
+
+**-ts_max_steps:** sets the maximum number of time step that PETSc can use. The solving of the ADR equations is stopped when PETSc reaches first either the final time or the maximum number of time steps.
+
+**-ts_monitor:** will make PETSc print information about the time-stepper, that is the absolute time and the length of the following step for each time step.
+
+**-snes_monitor** and **-ksp_monitor:** will make PETSc print information about the non-linear equation solver and the Krylov subspace method. It can help monitor the convergence of the solver.
+
+**-snes_type test -snes_test_display:** will make PETSc print the Jacobians used to solve. These options have to be used carefully and are more for developper purpose.
+
+**Preconditioner options:** in the 1D case it is recommended to use **-pc_type fieldsplit -fieldsplit_0_pc_type sor -fieldsplit_1_pc_type redundant**, whereas **-pc_type fieldsplit -fieldsplit_0_pc_type sor -fieldsplit_1_pc_type gamg -fieldsplit_1_ksp_type gmres -ksp_type fgmres** is recommended in 2D/3D. The difference resides in the structure of the matrix to solve: in 1D it is banded but it is not the case anymore in 2D/3D.
+**Note:** If you are running a problem on a large 1D grid and on many cores it could be beneficial to use the 2D preconditioner options: even if the solver will take more time to run it scales well in memory, which is not the case at all for the 1D options.
+
+**Preconditioner options (bis):** if the gamg preconditioner is used and the "Have un-symmetric graph (apparently)." PETSc error appears, add **-fieldsplit_1_pc_gamg_threshold -1.0** to the list of PETSc option instead of what the PETSc comment suggest. It should solve your problem.
+
+
+Xolotl Specific Options
+-----------------------
+
+Additionally to the previous options, some are specific to Xolotl use. They will make PETSc set monitors that are defined in xolotlSolver/monitor/. To use these options you simply have to add them to the list of PETSc options. For the plotting ones, EAVL and MESA need to be installed and the visualization handler needs to be set to std (see [Preprocessor]). Different options are available for 1D, 2D, and 3D. Here are their descriptions.
+
+1D case
+-------
+
+**-start_stop:** will create a HDF5 file storing the network and the cluster concentrations at each time step. If a number b is following the option, the concentrations will be written only every b time steps.
+
+**-helium_retention:** will compute and print the helium retention in the material at each time step.
+
+**-xenon_retention:** will compute and print the xenon retention in the material at each time step.
+
+**-plot_1d:** will represent at each timestep the size distribution of xenon clusters on the middle of the grid. 
+    
+**-plot_series:** will represent at each time step the concentration of the first 18 clusters in the network, with a different color for each of them.
+
+**-plot_2d:** will represent the concentration of all the He and HeV cluster in the network, at each depth and each timestep. One has to be careful when using this option because it can quickly create a huge number of files.
+
+**-plot_perf:** will represent the time given by the solver timer for each core. For this to work, one needs to run in parallel and have the performance handler set to std (see [Preprocessor]).
+
+**-max_cluster_conc:** will monitor when the biggest HeV cluster present in the network reaches a concentration of 1.0e-16 and prints the information when it happens.
+
+**-helium_cumul:** will compute the cumulative fraction of helium at each time step as a function of depth. 
+
+**-helium_conc:** will compute the concentration of helium at each time step as a function of depth. 
+
+**-mean_size:** will compute average size of helium clusters at each time step as a function of depth. 
+
+2D case
+-------
+
+**-start_stop:** same as in 1D.
+
+**-helium_retention:** same as in 1D.
+
+**-plot_perf:** same as in 1D.
+
+**-plot_2d:** will represent the concentration of a specific cluster at each time step as a function of the depth and y direction.
+
+3D case
+-------
+
+**-start_stop:** same as in 1D.
+
+**-helium_retention:** same as in 1D.
+
+**-plot_perf:** same as in 1D.
+
+**-plot_2d_xy:** will represent the concentration of a specific cluster at each time step as a function of the depth and y direction, integrated over the z direction.
+
+**-plot_2d_xz:** will represent the concentration of a specific cluster at each time step as a function of the depth and z direction, integrated over the y direction.
