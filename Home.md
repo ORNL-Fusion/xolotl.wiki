@@ -10,6 +10,7 @@ Here are some of the pages that may be of interest to you:
 [Preprocessor](https://github.com/ORNL-Fusion/xolotl/wiki/Preprocessor)\
 [Parameter File](https://github.com/ORNL-Fusion/xolotl/wiki/Parameter-File)\
 [PETSc Options](https://github.com/ORNL-Fusion/xolotl/wiki/PETSc-Options)\
+[Benchmark Problems](https://github.com/ORNL-Fusion/xolotl/wiki/Benchmark-Problems)\
 [Guidelines](https://github.com/ORNL-Fusion/xolotl/wiki/Guidelines)
 
 The wiki uses Markdown syntax.
