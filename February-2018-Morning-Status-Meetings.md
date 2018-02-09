@@ -19,3 +19,8 @@ Sophie - Migrating some of the Wiki to gitHub. Learning about pull requests.
 --------
 
 Sophie - Adding Fe tests in the iron branch and updating the preprocessor.
+
+20180209
+--------
+
+Sophie - Writing to the PETSc team about time collapse. Looking at new mailing list.
