@@ -24,3 +24,8 @@ Sophie - Adding Fe tests in the iron branch and updating the preprocessor.
 --------
 
 Sophie - Writing to the PETSc team about time collapse. Looking at new mailing list.
+
+20180212
+--------
+
+Sophie - Running more bursting simulations. Continuing to implement the bursting as a PETSc TSEvent.
