@@ -29,3 +29,8 @@ Sophie - Writing to the PETSc team about time collapse. Looking at new mailing l
 --------
 
 Sophie - Running more bursting simulations. Continuing to implement the bursting as a PETSc TSEvent.
+
+20180213
+--------
+
+Sophie - Updating the build configuration wiki and setting up mailing lists.
