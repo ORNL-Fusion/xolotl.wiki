@@ -34,3 +34,8 @@ Sophie - Running more bursting simulations. Continuing to implement the bursting
 --------
 
 Sophie - Updating the build configuration wiki and setting up mailing lists.
+
+20180214
+--------
+
+Sophie - Transferring the bursting to TSEvent in 2D and 3D, as well as the moving surface.
