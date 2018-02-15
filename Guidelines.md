@@ -1,11 +1,21 @@
 This page presents different guidelines that Xolotl developers should follow. This is still under development.
 
+* [Contributing](#contributing)
 * [Deployment and Testing](#deployment-and-testing)
 * [Code Style](#code-style)
 * [Pointers](#pointers)
 * [Documentation](#documentation)
 * [Git](#git)
 * [Problem or Question](#problem-or-question)
+
+Contributing
+-----
+
+You don't need to have write access to contribute to the development of Xolotl, but you need a Git account. We have decided that people that want to contribute but are not part of the core developers should use [pull requests](https://help.github.com/articles/about-pull-requests/). The process is the following:
+* fork the repository from the main code page, there is an icon located in the top right corner
+* clone your own forked repository and apply the changes you want using git add, git commit, git push, etc.
+* when you are ready to merge your changes with the main repository, create a pull request 
+* the request will be reviewed and accepted/commented 
 
 Deployment and Testing
 -----
