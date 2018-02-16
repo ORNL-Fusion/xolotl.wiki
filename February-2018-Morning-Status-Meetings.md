@@ -39,3 +39,8 @@ Sophie - Updating the build configuration wiki and setting up mailing lists.
 --------
 
 Sophie - Transferring the bursting to TSEvent in 2D and 3D, as well as the moving surface.
+
+20180216
+--------
+
+Sophie - Merging the iron branch and master together.
