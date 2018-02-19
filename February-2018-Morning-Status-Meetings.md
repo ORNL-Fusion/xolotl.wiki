@@ -44,3 +44,8 @@ Sophie - Transferring the bursting to TSEvent in 2D and 3D, as well as the movin
 --------
 
 Sophie - Merging the iron branch and master together.
+
+20180219
+--------
+
+Sophie - Figuring out the differences in the PSI network between the iron branch and master.
