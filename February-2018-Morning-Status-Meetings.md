@@ -49,3 +49,8 @@ Sophie - Merging the iron branch and master together.
 --------
 
 Sophie - Figuring out the differences in the PSI network between the iron branch and master.
+
+20180220
+--------
+
+Sophie - Continuing to figure out the differences in the PSI network between the iron branch and master. Gathering data from the bursting runs.
