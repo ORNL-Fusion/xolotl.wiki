@@ -54,3 +54,8 @@ Sophie - Figuring out the differences in the PSI network between the iron branch
 --------
 
 Sophie - Continuing to figure out the differences in the PSI network between the iron branch and master. Gathering data from the bursting runs.
+
+20180221
+--------
+
+Sophie - Adding the iron parameter file to the benchmarks. Starting to work on merging the hydrogen branch with master.
