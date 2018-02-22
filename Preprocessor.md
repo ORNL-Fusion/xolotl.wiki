@@ -94,10 +94,10 @@ Run the Preprocessor JUnit tests
 
 In order to run the JUnit tests, the variables JUNIT_JAR and HAMCREST_JAR need to be set to point to the locations of the junit.jar and org.hamcrest.core_version.jar, respectively. This can be done by adding the following lines in either ~/.bashrc or ~/.bash_profile:
 
-> JUNIT_JAR=/home/user/eclipse/plugins/org.junit_version/junit.jar
+> JUNIT_JAR=/home/user/eclipse/plugins/org.junit_version/junit.jar \
   export JUNIT_JAR
 
-> HAMCREST_JAR=/home/user/eclipse/plugins/org.hamcrest.core_version.jar
+> HAMCREST_JAR=/home/user/eclipse/plugins/org.hamcrest.core_version.jar \
   export HAMCREST_JAR
 
 **Note** that if these variables are NOT set then the Preprocessor's JUnit tests will not be built, hence you will not be able to run the tests.
