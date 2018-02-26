@@ -64,3 +64,8 @@ Sophie - Adding the iron parameter file to the benchmarks. Starting to work on m
 --------
 
 Sophie - Continuing to work on merging the hydrogen branch with master.
+
+20180226
+--------
+
+Sophie - Finishing to work on merging the hydrogen branch with master and writing documentation for it.
