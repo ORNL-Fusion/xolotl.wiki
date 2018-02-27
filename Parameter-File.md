@@ -5,9 +5,10 @@ This page provides a description of the different key words/lines used in the in
 **boundary:** Boundary conditions at the surface followed by in the bulk: 1 for free surface and 0 for reflective boundary.\
 **regularGrid:** If the user wants to use a regular grid in the x direction or not, "yes" or "no".\
 **voidPortion:** The portion of the grid (in %) that won't be material at the start of the simulation. It is room for the surface to grow.\
-**netParam:** Three intergers are needed: the size of the largest He or Xe cluster in the network, the size of the largest vacancy, the size of the largest interstitial. Can be followed by "true" if the [phase-cut](http://scitation.aip.org/content/aip/journal/apl/102/1/10.1063/1.4773876) option is wanted.\
+**netParam:** Five integers are needed: the size of the largest He or Xe cluster in the network, largest D cluster, largest T cluster, the size of the largest vacancy, the size of the largest interstitial. Can be followed by "true" if the [phase-cut](http://scitation.aip.org/content/aip/journal/apl/102/1/10.1063/1.4773876) option is wanted.\
 **networkFile:** The name of the HDF5 file containing the network and the grid information. If this is used, "grid" and "netParam" are not needed anymore.\
 **process:** List of physical processes for the simulation (reaction, diff, advec, modifiedTM, movingSurface, bursting, attenuation). \
+**burstingDepth:** The depth (in nm) after which there is an exponential decrease in the probability of bursting (10.0 nm if nothing is specified).\
 **material:** The material used. The available options are {W100, W110, W111,  W211, TRIDYN, Fuel}, where W is for tungsten and the numbers correspond to the surface orientation. The five first ones are for the PSI case (irradiated by He ions at 200 eV) and the last one for the NE case (irradiated by Xe).\
 **grouping:** The grouping parameters: the first integer is the size at which the grouping starts (HeV clusters in the PSI case, Xe in the NE case), the second is the first width of the groups (He for PSI, Xe for NE), and the third one in the second width of the groups (V for PSI).\
 **startTemp:** The temperature (in Kelvin) will be the constant. Its default value is 1000. If a second value is given this value will be used for a temperature gradient.\
@@ -17,6 +18,22 @@ This page provides a description of the different key words/lines used in the in
 **grain:** List of arguments for the grain boundaries. For instance Y 3.0 means that there will a GB in the Y direction at 3.0 nm.\
 **perfHandler:** Which set of performance handlers to use (std, dummy, os, papi).\
 **vizHandler:** Which set of visualization handlers to use (std, dummy).\
-**petscArgs:** The string of options needed by PETSc. See [PETSc Options].
+**petscArgs:** The string of options needed by PETSc. See [PETSc Options](https://github.com/ORNL-Fusion/xolotl/wiki/petsc-options).
 
 "#" can be used in the parameter text file to comment a line.
+
+Grid Spacing
+--------
+
+When a non-regular grid is used, here is how the spacing is defined in the depth direction:
+- above the surface: 0.1 nm
+- d < 2.5 nm: 0.1 nm
+- 2.5 nm < d < 5.0 nm: 0.25 nm
+- 5.0 nm < d < 7.5 nm: 0.5 nm
+- 7.5 nm < d < 50.5 nm: 1.0 nm
+- 50.5 nm < d < 100.5 nm: 2.0 nm
+- 100.5 nm < d < 150.5 nm: 5.0 nm 
+- 150.5 nm < d < 300.5 nm: 10.0 nm
+- 300.5 nm < d < 500.5 nm: 20.0 nm
+- 500.5 nm < d < 1000.5 nm: 50.0 nm
+- 1000.5 nm < d: 100.0 nm
