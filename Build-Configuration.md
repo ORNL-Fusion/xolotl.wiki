@@ -138,20 +138,20 @@ HDF5
 
 [HDF5](https://support.hdfgroup.org/HDF5/release/obtainsrc518.html#conf) is required for I/O in Xolotl and its dependencies. Use the following commands:
 
->./configure --prefix=/opt/hdf5 --enable-parallel 
-make
-make check
-make install
-make check-install
+>./configure --prefix=/opt/hdf5 --enable-parallel \
+make \
+make check \
+make install \
+make check-install 
 
 Your path needs to be updated to point to the new HDF5 install, which can be done by adding the following lines in either ~/.bashrc or ~/.bash_profile:
 
->PATH=/opt/hdf5/bin:$PATH
+>PATH=/opt/hdf5/bin:$PATH \
 export PATH
 
 Your library path also needs to be updated in the same file:
 
->LD_LIBRARY_PATH=/opt/hdf5/lib:$LD_LIBRARY_PATH
+>LD_LIBRARY_PATH=/opt/hdf5/lib:$LD_LIBRARY_PATH \
 export LD_LIBRARY_PATH
 
 Performance Libraries
@@ -167,15 +167,15 @@ PAPI
 
 The general installation instructions are as follows (configure and make files are in the src directory):
 
-> ./configure
-  make
-  make test 
-  make fulltest (optional step to run all tests)
+> ./configure \
+  make \
+  make test \ 
+  make fulltest (optional step to run all tests) \
   make install-all
 
 Your path may need to be updated to set the variable PAPI_PREFIX to point to the root installation of the PAPI library and include files, which can be done by adding the following lines in either ~/.bashrc or ~/.bash_profile:
 
-> PAPI_PREFIX=/usr/local
+> PAPI_PREFIX=/usr/local \
 export PAPI_PREFIX
 
 Note that versions other than PAPI 5.3.0 have been known to cause problems, so it is advised to use this version.
@@ -211,13 +211,13 @@ Mesa
 
 Mesa is an open-source implementation of the OpenGL specification - a system for rendering interactive 3D graphics. A light version of Mesa-7.5.2 is available [here](https://sourceforge.net/p/xolotl-psi/code/HEAD/tree/trunk/deps/mesa/MesaLib-7.5.2-OSMesa.tar.bz2). Once downloaded, you just have to untar and make it in the repository where you want it (for instance /opt)
 
-> tar -xf MesaLib-7.5.2-OSMesa.tar.bz2
-cd Mesa-7.5.2
+> tar -xf MesaLib-7.5.2-OSMesa.tar.bz2 \
+cd Mesa-7.5.2 \
 make
 
 After that you simply have to add MESA_PREFIX to your ~/.bashrc or ~/.bash_profile
 
-> MESA_PREFIX=/opt/Mesa-7.5.2
+> MESA_PREFIX=/opt/Mesa-7.5.2 \
 export MESA_PREFIX
 
 EAVL
@@ -225,19 +225,19 @@ EAVL
 
 [EAVL](http://ft.ornl.gov/eavl/) is the Extreme-scale Analysis and Visualization Library. If you have [Git](http://git-scm.com/) you simply have to
 
-> cd /opt
-git clone https://github.com/jsmeredith/EAVL EAVL
+> cd /opt \
+git clone https://github.com/jsmeredith/EAVL EAVL \
 cd EAVL
 
 (note: an update this week to EAVL has yet to be reflected in Xolotl's code; this will happen shortly, but in the meantime, after cloning the repository, please revert to an older version with: `git checkout 263414fc4aa416e2376c1af9150c6934146644eb`)
 
->./configure
-make
+>./configure \
+make \
 make check
 
 to install it and then add EAVL_PREFIX to your ~/.bashrc or ~/.bash_profile (if the repository was cloned to your /opt directory)
 
-> EAVL_PREFIX=/opt/EAVL
+> EAVL_PREFIX=/opt/EAVL \
 export EAVL_PREFIX
 
 Running Xolotl
