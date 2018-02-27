@@ -69,3 +69,8 @@ Sophie - Continuing to work on merging the hydrogen branch with master.
 --------
 
 Sophie - Finishing to work on merging the hydrogen branch with master and writing documentation for it.
+
+20180227
+--------
+
+Sophie - Testing the hydrogen branch. Meeting about UQ for PSI2.
