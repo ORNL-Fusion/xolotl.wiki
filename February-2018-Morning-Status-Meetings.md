@@ -74,3 +74,8 @@ Sophie - Finishing to work on merging the hydrogen branch with master and writin
 --------
 
 Sophie - Testing the hydrogen branch. Meeting about UQ for PSI2.
+
+20180228
+--------
+
+Sophie - Running bursting simulations with different tolerances to see if we can get to larger time steps. Testing  TSevent with norm 2.
