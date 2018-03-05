@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Changing the saving of the concentrations in HDF5 so that it is faster when a lot of cores are used. Checking if there could be locks in the monitors.
+
+20180305
+--------
+
+Sophie - Gathering data from bubble bursting as well as parameters for potential UQ study.
