@@ -9,3 +9,8 @@ Sophie - Changing the saving of the concentrations in HDF5 so that it is faster 
 --------
 
 Sophie - Gathering data from bubble bursting as well as parameters for potential UQ study.
+
+20180306
+--------
+
+Sophie - Defining the different parameters in Xolotl for UQ.
