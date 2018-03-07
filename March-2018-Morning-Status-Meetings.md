@@ -14,3 +14,8 @@ Sophie - Gathering data from bubble bursting as well as parameters for potential
 --------
 
 Sophie - Defining the different parameters in Xolotl for UQ.
+
+20180307
+--------
+
+Sophie - Updating the bubble bursting paper.
