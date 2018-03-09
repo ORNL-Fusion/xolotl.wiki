@@ -19,3 +19,8 @@ Sophie - Defining the different parameters in Xolotl for UQ.
 --------
 
 Sophie - Updating the bubble bursting paper.
+
+20180309
+--------
+
+Sophie - Trying to understand why Xolotl hangs with openMPI-DVM. Working on the code coupling UQ document.
