@@ -24,3 +24,8 @@ Sophie - Updating the bubble bursting paper.
 --------
 
 Sophie - Trying to understand why Xolotl hangs with openMPI-DVM. Working on the code coupling UQ document.
+
+20180312
+--------
+
+Sophie - Continuing to run bursting simulations. Looking for a solution for Xolotl hanging.
