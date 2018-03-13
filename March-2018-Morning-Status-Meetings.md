@@ -29,3 +29,8 @@ Sophie - Trying to understand why Xolotl hangs with openMPI-DVM. Working on the 
 --------
 
 Sophie - Continuing to run bursting simulations. Looking for a solution for Xolotl hanging.
+
+20180313
+--------
+
+Sophie - Updating the monitor saving all the concentrations at each time step. Plotting bursting data for the paper. 
