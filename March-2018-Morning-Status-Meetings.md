@@ -34,3 +34,8 @@ Sophie - Continuing to run bursting simulations. Looking for a solution for Xolo
 --------
 
 Sophie - Updating the monitor saving all the concentrations at each time step. Plotting bursting data for the paper. 
+
+20180314
+--------
+
+Sophie - Finishing the python script to read from the HDF5 restart file. Starting to estimate the types of uncertainty in Xolotl.
