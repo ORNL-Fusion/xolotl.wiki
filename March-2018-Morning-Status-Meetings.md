@@ -39,3 +39,8 @@ Sophie - Updating the monitor saving all the concentrations at each time step. P
 --------
 
 Sophie - Finishing the python script to read from the HDF5 restart file. Starting to estimate the types of uncertainty in Xolotl.
+
+20180316
+--------
+
+Sophie - Generalizing the grouping methods in PSI to get ready for He-D-T-V grouping.
