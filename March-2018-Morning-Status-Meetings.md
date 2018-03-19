@@ -44,3 +44,8 @@ Sophie - Finishing the python script to read from the HDF5 restart file. Startin
 --------
 
 Sophie - Generalizing the grouping methods in PSI to get ready for He-D-T-V grouping.
+
+20180319
+--------
+
+Sophie - Updating the figures for the bursting paper. 
