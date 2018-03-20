@@ -49,3 +49,8 @@ Sophie - Generalizing the grouping methods in PSI to get ready for He-D-T-V grou
 --------
 
 Sophie - Updating the figures for the bursting paper. 
+
+20180320
+--------
+
+Sophie - Starting to extend the grouping to hydrogen.
