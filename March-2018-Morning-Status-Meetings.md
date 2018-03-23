@@ -59,3 +59,8 @@ Sophie - Starting to extend the grouping to hydrogen.
 --------
 
 Sophie - Profile the memory usage of Xolotl as a function of network size with He-D.
+
+20180323
+--------
+
+Sophie - Continuing to extend the grouping to hydrogen.
