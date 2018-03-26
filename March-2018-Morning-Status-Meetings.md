@@ -64,3 +64,8 @@ Sophie - Profile the memory usage of Xolotl as a function of network size with H
 --------
 
 Sophie - Continuing to extend the grouping to hydrogen.
+
+20180326
+--------
+
+Sophie - Updating the bubble bursting figures. Working on UQ parameters list.
