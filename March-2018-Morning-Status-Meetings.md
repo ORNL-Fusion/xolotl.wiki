@@ -69,3 +69,8 @@ Sophie - Continuing to extend the grouping to hydrogen.
 --------
 
 Sophie - Updating the bubble bursting figures. Working on UQ parameters list.
+
+20180327
+--------
+
+Sophie - Working on the quarterly milestone. Continuing on the grouping of He-H.
