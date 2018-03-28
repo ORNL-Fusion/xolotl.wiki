@@ -74,3 +74,8 @@ Sophie - Updating the bubble bursting figures. Working on UQ parameters list.
 --------
 
 Sophie - Working on the quarterly milestone. Continuing on the grouping of He-H.
+
+20180328
+--------
+
+Sophie - Working on the analysis in the quarterly milestone. Finding out why large network cause segfault in He-H grouping.
