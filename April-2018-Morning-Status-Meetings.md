@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Writing an abstract for COSIRES and continuing on the UQ parameter document. Running bursting simulations.
+
+20180403
+--------
+
+Sophie - Looking at the results with D only. Figuring out why the grouping with D doesn't give the same results as no grouping.
