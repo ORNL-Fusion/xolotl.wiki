@@ -9,3 +9,8 @@ Sophie - Writing an abstract for COSIRES and continuing on the UQ parameter docu
 --------
 
 Sophie - Looking at the results with D only. Figuring out why the grouping with D doesn't give the same results as no grouping.
+
+20180404
+--------
+
+Sophie - Working on the bursting with D grouping. Adding the F-Tridyn information to the UQ parameter document.
