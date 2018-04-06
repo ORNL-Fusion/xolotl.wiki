@@ -14,3 +14,8 @@ Sophie - Looking at the results with D only. Figuring out why the grouping with 
 --------
 
 Sophie - Working on the bursting with D grouping. Adding the F-Tridyn information to the UQ parameter document.
+
+20180406
+--------
+
+Sophie - Finishing the first draft of the UQ parameter document.
