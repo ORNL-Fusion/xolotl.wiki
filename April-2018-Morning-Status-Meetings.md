@@ -19,3 +19,8 @@ Sophie - Working on the bursting with D grouping. Adding the F-Tridyn informatio
 --------
 
 Sophie - Finishing the first draft of the UQ parameter document.
+
+20180409
+--------
+
+Sophie - Continuing the bursting simulations and setting ranges on UQ parameters.
