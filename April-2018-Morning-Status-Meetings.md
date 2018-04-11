@@ -24,3 +24,8 @@ Sophie - Finishing the first draft of the UQ parameter document.
 --------
 
 Sophie - Continuing the bursting simulations and setting ranges on UQ parameters.
+
+20180411
+--------
+
+Sophie - Analyzing the bubble bursting results and working on the bursting paper.
