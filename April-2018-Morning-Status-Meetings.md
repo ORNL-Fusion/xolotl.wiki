@@ -29,3 +29,8 @@ Sophie - Continuing the bursting simulations and setting ranges on UQ parameters
 --------
 
 Sophie - Analyzing the bubble bursting results and working on the bursting paper.
+
+20180412
+--------
+
+Sophie - Continuing on the bursting paper. Updating the script to read the HDF5 file with grouping of HeDV.
