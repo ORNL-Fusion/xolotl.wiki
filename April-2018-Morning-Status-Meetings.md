@@ -34,3 +34,8 @@ Sophie - Analyzing the bubble bursting results and working on the bursting paper
 --------
 
 Sophie - Continuing on the bursting paper. Updating the script to read the HDF5 file with grouping of HeDV.
+
+20180413
+--------
+
+Sophie - Updating the script to read the HDF5 file with grouping of HeV up to 250V.
