@@ -39,3 +39,8 @@ Sophie - Continuing on the bursting paper. Updating the script to read the HDF5 
 --------
 
 Sophie - Updating the script to read the HDF5 file with grouping of HeV up to 250V.
+
+20180418
+--------
+
+Sophie - Looking at the issue after 5s of running with He-D in IPS.
