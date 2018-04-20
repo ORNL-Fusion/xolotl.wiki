@@ -44,3 +44,8 @@ Sophie - Updating the script to read the HDF5 file with grouping of HeV up to 25
 --------
 
 Sophie - Looking at the issue after 5s of running with He-D in IPS.
+
+20180420
+--------
+
+Sophie - Continuing to look at why there were negative concentrations in He-D in IPS.
