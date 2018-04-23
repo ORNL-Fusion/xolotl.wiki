@@ -49,3 +49,8 @@ Sophie - Looking at the issue after 5s of running with He-D in IPS.
 --------
 
 Sophie - Continuing to look at why there were negative concentrations in He-D in IPS.
+
+20180423
+--------
+
+Sophie - Continuing to look at why there were negative concentrations in He-D in IPS, updating the bursting data for the paper.
