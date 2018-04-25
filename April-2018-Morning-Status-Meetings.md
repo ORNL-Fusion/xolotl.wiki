@@ -59,3 +59,8 @@ Sophie - Continuing to look at why there were negative concentrations in He-D in
 --------
 
 Sophie - Testing the computation of the flux of impurities going in the bulk in 1D. Running bursting tests without bursting for e, f, g.
+
+20180425
+--------
+
+Sophie - Running more tests to recreate the negative concentrations in IPS. Working on the bursting paper.
