@@ -64,3 +64,8 @@ Sophie - Testing the computation of the flux of impurities going in the bulk in 
 --------
 
 Sophie - Running more tests to recreate the negative concentrations in IPS. Working on the bursting paper.
+
+20180427
+--------
+
+Sophie - Starting to implement templates in PSIClusters and SuperClusters to switch the dimension of the grouping.
