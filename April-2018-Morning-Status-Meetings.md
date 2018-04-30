@@ -69,3 +69,8 @@ Sophie - Running more tests to recreate the negative concentrations in IPS. Work
 --------
 
 Sophie - Starting to implement templates in PSIClusters and SuperClusters to switch the dimension of the grouping.
+
+20180430
+--------
+
+Sophie - Investigating the negative concentrations in He-D grouping. Continuing to optimize it in the psi-grouping branch.
