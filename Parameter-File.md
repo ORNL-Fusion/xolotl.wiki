@@ -36,4 +36,7 @@ When a non-regular grid is used, here is how the spacing is defined in the depth
 - 150.5 nm < d < 300.5 nm: 10.0 nm
 - 300.5 nm < d < 500.5 nm: 20.0 nm
 - 500.5 nm < d < 1000.5 nm: 50.0 nm
-- 1000.5 nm < d: 100.0 nm
+- 1000.5 nm < d < 5000.5 nm: 100.0 nm
+- 5000.5 nm < d < 10000.5 nm: 200.0 nm
+- 10000.5 nm < d < 20000.5 nm: 500.0 nm
+- 20000.5 nm < d: 1.0 um
