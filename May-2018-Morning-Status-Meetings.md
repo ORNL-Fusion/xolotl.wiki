@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continuing to optimize the He-D grouping.
+
+20180502
+--------
+
+Sophie - Finishing the revisions of the bursting paper. Adding tests to grouping classes.
