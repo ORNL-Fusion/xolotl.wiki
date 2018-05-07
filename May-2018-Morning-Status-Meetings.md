@@ -9,3 +9,8 @@ Sophie - Continuing to optimize the He-D grouping.
 --------
 
 Sophie - Finishing the revisions of the bursting paper. Adding tests to grouping classes.
+
+20180507
+--------
+
+Sophie - Profiling in memory the optimized He-D grouping. Analyzing depth profiles for medium initial vacancy concentration.
