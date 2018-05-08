@@ -14,3 +14,8 @@ Sophie - Finishing the revisions of the bursting paper. Adding tests to grouping
 --------
 
 Sophie - Profiling in memory the optimized He-D grouping. Analyzing depth profiles for medium initial vacancy concentration.
+
+20180508
+--------
+
+Sophie - Working on the bursting paper and on the diffusion UQ parameters.
