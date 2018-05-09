@@ -19,3 +19,8 @@ Sophie - Profiling in memory the optimized He-D grouping. Analyzing depth profil
 --------
 
 Sophie - Working on the bursting paper and on the diffusion UQ parameters.
+
+20180509
+--------
+
+Sophie - Testing the surface growth with 2D bursting. Merging master-pcr into master.
