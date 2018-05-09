@@ -62,7 +62,7 @@ Boost (for tests)
 
 Xolotl uses [Boost](http://www.boost.org) for unit tests. If you don't want to run the tests, then you don't need Boost. However, if you do want to run the tests you should have the latest version of Boost installed for your system. You can get Boost from your package manager or build it from scratch by downloading the latest. Use the following commands in the Boost directory:
 
->./bootstrap.sh --show-libraries
+>./bootstrap.sh --show-libraries \
 ./b2 install --prefix=/opt/boost --with-test
 
 This will only install the parts of Boost required for testing.
@@ -82,18 +82,18 @@ MPICH 3
 
 [MPICH 3.0](http://www.mpich.org) or higher is required for Xolotl and its dependencies. Use the following commands:
 
->./configure --prefix=/opt/mpich --enable-shared=yes 
-make 
+>./configure --prefix=/opt/mpich --enable-shared=yes \
+make \
 make install 
 
 Your path needs to be updated to point to the new MPICH3 install, which can be done by adding the following lines in either ~/.bashrc or ~/.bash_profile:
 
->PATH=/opt/mpich/bin:$PATH
+>PATH=/opt/mpich/bin:$PATH \
 export PATH
 
 Your library path also needs to be updated in the same file:
 
->LD_LIBRARY_PATH=/opt/mpich/lib:$LD_LIBRARY_PATH
+>LD_LIBRARY_PATH=/opt/mpich/lib:$LD_LIBRARY_PATH \
 export LD_LIBRARY_PATH
 
 PETSc
@@ -105,10 +105,10 @@ git clone https://bitbucket.org/petsc/petsc petsc
 
 Enter the petsc directory and build it using the following commands (hint: after the configure step, PETSc will print you what to execute):
 
->./configure PETSC_DIR=$PWD --prefix=/opt/petsc-install --with-cc=mpicc --with-cxx=mpicxx --with-fc=mpif77 --with-debugging=no  --with-shared-libraries
-make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt all
-make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt install
-make PETSC_DIR=/opt/petsc-install test
+>./configure PETSC_DIR=$PWD --prefix=/opt/petsc-install --with-cc=mpicc --with-cxx=mpicxx --with-fc=mpif77 --with-debugging=no  --with-shared-libraries \
+make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt all \
+make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt install \
+make PETSC_DIR=/opt/petsc-install test \
 make PETSC_DIR=/opt/petsc-install PETSC_ARCH=arch-linux2-c-opt streams NPMAX=<number of MPI processes you intend to use\>
 
 If you don't have Fortran compilers, you can use --with-fc=0 during the configure.
