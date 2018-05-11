@@ -24,3 +24,8 @@ Sophie - Working on the bursting paper and on the diffusion UQ parameters.
 --------
 
 Sophie - Testing the surface growth with 2D bursting. Merging master-pcr into master.
+
+20180511
+--------
+
+Sophie - Profiling the He-D grouping with new optimizations. Comparing different surface growth in 2d.
