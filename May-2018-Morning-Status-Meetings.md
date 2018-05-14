@@ -29,3 +29,8 @@ Sophie - Testing the surface growth with 2D bursting. Merging master-pcr into ma
 --------
 
 Sophie - Profiling the He-D grouping with new optimizations. Comparing different surface growth in 2d.
+
+20180514
+--------
+
+Sophie - Looking at the issue with reading the HDF5 file for plotting. Working on the bursting paper. Profiling the psi-grouping branch with hpctoolkit.
