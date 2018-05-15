@@ -34,3 +34,8 @@ Sophie - Profiling the He-D grouping with new optimizations. Comparing different
 --------
 
 Sophie - Looking at the issue with reading the HDF5 file for plotting. Working on the bursting paper. Profiling the psi-grouping branch with hpctoolkit.
+
+20180515
+--------
+
+Sophie - Adding the computation of impurity permeation in 2D and clean up the HDF5Utils methods. Working on optimizing the dimensions in psi-grouping.
