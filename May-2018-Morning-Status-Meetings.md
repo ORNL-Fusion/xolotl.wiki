@@ -39,3 +39,8 @@ Sophie - Looking at the issue with reading the HDF5 file for plotting. Working o
 --------
 
 Sophie - Adding the computation of impurity permeation in 2D and clean up the HDF5Utils methods. Working on optimizing the dimensions in psi-grouping.
+
+20180516
+--------
+
+Sophie - Looking at the negative concentrations in IPS He-D. Continuing the optimize psi-grouping.
