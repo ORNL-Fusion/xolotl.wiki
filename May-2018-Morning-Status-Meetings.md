@@ -44,3 +44,8 @@ Sophie - Adding the computation of impurity permeation in 2D and clean up the HD
 --------
 
 Sophie - Looking at the negative concentrations in IPS He-D. Continuing the optimize psi-grouping.
+
+20180518
+--------
+
+Sophie - Continuing to look at the negative concentrations in IPS He-D. Working on bursting paper and annual report.
