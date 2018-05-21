@@ -49,3 +49,8 @@ Sophie - Looking at the negative concentrations in IPS He-D. Continuing the opti
 --------
 
 Sophie - Continuing to look at the negative concentrations in IPS He-D. Working on bursting paper and annual report.
+
+20180521
+--------
+
+Sophie - Continuing to look at the negative concentrations in IPS He-D. Working on annual report.
