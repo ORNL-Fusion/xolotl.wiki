@@ -59,3 +59,8 @@ Sophie - Continuing to look at the negative concentrations in IPS He-D. Working 
 --------
 
 Sophie - Continuing to look at the negative concentrations in IPS He-D. Working on annual report. Running the simulation from experiment at ORNL.
+
+20180523
+--------
+
+Sophie - Continuing to look at the negative concentrations in IPS He-D. Plotting the data of the simulation from experiment at ORNL.
