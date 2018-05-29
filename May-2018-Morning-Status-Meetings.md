@@ -69,3 +69,8 @@ Sophie - Continuing to look at the negative concentrations in IPS He-D. Plotting
 --------
 
 Sophie - Continuing to look at the negative concentrations in IPS He-D. Plotting the data of the simulation from experiment at ORNL with Frenkel pair. Running 2D simulations on Iguazu.
+
+20180529
+--------
+
+Sophie - Continuing to look at the negative concentrations in IPS He-D. Planning presentations for upcoming conferences.
