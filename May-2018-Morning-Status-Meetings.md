@@ -74,3 +74,8 @@ Sophie - Continuing to look at the negative concentrations in IPS He-D. Plotting
 --------
 
 Sophie - Continuing to look at the negative concentrations in IPS He-D. Planning presentations for upcoming conferences.
+
+20180530
+--------
+
+Sophie - Continuing to look at the negative concentrations in IPS He-D. Running MD-like 2D bursting simulations.
