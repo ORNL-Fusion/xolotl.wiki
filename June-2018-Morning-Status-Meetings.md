@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of June 2018.
+
+20180601
+--------
+
+Sophie - Continue to test alternative grouping for He-D. Working on SciDAC report.
