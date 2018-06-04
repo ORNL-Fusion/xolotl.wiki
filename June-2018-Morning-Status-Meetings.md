@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continue to test alternative grouping for He-D. Working on SciDAC report.
+
+20180604
+--------
+
+Sophie - Checking the computation of the bounds for super clusters. Running 2D simulations for surface growth.
