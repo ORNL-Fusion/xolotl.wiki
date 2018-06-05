@@ -9,3 +9,8 @@ Sophie - Continue to test alternative grouping for He-D. Working on SciDAC repor
 --------
 
 Sophie - Checking the computation of the bounds for super clusters. Running 2D simulations for surface growth.
+
+20180605
+--------
+
+Sophie - Working on PSI poster and COSIRES presentation.
