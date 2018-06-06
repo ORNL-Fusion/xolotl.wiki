@@ -14,3 +14,8 @@ Sophie - Checking the computation of the bounds for super clusters. Running 2D s
 --------
 
 Sophie - Working on PSI poster and COSIRES presentation.
+
+20180606
+--------
+
+Sophie - Working on PSI poster and COSIRES presentation.
