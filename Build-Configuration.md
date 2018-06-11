@@ -31,7 +31,7 @@ Now, assuming you have all of the dependencies for Xolotl built and a good C++11
 
 Create a directory in which you want to build Xolotl (for instance /home/user/xolotl-build) and change into it. It can be any directory except for the source directory (which is /home/user/xolotl-source/). From inside the build directory run the following commands:
 
->CXX=/opt/mpich/bin/mpicxx PETSC_DIR=/opt/petsc-install cmake -DCMAKE_BUILD_TYPE=Release ../xolotl-source/xolotl
+>CXX=/opt/mpich/bin/mpicxx PETSC_DIR=/opt/petsc-install cmake -DCMAKE_BUILD_TYPE=Release ../xolotl-source/xolotl \
 make
 
 with the path to your MPI compiler (here mpicxx) in CXX and the path to an installed PETSc version in PETSC_DIR (multiple PETSc versions can coexist on the same file-system).
