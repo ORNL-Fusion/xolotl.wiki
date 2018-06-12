@@ -24,3 +24,8 @@ Sophie - Working on PSI poster and COSIRES presentation.
 --------
 
 Sophie - Finishing the PSI poster and COSIRES presentation. Looking at building Xolotl as a library.
+
+20180612
+--------
+
+Sophie - Continuing to work on modifications to Xolotl for MOOSEApps.
