@@ -34,3 +34,8 @@ Sophie - Continuing to work on modifications to Xolotl for MOOSEApps.
 --------
 
 Sophie - Finishing the PSI poster. Continuing to work on modifications to Xolotl for MOOSEApps.
+
+20180615
+--------
+
+Sophie - Finishing the COSIRES presentation. Looking at what causes non reproducibility for the Iron case. 
