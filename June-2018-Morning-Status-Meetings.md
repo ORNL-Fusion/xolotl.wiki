@@ -39,3 +39,8 @@ Sophie - Finishing the PSI poster. Continuing to work on modifications to Xolotl
 --------
 
 Sophie - Finishing the COSIRES presentation. Looking at what causes non reproducibility for the Iron case. 
+
+20180625
+--------
+
+Sophie - Looking at what causes negative concentration with the He-D grouping. Working on Xolotl-MOOSEApps. 
