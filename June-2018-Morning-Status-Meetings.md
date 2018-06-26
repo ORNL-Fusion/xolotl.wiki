@@ -44,3 +44,8 @@ Sophie - Finishing the COSIRES presentation. Looking at what causes non reproduc
 --------
 
 Sophie - Looking at what causes negative concentration with the He-D grouping. Working on Xolotl-MOOSEApps. 
+
+20180626
+--------
+
+Sophie - Creating a new branch for packaging Xolotl and adding the passing of a MPI_COMM.
