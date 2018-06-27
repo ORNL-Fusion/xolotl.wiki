@@ -49,3 +49,8 @@ Sophie - Looking at what causes negative concentration with the He-D grouping. W
 --------
 
 Sophie - Creating a new branch for packaging Xolotl and adding the passing of a MPI_COMM.
+
+20180627
+--------
+
+Sophie - Continuing to add the passing of a MPI_COMM. 
