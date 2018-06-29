@@ -54,3 +54,8 @@ Sophie - Creating a new branch for packaging Xolotl and adding the passing of a 
 --------
 
 Sophie - Continuing to add the passing of a MPI_COMM. 
+
+20180629
+--------
+
+Sophie - Optimizing and profiling the He-D grouping branch. 
