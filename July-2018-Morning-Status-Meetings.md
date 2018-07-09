@@ -9,3 +9,8 @@ Sophie - Starting to implement a hybrid of analytical and explicit calculation o
 --------
 
 Sophie - Continuing to implement a hybrid of analytical and explicit calculation of the grouping parameters in the PSI network and testing it.
+
+20180709
+--------
+
+Sophie - Profiling Xolotl with the hybrid calculation of the grouping parameters. Working on the SciDAC PI meeting poster.
