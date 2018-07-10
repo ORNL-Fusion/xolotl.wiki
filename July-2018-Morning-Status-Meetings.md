@@ -14,3 +14,8 @@ Sophie - Continuing to implement a hybrid of analytical and explicit calculation
 --------
 
 Sophie - Profiling Xolotl with the hybrid calculation of the grouping parameters. Working on the SciDAC PI meeting poster.
+
+20180710
+--------
+
+Sophie - Trying to understand what causes the negative concentrations in the He-D case. Working on the SciDAC PI meeting poster.
