@@ -19,3 +19,8 @@ Sophie - Profiling Xolotl with the hybrid calculation of the grouping parameters
 --------
 
 Sophie - Trying to understand what causes the negative concentrations in the He-D case. Working on the SciDAC PI meeting poster.
+
+20180711
+--------
+
+Sophie - Trying to understand what causes the negative concentrations in the He-D case. Working on the last revision of the bursting paper.
