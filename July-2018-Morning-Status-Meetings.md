@@ -24,3 +24,8 @@ Sophie - Trying to understand what causes the negative concentrations in the He-
 --------
 
 Sophie - Trying to understand what causes the negative concentrations in the He-D case. Working on the last revision of the bursting paper.
+
+20180713
+--------
+
+Sophie - Trying to understand what causes the negative concentrations in the He-D case. Implementing an incoming head flux in the heat equation.
