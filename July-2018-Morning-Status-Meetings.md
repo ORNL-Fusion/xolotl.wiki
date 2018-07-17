@@ -34,3 +34,8 @@ Sophie - Trying to understand what causes the negative concentrations in the He-
 --------
 
 Sophie - Trying to understand what causes the negative concentrations in the He-D case. Continuing to implement an incoming head flux in the heat equation.
+
+20180717
+--------
+
+Sophie - Trying to understand what causes the negative concentrations in the He-D case. Testing the implementation of the heat flux.
