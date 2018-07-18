@@ -39,3 +39,8 @@ Sophie - Trying to understand what causes the negative concentrations in the He-
 --------
 
 Sophie - Trying to understand what causes the negative concentrations in the He-D case. Testing the implementation of the heat flux.
+
+20180718
+--------
+
+Sophie - Trying to understand what causes the negative concentrations in the He-D case by looking at the jacobian. 
