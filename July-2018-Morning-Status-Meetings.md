@@ -43,4 +43,9 @@ Sophie - Trying to understand what causes the negative concentrations in the He-
 20180718
 --------
 
-Sophie - Trying to understand what causes the negative concentrations in the He-D case by looking at the jacobian. 
+Sophie - Trying to understand what causes the negative concentrations in the He-D case by looking at the jacobian.
+
+20180720
+--------
+
+Sophie - Testing the He-D grouping without moment and one moment at a time. Starting to implement a vector of temperature/rates for each grid point to save time when there is a gradient of temperature. 
