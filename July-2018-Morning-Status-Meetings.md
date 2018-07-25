@@ -49,3 +49,8 @@ Sophie - Trying to understand what causes the negative concentrations in the He-
 --------
 
 Sophie - Testing the He-D grouping without moment and one moment at a time. Starting to implement a vector of temperature/rates for each grid point to save time when there is a gradient of temperature. 
+
+20180725
+--------
+
+Sophie - Running He-D-T case without moment. Looking at the temperature evolution in ITER burning plasma conditions. 
