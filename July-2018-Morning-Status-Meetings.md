@@ -54,3 +54,8 @@ Sophie - Testing the He-D grouping without moment and one moment at a time. Star
 --------
 
 Sophie - Running He-D-T case without moment. Looking at the temperature evolution in ITER burning plasma conditions. 
+
+20180727
+--------
+
+Sophie - Running He-D-T case without moment. Starting to implement saving the super coefficients in HDF5 to save time restarting the simulation.
