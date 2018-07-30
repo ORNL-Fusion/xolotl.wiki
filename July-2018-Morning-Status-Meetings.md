@@ -59,3 +59,8 @@ Sophie - Running He-D-T case without moment. Looking at the temperature evolutio
 --------
 
 Sophie - Running He-D-T case without moment. Starting to implement saving the super coefficients in HDF5 to save time restarting the simulation.
+
+20180730
+--------
+
+Sophie - Implementing saving the super coefficients in HDF5 to save time restarting the simulation. Continuing to save one vector of rates per grid point for temperature gradients.
