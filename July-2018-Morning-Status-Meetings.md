@@ -64,3 +64,8 @@ Sophie - Running He-D-T case without moment. Starting to implement saving the su
 --------
 
 Sophie - Implementing saving the super coefficients in HDF5 to save time restarting the simulation. Continuing to save one vector of rates per grid point for temperature gradients.
+
+20180731
+--------
+
+Sophie - Testing different grouping for He-D-T and starting long scale simulation. Merging the master into PSI grouping.
