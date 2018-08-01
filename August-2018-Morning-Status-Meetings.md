@@ -3,4 +3,4 @@ This page contains a brief summary of the status of the Xolotl development team 
 20180701
 --------
 
-Sophie - 
+Sophie - Adding the multi rates in the psi-grouping branch for each grid point. Working on a script for converting the HDF5 file to data for F-TRIDYN.
