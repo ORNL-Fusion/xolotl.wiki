@@ -9,3 +9,8 @@ Sophie - Adding the multi rates in the psi-grouping branch for each grid point. 
 --------
 
 Sophie - Continuing to add the multi rates in the psi-grouping branch for each grid point and testing it.
+
+20180706
+--------
+
+Sophie - Merging master into the psi-grouping fork and testing it.
