@@ -14,3 +14,8 @@ Sophie - Continuing to add the multi rates in the psi-grouping branch for each g
 --------
 
 Sophie - Merging master into the psi-grouping fork and testing it.
+
+20180707
+--------
+
+Sophie - Finishing to test the merged fork and installing it on Edison. Looking at the SC poster submission.
