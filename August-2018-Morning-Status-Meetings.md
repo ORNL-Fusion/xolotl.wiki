@@ -19,3 +19,8 @@ Sophie - Merging master into the psi-grouping fork and testing it.
 --------
 
 Sophie - Finishing to test the merged fork and installing it on Edison. Looking at the SC poster submission.
+
+20180708
+--------
+
+Sophie - Profiling what takes time during the PETSc initialization and fixing the tests in the psi-grouping branch.
