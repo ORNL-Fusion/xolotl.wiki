@@ -29,3 +29,8 @@ Sophie - Profiling what takes time during the PETSc initialization and fixing th
 --------
 
 Sophie - Continuing to fix the tests in the psi-grouping branch and testing the implementation of multi-T for diffusion, advection, modified TM.
+
+20180813
+--------
+
+Sophie - Generalizing the writing of the network reactions in HDF5 for the NE and iron networks.
