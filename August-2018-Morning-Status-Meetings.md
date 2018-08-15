@@ -39,3 +39,8 @@ Sophie - Generalizing the writing of the network reactions in HDF5 for the NE an
 --------
 
 Sophie - Changing the applySectional() method in PSI to have He-only use first moment and He-D-T not use the moments. Looking at the run conditions for UQ.
+
+20180815
+--------
+
+Sophie - Merge the fork back to master. Starting to look at re-solution.
