@@ -4,7 +4,7 @@ Java is needed for the Preprocessor, on Red Hat-based systems its installation i
 
 * [Building Xolotl](#building-xolotl)
 * [Building Xolotl's Dependencies](#building-xolotls-dependencies)
-    * [BOOST (for tests)](#boost-for-tests)
+    * [BOOST](#boost)
     * [MPICH 3](#mpich-3)
     * [PETSc](#petsc)
     * [HDF5](#hdf5)
@@ -57,15 +57,15 @@ Building Xolotl's Dependencies
 
 The following codes must be built and configured as described below in order for Xolotl to compile.
 
-Boost (for tests)
+Boost
 -----
 
 Xolotl uses [Boost](http://www.boost.org) for unit tests. If you don't want to run the tests, then you don't need Boost. However, if you do want to run the tests you should have the latest version of Boost installed for your system. You can get Boost from your package manager or build it from scratch by downloading the latest. Use the following commands in the Boost directory:
 
 >./bootstrap.sh --show-libraries \
-./b2 install --prefix=/opt/boost --with-test
+./b2 install --prefix=/opt/boost --with-test --with-filesystem --with-program_options
 
-This will only install the parts of Boost required for testing.
+This will only install the parts of Boost required for Xolotl.
 
 If Boost is installed to a non-standard prefix such as the above, you can point CMake to it by using the -DBOOST_ROOT option.
 
