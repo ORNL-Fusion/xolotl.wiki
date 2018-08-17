@@ -44,3 +44,8 @@ Sophie - Changing the applySectional() method in PSI to have He-only use first m
 --------
 
 Sophie - Merge the fork back to master. Starting to look at re-solution.
+
+20180817
+--------
+
+Sophie - Merge the fork back to master. Presenting the re-solution model for Xolotl.
