@@ -63,7 +63,7 @@ Boost
 Xolotl uses [Boost](http://www.boost.org) for unit tests. If you don't want to run the tests, then you don't need Boost. However, if you do want to run the tests you should have the latest version of Boost installed for your system. You can get Boost from your package manager or build it from scratch by downloading the latest. Use the following commands in the Boost directory:
 
 >./bootstrap.sh --show-libraries \
-./b2 install --prefix=/opt/boost --with-test --with-filesystem --with-program_options
+./b2 install --prefix=/opt/boost --with-test --with-filesystem --with-program_options --with-timer
 
 This will only install the parts of Boost required for Xolotl.
 
