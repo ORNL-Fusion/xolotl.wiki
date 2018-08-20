@@ -49,3 +49,8 @@ Sophie - Merge the fork back to master. Starting to look at re-solution.
 --------
 
 Sophie - Merge the fork back to master. Presenting the re-solution model for Xolotl.
+
+20180820
+--------
+
+Sophie - Create a branch reading the migration energies for UQ. Starting to implement the re-solution model.
