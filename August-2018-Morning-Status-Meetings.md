@@ -54,3 +54,8 @@ Sophie - Merge the fork back to master. Presenting the re-solution model for Xol
 --------
 
 Sophie - Create a branch reading the migration energies for UQ. Starting to implement the re-solution model.
+
+20180821
+--------
+
+Sophie - Creating tests for the re-solution model. Looking at emails about MARMOT coupling.
