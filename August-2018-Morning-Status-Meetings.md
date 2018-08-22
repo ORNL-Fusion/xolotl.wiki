@@ -59,3 +59,8 @@ Sophie - Create a branch reading the migration energies for UQ. Starting to impl
 --------
 
 Sophie - Creating tests for the re-solution model. Looking at emails about MARMOT coupling.
+
+20180822
+--------
+
+Sophie - Fixing the grouping in NE for re-solution. Looking at the 800H branch for merging.
