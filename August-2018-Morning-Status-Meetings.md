@@ -64,3 +64,8 @@ Sophie - Creating tests for the re-solution model. Looking at emails about MARMO
 --------
 
 Sophie - Fixing the grouping in NE for re-solution. Looking at the 800H branch for merging.
+
+20180824
+--------
+
+Sophie - Continuing to merge the 800H branch. Trying the moose code for coupling with Xolotl.
