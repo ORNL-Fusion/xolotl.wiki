@@ -69,3 +69,8 @@ Sophie - Fixing the grouping in NE for re-solution. Looking at the 800H branch f
 --------
 
 Sophie - Continuing to merge the 800H branch. Trying the moose code for coupling with Xolotl.
+
+20180827
+--------
+
+Sophie - Continuing to merge the 800H branch and to install the moose framework for code coupling with Xolotl.
