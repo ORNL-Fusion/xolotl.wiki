@@ -74,3 +74,8 @@ Sophie - Continuing to merge the 800H branch. Trying the moose code for coupling
 --------
 
 Sophie - Continuing to merge the 800H branch and to install the moose framework for code coupling with Xolotl.
+
+20180827
+--------
+
+Sophie - Continuing to merge the 800H branch and use the moose framework to couple to a simple method in Xolotl.
