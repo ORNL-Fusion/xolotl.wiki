@@ -79,3 +79,8 @@ Sophie - Continuing to merge the 800H branch and to install the moose framework 
 --------
 
 Sophie - Continuing to merge the 800H branch and use the moose framework to couple to a simple method in Xolotl.
+
+20180829
+--------
+
+Sophie - Fixing the 800H network and using the moose framework to couple to a simple method in Xolotl. Running bursting simulations with different f factors.
