@@ -84,3 +84,8 @@ Sophie - Continuing to merge the 800H branch and use the moose framework to coup
 --------
 
 Sophie - Fixing the 800H network and using the moose framework to couple to a simple method in Xolotl. Running bursting simulations with different f factors.
+
+20180831
+--------
+
+Sophie - Adding flux conditions from Andrew's thesis to the 800H case. Looking at coupling Xolotl with MOOSE framework without the wrappers.
