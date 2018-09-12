@@ -3,4 +3,9 @@ This page contains a brief summary of the status of the Xolotl development team 
 20180911
 --------
 
-Sophie - Work on the response for the bursting paper.
+Sophie - Working on the response for the bursting paper.
+
+20180912
+--------
+
+Sophie - Testing the mirror boundary conditions in 3D. Looking at the re-solution model results.
