@@ -9,3 +9,8 @@ Sophie - Working on the response for the bursting paper.
 --------
 
 Sophie - Testing the mirror boundary conditions in 3D. Looking at the re-solution model results.
+
+20180914
+--------
+
+Sophie - Working on the response for the bursting paper. Cleaning the preprocessor.
