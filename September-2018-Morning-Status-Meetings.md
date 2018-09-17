@@ -14,3 +14,8 @@ Sophie - Testing the mirror boundary conditions in 3D. Looking at the re-solutio
 --------
 
 Sophie - Working on the response for the bursting paper. Cleaning the preprocessor.
+
+20180917
+--------
+
+Sophie - Verifying mirror boundary conditions in 3D and merging master into MOOSE branch.
