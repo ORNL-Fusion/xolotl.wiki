@@ -19,3 +19,8 @@ Sophie - Working on the response for the bursting paper. Cleaning the preprocess
 --------
 
 Sophie - Verifying mirror boundary conditions in 3D and merging master into MOOSE branch.
+
+20180918
+--------
+
+Sophie - Continuing to merge master into MOOSE branch and working on coupling.
