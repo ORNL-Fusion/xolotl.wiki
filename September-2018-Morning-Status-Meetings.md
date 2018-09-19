@@ -24,3 +24,8 @@ Sophie - Verifying mirror boundary conditions in 3D and merging master into MOOS
 --------
 
 Sophie - Continuing to merge master into MOOSE branch and working on coupling.
+
+20180919
+--------
+
+Sophie - Working on coupling Xolotl through MOOSEApps.
