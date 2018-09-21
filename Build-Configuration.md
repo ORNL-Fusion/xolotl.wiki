@@ -156,7 +156,7 @@ export LD_LIBRARY_PATH
 
 Performance Libraries
 ---------------------
-The following are the libraries required IF AND ONLY IF you wish to monitor Xolotl's performance. For more information about the performance infrastructure of Xolotl please refer to the [Performance] section of the wiki. 
+The following are the libraries required IF AND ONLY IF you wish to monitor Xolotl's performance through them. Else Xolotl uses in situ tools.  
 
 PAPI
 ----
