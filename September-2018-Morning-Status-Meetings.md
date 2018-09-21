@@ -29,3 +29,8 @@ Sophie - Continuing to merge master into MOOSE branch and working on coupling.
 --------
 
 Sophie - Working on coupling Xolotl through MOOSEApps.
+
+20180921
+--------
+
+Sophie - Trying PAPI on ACF and starting to add free surface boundary conditions in every direction.
