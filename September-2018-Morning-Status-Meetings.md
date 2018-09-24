@@ -34,3 +34,8 @@ Sophie - Working on coupling Xolotl through MOOSEApps.
 --------
 
 Sophie - Trying PAPI on ACF and starting to add free surface boundary conditions in every direction.
+
+20180924
+--------
+
+Sophie - Adding free surface boundary conditions in every direction and working on the response to the bursting paper.
