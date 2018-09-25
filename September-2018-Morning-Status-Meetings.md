@@ -39,3 +39,8 @@ Sophie - Trying PAPI on ACF and starting to add free surface boundary conditions
 --------
 
 Sophie - Adding free surface boundary conditions in every direction and working on the response to the bursting paper.
+
+20180925
+--------
+
+Sophie - Working on the response to the bursting paper.
