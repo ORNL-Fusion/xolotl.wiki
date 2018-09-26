@@ -44,3 +44,8 @@ Sophie - Adding free surface boundary conditions in every direction and working 
 --------
 
 Sophie - Working on the response to the bursting paper.
+
+20180926
+--------
+
+Sophie - Adding free surface boundary conditions in every direction, looking at the grouping problems in the 800H branch.
