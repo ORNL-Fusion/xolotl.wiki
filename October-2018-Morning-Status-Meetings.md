@@ -9,3 +9,8 @@ Sophie - Testing the 3D mirror boundary on longer runs, looking at the change in
 --------
 
 Sophie - Looking at the grouping in the 800H branch because it doesn't work.
+
+20181003
+--------
+
+Sophie - Working the 800H branch to improve the grouping and check the network loading.
