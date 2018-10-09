@@ -14,3 +14,8 @@ Sophie - Looking at the grouping in the 800H branch because it doesn't work.
 --------
 
 Sophie - Working the 800H branch to improve the grouping and check the network loading.
+
+20181009
+--------
+
+Sophie - Working the 800H branch to improve the grouping and checking Chris's case.
