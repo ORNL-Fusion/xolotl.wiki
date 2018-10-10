@@ -19,3 +19,8 @@ Sophie - Working the 800H branch to improve the grouping and check the network l
 --------
 
 Sophie - Working the 800H branch to improve the grouping and checking Chris's case.
+
+20181010
+--------
+
+Sophie - Working the 800H branch to improve the grouping.
