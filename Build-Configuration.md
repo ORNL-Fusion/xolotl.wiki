@@ -1,6 +1,6 @@
 This page provides instructions on how to build Xolotl and its dependencies. All the commands were written for a bash shell, if you are using another type of shell you will have to modify the commands accordingly. CMake is required to build Xolotl, although instructions for it are not included below. We recommend that you download CMake using the package manager on your system. On Red Hat-based systems, this is as simple as running "yum install cmake" or "dnf install cmake" as root.
-Xolotl also requires GCC 4.7.2 or greater (if you prefer to use other compilers, Xolotl has been tested with Intel compilers higher than 14, and PGI linking to a GCC with a version higher than 4.7.2).
-Java is needed for the Preprocessor, on Red Hat-based systems its installation is similar to the CMake one (using "yum install java" or "dnf install java" as root). If your CMake version is lower than 2.8.7, the preprocessor files might be built in a different directory.
+Xolotl also requires GCC 4.7.2 or greater (if you prefer to use other compilers, Xolotl has been tested with Clang,  Intel compilers higher than 14, and PGI linking to a GCC with a version higher than 4.7.2).
+Java is needed for the Preprocessor, on Red Hat-based systems its installation is similar to the CMake one (using "yum install java" or "dnf install java" as root). CMake version higher than 3.4 is required.
 
 * [Building Xolotl](#building-xolotl)
 * [Building Xolotl's Dependencies](#building-xolotls-dependencies)
