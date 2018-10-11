@@ -17,7 +17,7 @@ Native PETSc Options
 
 **-snes_monitor** and **-ksp_monitor:** will make PETSc print information about the non-linear equation solver and the Krylov subspace method. It can help monitor the convergence of the solver.
 
-**-snes_type test -snes_test_display:** will make PETSc print the Jacobians used to solve. These options have to be used carefully and are more for developper purpose.
+**-snes_test_display -snes_test_jacobian_view -snes_test_jacobian 1.0e-10:** will make PETSc print the Jacobians used to solve. These options have to be used carefully and are more for developper purpose.
 
 **Preconditioner options:** in the 1D case it is recommended to use **-pc_type fieldsplit -fieldsplit_0_pc_type sor -fieldsplit_1_pc_type redundant**, whereas **-pc_type fieldsplit -fieldsplit_0_pc_type sor -fieldsplit_1_pc_type gamg -fieldsplit_1_ksp_type gmres -ksp_type fgmres** is recommended in 2D/3D. The difference resides in the structure of the matrix to solve: in 1D it is banded but it is not the case anymore in 2D/3D.
 **Note:** If you are running a problem on a large 1D grid and on many cores it could be beneficial to use the 2D preconditioner options: even if the solver will take more time to run it scales well in memory, which is not the case at all for the 1D options.
