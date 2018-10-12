@@ -24,3 +24,8 @@ Sophie - Working the 800H branch to improve the grouping and checking Chris's ca
 --------
 
 Sophie - Working the 800H branch to improve the grouping.
+
+20181012
+--------
+
+Sophie - Working the 800H branch to improve the grouping for the dissociation. Looking at the segfault when coupling with MOOSE.
