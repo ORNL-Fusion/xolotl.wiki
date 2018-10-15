@@ -29,3 +29,8 @@ Sophie - Working the 800H branch to improve the grouping.
 --------
 
 Sophie - Working the 800H branch to improve the grouping for the dissociation. Looking at the segfault when coupling with MOOSE.
+
+20181015
+--------
+
+Sophie - Working the 800H branch to improve the grouping in NE network. Trying to build MOOSE with the same PETSc as Xolotl.
