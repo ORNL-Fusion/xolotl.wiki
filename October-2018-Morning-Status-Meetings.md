@@ -39,3 +39,8 @@ Sophie - Working the 800H branch to improve the grouping in NE network. Trying t
 --------
 
 Sophie - Working the 800H branch to add the reading of the reaction network from the HDF5 file in NE and alloy. Testing new way to load PETSc options in Xolotl for coupling with MOOSE.
+
+20181017
+--------
+
+Sophie - Working the 800H branch to add tests for the alloy network, merging master in.
