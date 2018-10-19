@@ -44,3 +44,8 @@ Sophie - Working the 800H branch to add the reading of the reaction network from
 --------
 
 Sophie - Working the 800H branch to add tests for the alloy network, merging master in.
+
+20181019
+--------
+
+Sophie - Looking at the moments in the PSI grouping. Testing the re-solution with different rates.
