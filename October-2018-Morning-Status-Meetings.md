@@ -49,3 +49,8 @@ Sophie - Working the 800H branch to add tests for the alloy network, merging mas
 --------
 
 Sophie - Looking at the moments in the PSI grouping. Testing the re-solution with different rates.
+
+20181022
+--------
+
+Sophie - Testing MOOSE coupling with loading of dynamic libraries. Continuing to check the moments in the PSI grouping.
