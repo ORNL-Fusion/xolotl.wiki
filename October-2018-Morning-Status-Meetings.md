@@ -54,3 +54,8 @@ Sophie - Looking at the moments in the PSI grouping. Testing the re-solution wit
 --------
 
 Sophie - Testing MOOSE coupling with loading of dynamic libraries. Continuing to check the moments in the PSI grouping.
+
+20181023
+--------
+
+Sophie - Trying the new PETSc for option database in coupling with MOOSE.
