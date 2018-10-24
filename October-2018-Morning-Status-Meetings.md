@@ -59,3 +59,8 @@ Sophie - Testing MOOSE coupling with loading of dynamic libraries. Continuing to
 --------
 
 Sophie - Trying the new PETSc for option database in coupling with MOOSE.
+
+20181024
+--------
+
+Sophie - Continuing to try the new PETSc for option database in coupling with MOOSE. Looking at why the HeD grouping doesn't converge.
