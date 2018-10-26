@@ -64,3 +64,8 @@ Sophie - Trying the new PETSc for option database in coupling with MOOSE.
 --------
 
 Sophie - Continuing to try the new PETSc for option database in coupling with MOOSE. Looking at why the HeD grouping doesn't converge.
+
+20181026
+--------
+
+Sophie - Working on the bubble bursting paper proof and creating a new method to exchange data with Xolotl and MOOSE.
