@@ -69,3 +69,8 @@ Sophie - Continuing to try the new PETSc for option database in coupling with MO
 --------
 
 Sophie - Working on the bubble bursting paper proof and creating a new method to exchange data with Xolotl and MOOSE.
+
+20181029
+--------
+
+Sophie - Working on APS-DPP presentation and testing the new method to exchange data with Xolotl and MOOSE.
