@@ -74,3 +74,8 @@ Sophie - Working on the bubble bursting paper proof and creating a new method to
 --------
 
 Sophie - Working on APS-DPP presentation and testing the new method to exchange data with Xolotl and MOOSE.
+
+20181030
+--------
+
+Sophie - Working on NE telecon presentation and testing the new method to exchange data with Xolotl and MOOSE.
