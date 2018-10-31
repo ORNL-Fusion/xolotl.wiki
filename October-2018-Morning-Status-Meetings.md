@@ -79,3 +79,8 @@ Sophie - Working on APS-DPP presentation and testing the new method to exchange 
 --------
 
 Sophie - Working on NE telecon presentation and testing the new method to exchange data with Xolotl and MOOSE.
+
+20181031
+--------
+
+Sophie - Working on re-solution model and trying to understand why the coupled code doesn't work in parallel.
