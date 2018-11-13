@@ -9,3 +9,8 @@ Sophie - Working on the APS-DPP presentation, and implementing reset() methods f
 --------
 
 Sophie - Working on the APS-DPP presentation, and looking at why the MOOSE coupling only works on 1 MPI process.
+
+20181113
+--------
+
+Sophie - Restarting the pre-implanted simulation for ITER. Preparing the 800H branch for Chris's conditions in 0D. Testing MOOSE coupling in parallel.
