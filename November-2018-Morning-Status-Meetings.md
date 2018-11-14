@@ -14,3 +14,8 @@ Sophie - Working on the APS-DPP presentation, and looking at why the MOOSE coupl
 --------
 
 Sophie - Restarting the pre-implanted simulation for ITER. Preparing the 800H branch for Chris's conditions in 0D. Testing MOOSE coupling in parallel.
+
+20181114
+--------
+
+Sophie - Continuing to work on the 800H branch for Chris's conditions in 0D. Starting to develop a script to easily transfer data from He simulations to HeDT.
