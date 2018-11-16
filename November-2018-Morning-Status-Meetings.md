@@ -19,3 +19,8 @@ Sophie - Restarting the pre-implanted simulation for ITER. Preparing the 800H br
 --------
 
 Sophie - Continuing to work on the 800H branch for Chris's conditions in 0D. Starting to develop a script to easily transfer data from He simulations to HeDT.
+
+20181116
+--------
+
+Sophie - Continuing to work on the 800H branch for Chris's conditions in 0D. Restarting pre-implanted simulation with different H radius.
