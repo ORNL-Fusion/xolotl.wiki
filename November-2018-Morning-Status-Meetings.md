@@ -24,3 +24,8 @@ Sophie - Continuing to work on the 800H branch for Chris's conditions in 0D. Sta
 --------
 
 Sophie - Continuing to work on the 800H branch for Chris's conditions in 0D. Restarting pre-implanted simulation with different H radius.
+
+20181119
+--------
+
+Sophie - Fixing the grouping with moments in the 800H branch. Looking at why some ITER simulations get stuck.
