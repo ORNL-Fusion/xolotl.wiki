@@ -29,3 +29,8 @@ Sophie - Continuing to work on the 800H branch for Chris's conditions in 0D. Res
 --------
 
 Sophie - Fixing the grouping with moments in the 800H branch. Looking at why some ITER simulations get stuck.
+
+20181120
+--------
+
+Sophie - Implementing a more accurate diffusion and advection with varying temperature.
