@@ -34,3 +34,8 @@ Sophie - Fixing the grouping with moments in the 800H branch. Looking at why som
 --------
 
 Sophie - Implementing a more accurate diffusion and advection with varying temperature.
+
+20181121
+--------
+
+Sophie - Testing a more accurate diffusion and advection implementation with varying temperature. Continuing to try to understand why some ITER simulations get stuck.
