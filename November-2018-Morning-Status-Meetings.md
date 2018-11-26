@@ -39,3 +39,8 @@ Sophie - Implementing a more accurate diffusion and advection with varying tempe
 --------
 
 Sophie - Testing a more accurate diffusion and advection implementation with varying temperature. Continuing to try to understand why some ITER simulations get stuck.
+
+20181126
+--------
+
+Sophie - Continuing to test a more accurate diffusion and advection implementation with varying temperature. Looking at grouping with moments for HeV.
