@@ -44,3 +44,8 @@ Sophie - Testing a more accurate diffusion and advection implementation with var
 --------
 
 Sophie - Continuing to test a more accurate diffusion and advection implementation with varying temperature. Looking at grouping with moments for HeV.
+
+20181127
+--------
+
+Sophie - Implementing the more accurate diffusion with varying temperature in 2D/3D. Looking at grouping with moments for HeV.
