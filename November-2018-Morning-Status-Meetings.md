@@ -49,3 +49,8 @@ Sophie - Continuing to test a more accurate diffusion and advection implementati
 --------
 
 Sophie - Implementing the more accurate diffusion with varying temperature in 2D/3D. Looking at grouping with moments for HeV.
+
+20181128
+--------
+
+Sophie - Fixing the grouping with moments for HeDT. Continuing to check why some ITER runs get stuck.
