@@ -54,3 +54,8 @@ Sophie - Implementing the more accurate diffusion with varying temperature in 2D
 --------
 
 Sophie - Fixing the grouping with moments for HeDT. Continuing to check why some ITER runs get stuck.
+
+20181130
+--------
+
+Sophie - Continuing to test ways to get larger time steps in ITER simulations. Running simulations with KMC radius.
