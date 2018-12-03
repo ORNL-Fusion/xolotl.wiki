@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of December 2018.
+
+20181203
+--------
+
+Sophie - Creating a script to extend the grid in the restart file, adding a solver status for the grid getting above the surface.
