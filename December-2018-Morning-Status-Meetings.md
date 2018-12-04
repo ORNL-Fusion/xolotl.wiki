@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Creating a script to extend the grid in the restart file, adding a solver status for the grid getting above the surface.
+
+20181204
+--------
+
+Sophie - Testing different options to improve convergence with heat equation. Looking at MOOSE examples to create a mesh.
