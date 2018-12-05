@@ -9,3 +9,8 @@ Sophie - Creating a script to extend the grid in the restart file, adding a solv
 --------
 
 Sophie - Testing different options to improve convergence with heat equation. Looking at MOOSE examples to create a mesh.
+
+20181205
+--------
+
+Sophie - Testing the new PETSc branch. Working on the coupling branch with MOOSE to add a final time option at each step.
