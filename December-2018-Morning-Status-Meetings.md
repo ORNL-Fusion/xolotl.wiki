@@ -14,3 +14,8 @@ Sophie - Testing different options to improve convergence with heat equation. Lo
 --------
 
 Sophie - Testing the new PETSc branch. Working on the coupling branch with MOOSE to add a final time option at each step.
+
+20181207
+--------
+
+Sophie - Working on the Xolotl presentation for next week's NE meeting.
