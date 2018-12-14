@@ -19,3 +19,8 @@ Sophie - Testing the new PETSc branch. Working on the coupling branch with MOOSE
 --------
 
 Sophie - Working on the Xolotl presentation for next week's NE meeting.
+
+20181214
+--------
+
+Sophie - Trying GB as free surface in 1D.
