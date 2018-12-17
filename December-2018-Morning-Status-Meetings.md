@@ -24,3 +24,8 @@ Sophie - Working on the Xolotl presentation for next week's NE meeting.
 --------
 
 Sophie - Trying GB as free surface in 1D.
+
+20181217
+--------
+
+Sophie - Trying GB as free surface in 2D as a circle.
