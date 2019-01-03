@@ -33,7 +33,7 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 1D case
 -------
 
-**-start_stop:** will create a HDF5 file storing the network and the cluster concentrations at each time step. If a number b is following the option, the concentrations will be written only every b time steps.
+**-start_stop:** will create a HDF5 file storing the network and the cluster concentrations at each time step. If a number b is following the option, the concentrations will be written only every b seconds.
 
 **-helium_retention:** will compute and print the helium retention in the material at each time step.
 
