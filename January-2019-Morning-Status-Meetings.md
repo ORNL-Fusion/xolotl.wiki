@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Testing 2D free GB as straight lines instead of circles. Preparing slides for meeting on MOOSE coupling.
+
+20190104
+--------
+
+Sophie - Moving the free GB to the MOOSE branch and adding an option to switch between mirror boundary conditions and periodic ones. Changing the flux option in NE to take the fission rate instead of the xenon flux.
