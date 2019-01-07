@@ -9,3 +9,8 @@ Sophie - Testing 2D free GB as straight lines instead of circles. Preparing slid
 --------
 
 Sophie - Moving the free GB to the MOOSE branch and adding an option to switch between mirror boundary conditions and periodic ones. Changing the flux option in NE to take the fission rate instead of the xenon flux.
+
+20190107
+--------
+
+Sophie - Creating 2D and 3D cases with a plane free GB in the middle.
