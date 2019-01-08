@@ -14,3 +14,8 @@ Sophie - Moving the free GB to the MOOSE branch and adding an option to switch b
 --------
 
 Sophie - Creating 2D and 3D cases with a plane free GB in the middle.
+
+20190108
+--------
+
+Sophie - Moving the free GB case to the moose coupling branch. Adding a method to get the rate to pass to moose at each grid point.
