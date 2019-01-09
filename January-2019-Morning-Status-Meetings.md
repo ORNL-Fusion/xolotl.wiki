@@ -19,3 +19,8 @@ Sophie - Creating 2D and 3D cases with a plane free GB in the middle.
 --------
 
 Sophie - Moving the free GB case to the moose coupling branch. Adding a method to get the rate to pass to moose at each grid point.
+
+20190109
+--------
+
+Sophie - Adding a method to get the rate to pass to moose at each grid point. Testing the periodic boundary conditions in 1D.
