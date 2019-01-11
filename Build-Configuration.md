@@ -13,8 +13,7 @@ Java is needed for the Preprocessor, on Red Hat-based systems its installation i
         * [GPTL 5.3](#gptl-53)
 
     * [Visualization Libraries](#visualization-libraries)
-        * [Mesa](#mesa)
-        * [EAVL](#eavl)
+        * [VTK-m](#vtkm)
 
 * [Running Xolotl](#running-xolotl)
 
@@ -202,43 +201,27 @@ After installing GPTL, your path needs to be updated to set the variable GPTL_PR
 > GPTL_PREFIX=/usr/local/gptl-$(REVNO)
 export GPTL_PREFIX
 
-Visualization Libraries
+
+Visualization Library
 ---------------------
-The following libraries are needed in order to plot Xolotl's outputs. A wiki page on the visualization will be added soon.
+VTK-m is needed in order to plot Xolotl's output.
+ 
+VTK-m
+-----
 
-Mesa
-----
-
-Mesa is an open-source implementation of the OpenGL specification - a system for rendering interactive 3D graphics. A light version of Mesa-7.5.2 is available [here](https://sourceforge.net/p/xolotl-psi/code/HEAD/tree/trunk/deps/mesa/MesaLib-7.5.2-OSMesa.tar.bz2). Once downloaded, you just have to untar and make it in the repository where you want it (for instance /opt)
-
-> tar -xf MesaLib-7.5.2-OSMesa.tar.bz2 \
-cd Mesa-7.5.2 \
-make
-
-After that you simply have to add MESA_PREFIX to your ~/.bashrc or ~/.bash_profile
-
-> MESA_PREFIX=/opt/Mesa-7.5.2 \
-export MESA_PREFIX
-
-EAVL
-----
-
-[EAVL](http://ft.ornl.gov/eavl/) is the Extreme-scale Analysis and Visualization Library. If you have [Git](http://git-scm.com/) you simply have to
-
-> cd /opt \
-git clone https://github.com/jsmeredith/EAVL EAVL \
-cd EAVL
-
-(note: an update this week to EAVL has yet to be reflected in Xolotl's code; this will happen shortly, but in the meantime, after cloning the repository, please revert to an older version with: `git checkout 263414fc4aa416e2376c1af9150c6934146644eb`)
-
->./configure \
-make \
-make check
-
-to install it and then add EAVL_PREFIX to your ~/.bashrc or ~/.bash_profile (if the repository was cloned to your /opt directory)
-
-> EAVL_PREFIX=/opt/EAVL \
-export EAVL_PREFIX
+VTK-m is a toolkit of scientific visualization algorithms for emerging processor architectures. VTK-m supports the fine-grained concurrency for data analysis and visualization algorithms required to drive extreme scale computing by providing abstract models for data and execution that can be applied to a variety of algorithms across many different processor architectures. Here is how to get and install it.
+ 
+> mkdir vtkm \
+cd vtkm \
+wget https://gitlab.kitware.com/vtk/vtk-m/-/archive/v1.3.0/vtk-m-v1.3.0.tar \
+tar -xf vtk-m-v1.3.0.tar \
+mkdir build \
+cd build \
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/VTKM ../vtk-m-v1.3.0 \
+make -j 4 install 
+ 
+Once installed, all that is needed to enable the compilation of the visualization routines in Xolotl is to add the following flag to your cmake:
+-DVTKM_DIR=/opt/VTKM
 
 Running Xolotl
 =====
