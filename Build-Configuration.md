@@ -13,7 +13,7 @@ Java is needed for the Preprocessor, on Red Hat-based systems its installation i
         * [GPTL 5.3](#gptl-53)
 
     * [Visualization Libraries](#visualization-libraries)
-        * [VTK-m](#vtkm)
+        * [VTK-m](#vtk-m)
 
 * [Running Xolotl](#running-xolotl)
 
