@@ -24,3 +24,8 @@ Sophie - Moving the free GB case to the moose coupling branch. Adding a method t
 --------
 
 Sophie - Adding a method to get the rate to pass to moose at each grid point. Testing the periodic boundary conditions in 1D.
+
+20190111
+--------
+
+Sophie - Testing the visualization pull request. Working on the example of code coupling from MOOSE.
