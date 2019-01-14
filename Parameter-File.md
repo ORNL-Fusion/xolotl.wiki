@@ -12,7 +12,7 @@ This page provides a description of the different key words/lines used in the in
 **material:** The material used. The available options are {W100, W110, W111,  W211, TRIDYN, Fuel}, where W is for tungsten and the numbers correspond to the surface orientation. The five first ones are for the PSI case (irradiated by He ions at 200 eV) and the last one for the NE case (irradiated by Xe).\
 **grouping:** The grouping parameters: the first integer is the size at which the grouping starts (HeV clusters in the PSI case, Xe in the NE case), the second is the first width of the groups (He for PSI, Xe for NE), and the third one in the second width of the groups (V for PSI).\
 **startTemp:** The temperature (in Kelvin) will be the constant. Its default value is 1000. If a second value is given this value will be used for a temperature gradient, interpreting the first value as the surface temperature and the second one as the bulk one.\
-**flux:** The value of the incoming flux in #/nm2/s.\
+**flux:** The value of the incoming flux in #/nm2/s. If the Fuel case is used it actually corresponds to the fission rate in #/nm3.\
 **initialV:** The initial concentration of vacancies in the material (in #/nm3).\
 **sputtering:** The sputtering yield (in atoms/ion) that will be used.\
 **grain:** List of arguments for the grain boundaries. For instance Y 3.0 means that there will a GB in the Y direction at 3.0 nm.\
@@ -40,3 +40,18 @@ When a non-regular grid is used, here is how the spacing is defined in the depth
 - 5000.5 nm < d < 10000.5 nm: 200.0 nm
 - 10000.5 nm < d < 20000.5 nm: 500.0 nm
 - 20000.5 nm < d: 1.0 um
+
+Except in the case where "Fuel" material is used (use 145 grid points to have a 100 um thick grid):
+- d < 200 nm: 10 nm
+- 200 nm < d < 1000 nm: 100 nm
+- 1000 nm < d < 5000 nm: 1000 nm
+- 5000 nm < d < 45000 nm: 5000 nm
+- 45000 nm < d < 49000 nm: 1000 nm
+- 49000 nm < d < 49800 nm: 100 nm
+- 49800 nm < d < 50200 nm: 10 nm
+- 50200 nm < d < 51000 nm: 100 nm
+- 51000 nm < d < 55000 nm: 1000 nm
+- 55000 nm < d < 95000 nm: 5000 nm
+- 95000 nm < d < 99000 nm: 1000 nm
+- 99000 nm < d < 99800 nm: 100 nm
+- 99800 nm < d : 10 nm
