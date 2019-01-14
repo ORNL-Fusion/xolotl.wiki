@@ -29,3 +29,8 @@ Sophie - Adding a method to get the rate to pass to moose at each grid point. Te
 --------
 
 Sophie - Testing the visualization pull request. Working on the example of code coupling from MOOSE.
+
+20190114
+--------
+
+Sophie - Working on the example of code coupling from MOOSE. Implementing the full diffusion equation for Xe.
