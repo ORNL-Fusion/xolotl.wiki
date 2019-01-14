@@ -12,7 +12,7 @@ This page provides a description of the different key words/lines used in the in
 **material:** The material used. The available options are {W100, W110, W111,  W211, TRIDYN, Fuel}, where W is for tungsten and the numbers correspond to the surface orientation. The five first ones are for the PSI case (irradiated by He ions at 200 eV) and the last one for the NE case (irradiated by Xe).\
 **grouping:** The grouping parameters: the first integer is the size at which the grouping starts (HeV clusters in the PSI case, Xe in the NE case), the second is the first width of the groups (He for PSI, Xe for NE), and the third one in the second width of the groups (V for PSI).\
 **startTemp:** The temperature (in Kelvin) will be the constant. Its default value is 1000. If a second value is given this value will be used for a temperature gradient, interpreting the first value as the surface temperature and the second one as the bulk one.\
-**flux:** The value of the incoming flux in #/nm2/s. If the Fuel case is used it actually corresponds to the fission rate in #/nm3.\
+**flux:** The value of the incoming flux in #/nm2/s. If the Fuel case is used it actually corresponds to the fission rate in #/nm3/s.\
 **initialV:** The initial concentration of vacancies in the material (in #/nm3).\
 **sputtering:** The sputtering yield (in atoms/ion) that will be used.\
 **grain:** List of arguments for the grain boundaries. For instance Y 3.0 means that there will a GB in the Y direction at 3.0 nm.\
