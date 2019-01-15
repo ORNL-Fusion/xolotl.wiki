@@ -34,3 +34,8 @@ Sophie - Testing the visualization pull request. Working on the example of code 
 --------
 
 Sophie - Working on the example of code coupling from MOOSE. Implementing the full diffusion equation for Xe.
+
+20190115
+--------
+
+Sophie - Working on the example of code coupling from MOOSE. Implementing the possibility to switch between re-solution fits.
