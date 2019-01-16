@@ -39,3 +39,8 @@ Sophie - Working on the example of code coupling from MOOSE. Implementing the fu
 --------
 
 Sophie - Working on the example of code coupling from MOOSE. Implementing the possibility to switch between re-solution fits.
+
+20190116
+--------
+
+Sophie - Implementing the re-solution in 2D and 3D, updating the moose branch with it.
