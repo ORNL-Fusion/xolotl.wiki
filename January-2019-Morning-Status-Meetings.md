@@ -44,3 +44,8 @@ Sophie - Working on the example of code coupling from MOOSE. Implementing the po
 --------
 
 Sophie - Implementing the re-solution in 2D and 3D, updating the moose branch with it.
+
+20190118
+--------
+
+Sophie - Updating the moose coupling with the initial example from Fande. Looking at how to check the transfer of data is working.
