@@ -49,3 +49,8 @@ Sophie - Implementing the re-solution in 2D and 3D, updating the moose branch wi
 --------
 
 Sophie - Updating the moose coupling with the initial example from Fande. Looking at how to check the transfer of data is working.
+
+20190123
+--------
+
+Sophie - Investigating why the coupling example doesn't give a straight vertical line of concentration. Starting to add the heat equation in 2D/3D.
