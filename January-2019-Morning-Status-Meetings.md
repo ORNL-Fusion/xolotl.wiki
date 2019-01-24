@@ -54,3 +54,8 @@ Sophie - Updating the moose coupling with the initial example from Fande. Lookin
 --------
 
 Sophie - Investigating why the coupling example doesn't give a straight vertical line of concentration. Starting to add the heat equation in 2D/3D.
+
+20190124
+--------
+
+Sophie - Adding a few methods to Xolotl to mirror its grid for the Moose coupling. Continuing to add the heat equation in 2D/3D.
