@@ -59,3 +59,8 @@ Sophie - Investigating why the coupling example doesn't give a straight vertical
 --------
 
 Sophie - Adding a few methods to Xolotl to mirror its grid for the Moose coupling. Continuing to add the heat equation in 2D/3D.
+
+20190125
+--------
+
+Sophie - Adding a few methods to Xolotl to mirror its grid for the Moose coupling. Creating tests for the heat equation in 2D/3D.
