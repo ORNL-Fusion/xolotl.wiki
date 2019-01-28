@@ -64,3 +64,8 @@ Sophie - Adding a few methods to Xolotl to mirror its grid for the Moose couplin
 --------
 
 Sophie - Adding a few methods to Xolotl to mirror its grid for the Moose coupling. Creating tests for the heat equation in 2D/3D.
+
+20190128
+--------
+
+Sophie - Continuing to work on the dmda mirror for Xolotl grid for the Moose coupling. Starting large 2D simulations with heat flux.
