@@ -69,3 +69,8 @@ Sophie - Adding a few methods to Xolotl to mirror its grid for the Moose couplin
 --------
 
 Sophie - Continuing to work on the dmda mirror for Xolotl grid for the Moose coupling. Starting large 2D simulations with heat flux.
+
+20190129
+--------
+
+Sophie - Figuring out why HDF5 stays stuck on Eos. Working on next week's Xolotl tutorial.
