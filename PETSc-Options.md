@@ -55,6 +55,12 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-mean_size:** will compute average size of helium clusters at each time step as a function of depth. 
 
+**-check_negative:** will check if there is a concentration smaller than -1.0e-14 and print it. If a number b is following the option, the concentrations will be checked only every b seconds.
+
+**-check_collapse:** will check if the time step decreases to a value smaller than 1.0e-16, or the given value, and stops the simulation if it does. It will also create a solverStatus.txt file at the end of the simulation describing why it stopped ("collapsed", "diverged", "good", "overgrid").
+
+**-tridyn:** will create an HDF5 file containing the total concentration of He, D, T, V, I, and temperature at each depth, at each time step.
+
 2D case
 -------
 
@@ -62,7 +68,13 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-helium_retention:** same as in 1D.
 
+**-xenon_retention:** same as in 1D.
+
+**-tridyn:** same as in 1D.
+
 **-plot_perf:** same as in 1D.
+
+**-check_collapse:** same as in 1D.
 
 **-plot_2d:** will represent the concentration of a specific cluster at each time step as a function of the depth and y direction.
 
@@ -73,7 +85,13 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-helium_retention:** same as in 1D.
 
+**-xenon_retention:** same as in 1D.
+
+**-tridyn:** same as in 1D.
+
 **-plot_perf:** same as in 1D.
+
+**-check_collapse:** same as in 1D.
 
 **-plot_2d_xy:** will represent the concentration of a specific cluster at each time step as a function of the depth and y direction, integrated over the z direction.
 
