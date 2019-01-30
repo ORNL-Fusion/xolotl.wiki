@@ -96,3 +96,16 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 **-plot_2d_xy:** will represent the concentration of a specific cluster at each time step as a function of the depth and y direction, integrated over the z direction.
 
 **-plot_2d_xz:** will represent the concentration of a specific cluster at each time step as a function of the depth and z direction, integrated over the y direction.
+
+0D case
+-------
+
+**-start_stop:** same as in 1D.
+
+**-plot_perf:** same as in 1D.
+
+**-check_collapse:** same as in 1D.
+
+**-xenon_retention:** same as in 1D.
+
+**-plot_1d:** will represent at each timestep the size distribution of xenon clusters. 
