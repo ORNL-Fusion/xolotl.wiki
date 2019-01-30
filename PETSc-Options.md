@@ -1,9 +1,9 @@
-To solve the ADR equations Xolotl uses [PETSc](http://www.mcs.anl.gov/petsc/) (the Portable, Extensible Toolkit for Scientific Computation), and PETSc can be told what to do through PETSc options. The list of these options can be very long but here are gathered the ones that we consider important for Xolotl use. The [Preprocessor] generates default ones, but you can easily modify them by running the preprocessor with the --petscArg option followed by the PETSc options you want to use.
+To solve the ADR equations Xolotl uses [PETSc](http://www.mcs.anl.gov/petsc/) (the Portable, Extensible Toolkit for Scientific Computation), and PETSc can be told what to do through PETSc options. The list of these options can be very long but here are gathered the ones that we consider important for Xolotl use. The [Preprocessor] generates default ones, but you can easily modify them by running the preprocessor with the --petscArg option followed by the PETSc options you want to use, or simply modifying the text parameter file.
 
 Native PETSc Options
 --------------------
 
-**-ts_final_time:** sets the final time in second of the simulation. PETSc will stop the simulation once it reaches this value, this means that most of the time the real final time will be bigger than this value.
+**-ts_max_time:** sets the final time in second of the simulation. PETSc will stop the simulation once it reaches this value, this means that most of the time the real final time will be bigger than this value.
 
 **-ts_dt:** sets the value of the initial time step in second. The PETSc time-stepper method used in Xolotl is an adaptive one, which means that the length of the time step will change from a time step to another. This length is computed by PETSc and depends on the stiffness of the problem at a given time.
 
