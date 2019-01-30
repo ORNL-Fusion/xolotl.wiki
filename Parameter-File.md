@@ -2,14 +2,14 @@ This page provides a description of the different key words/lines used in the in
 
 **dimensions:** The number of dimensions for the simulation. Can be 0 (no dimension), 1, 2, 3. Note: 0 dimension cannot be run in parallel.\
 **grid:** The number of grid points in the x direction followed by the step size in nm. If in multidimension, it should be followed by the number of grid points in the y direction and step size, and in the z direction as well if necessary.\
-**boundary:** Boundary conditions at the surface followed by in the bulk: 1 for free surface and 0 for reflective boundary.\
+**boundary:** Boundary conditions at the surface followed by in the bulk: 1 for free surface and 0 for reflective boundary. Then for the sides in multidimensional, 1 for free surface, 0 for periodic.\
 **regularGrid:** If the user wants to use a regular grid in the x direction or not, "yes" or "no".\
 **voidPortion:** The portion of the grid (in %) that won't be material at the start of the simulation. It is room for the surface to grow.\
 **netParam:** Five integers are needed: the size of the largest He or Xe cluster in the network, largest D cluster, largest T cluster, the size of the largest vacancy, the size of the largest interstitial. Can be followed by "true" if the [phase-cut](http://scitation.aip.org/content/aip/journal/apl/102/1/10.1063/1.4773876) option is wanted.\
 **networkFile:** The name of the HDF5 file containing the network and the grid information. If this is used, "grid" and "netParam" are not needed anymore.\
 **process:** List of physical processes for the simulation (reaction, diff, advec, modifiedTM, movingSurface, bursting, attenuation). \
 **burstingDepth:** The depth (in nm) after which there is an exponential decrease in the probability of bursting (10.0 nm if nothing is specified).\
-**material:** The material used. The available options are {W100, W110, W111,  W211, TRIDYN, Fuel}, where W is for tungsten and the numbers correspond to the surface orientation. The five first ones are for the PSI case (irradiated by He ions at 200 eV) and the last one for the NE case (irradiated by Xe).\
+**material:** The material used. The available options are {W100, W110, W111,  W211, TRIDYN, Fuel}, where W is for tungsten and the numbers correspond to the surface orientation. The five first ones are for the PSI case (irradiated by He ions at 200 eV) and the last one for the NE case (irradiated by Xe). The only way to have incoming hydrogen is to use TRIDYN with an input tridyn.dat file.\
 **grouping:** The grouping parameters: the first integer is the size at which the grouping starts (HeV clusters in the PSI case, Xe in the NE case), the second is the first width of the groups (He for PSI, Xe for NE), and the third one in the second width of the groups (V for PSI).\
 **startTemp:** The temperature (in Kelvin) will be the constant. Its default value is 1000. If a second value is given this value will be used for a temperature gradient, interpreting the first value as the surface temperature and the second one as the bulk one.\
 **flux:** The value of the incoming flux in #/nm2/s. If the Fuel case is used it actually corresponds to the fission rate in #/nm3/s.\
