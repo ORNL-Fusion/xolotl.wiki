@@ -74,3 +74,8 @@ Sophie - Continuing to work on the dmda mirror for Xolotl grid for the Moose cou
 --------
 
 Sophie - Figuring out why HDF5 stays stuck on Eos. Working on next week's Xolotl tutorial.
+
+20190130
+--------
+
+Sophie - Rewriting the saving of the concentrations in 2D in the HDF5 file. Working on next week's Xolotl presentations.
