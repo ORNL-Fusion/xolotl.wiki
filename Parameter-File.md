@@ -17,6 +17,7 @@ This page provides a description of the different key words/lines used in the in
 **initialV:** The initial concentration of vacancies in the material (in #/nm3).\
 **sputtering:** The sputtering yield (in atoms/ion) that will be used.\
 **grain:** List of arguments for the grain boundaries. For instance Y 3.0 means that there will a GB in the Y direction at 3.0 nm.\
+**zeta:** The electronic stopping power value to select between the different fits for the re-solution of Xe.\
 **perfHandler:** Which set of performance handlers to use (std, dummy, os, papi).\
 **vizHandler:** Which set of visualization handlers to use (std, dummy).\
 **petscArgs:** The string of options needed by PETSc. See [PETSc Options](https://github.com/ORNL-Fusion/xolotl/wiki/petsc-options).
