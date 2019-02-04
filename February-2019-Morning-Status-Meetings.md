@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Trying the free GB with oblique geometry again.
+
+20190204
+--------
+
+Sophie - Writing a script to plot the temperature map in 2D.
