@@ -9,3 +9,8 @@ Sophie - Trying the free GB with oblique geometry again.
 --------
 
 Sophie - Writing a script to plot the temperature map in 2D.
+
+20190211
+--------
+
+Sophie - Checking the temperature evolution in 2D and looking at the stuck locations from the ITER runs.
