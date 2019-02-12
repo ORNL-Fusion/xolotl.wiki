@@ -14,3 +14,8 @@ Sophie - Writing a script to plot the temperature map in 2D.
 --------
 
 Sophie - Checking the temperature evolution in 2D and looking at the stuck locations from the ITER runs.
+
+20190212
+--------
+
+Sophie - Working on the coupling between Xolotl and MARMOT.
