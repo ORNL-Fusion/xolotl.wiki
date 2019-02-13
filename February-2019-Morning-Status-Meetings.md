@@ -19,3 +19,8 @@ Sophie - Checking the temperature evolution in 2D and looking at the stuck locat
 --------
 
 Sophie - Working on the coupling between Xolotl and MARMOT.
+
+20190213
+--------
+
+Sophie - Fixing the flux to the free surface GB. Looking at hydrogen desorption.
