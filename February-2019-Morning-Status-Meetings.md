@@ -24,3 +24,8 @@ Sophie - Working on the coupling between Xolotl and MARMOT.
 --------
 
 Sophie - Fixing the flux to the free surface GB. Looking at hydrogen desorption.
+
+20190215
+--------
+
+Sophie - Implementing the hydrogen desorption. Testing the coupling between phase field and Xolotl.
