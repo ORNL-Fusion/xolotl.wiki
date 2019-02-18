@@ -29,3 +29,8 @@ Sophie - Fixing the flux to the free surface GB. Looking at hydrogen desorption.
 --------
 
 Sophie - Implementing the hydrogen desorption. Testing the coupling between phase field and Xolotl.
+
+20190218
+--------
+
+Sophie - Continuing to test the coupling between phase field and Xolotl. Looking at locations with long times in the ITER runs.
