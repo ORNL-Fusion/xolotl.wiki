@@ -39,3 +39,8 @@ Sophie - Continuing to test the coupling between phase field and Xolotl. Looking
 --------
 
 Sophie - Continuing to implement the hydrogen desorption.
+
+20190220
+--------
+
+Sophie - Looking at the status of each ITER location from IPS. Finishing to implement the hydrogen desorption.
