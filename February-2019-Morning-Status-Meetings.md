@@ -44,3 +44,8 @@ Sophie - Continuing to implement the hydrogen desorption.
 --------
 
 Sophie - Looking at the status of each ITER location from IPS. Finishing to implement the hydrogen desorption.
+
+20190222
+--------
+
+Sophie - Checking the performance of 2D PETSc options on 1D heat flux. Investigating the double initialization in the NE coupling.
