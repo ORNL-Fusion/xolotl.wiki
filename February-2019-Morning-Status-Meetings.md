@@ -49,3 +49,8 @@ Sophie - Looking at the status of each ITER location from IPS. Finishing to impl
 --------
 
 Sophie - Checking the performance of 2D PETSc options on 1D heat flux. Investigating the double initialization in the NE coupling.
+
+20190225
+--------
+
+Sophie - Extending the PetscDMDAMesh to 3D for coupling with MOOSE.
