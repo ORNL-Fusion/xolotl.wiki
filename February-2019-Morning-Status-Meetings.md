@@ -54,3 +54,8 @@ Sophie - Checking the performance of 2D PETSc options on 1D heat flux. Investiga
 --------
 
 Sophie - Extending the PetscDMDAMesh to 3D for coupling with MOOSE.
+
+20190226
+--------
+
+Sophie - Testing the PetscDMDAMesh to 3D for coupling with MOOSE. 
