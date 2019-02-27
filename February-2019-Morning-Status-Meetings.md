@@ -59,3 +59,8 @@ Sophie - Extending the PetscDMDAMesh to 3D for coupling with MOOSE.
 --------
 
 Sophie - Testing the PetscDMDAMesh to 3D for coupling with MOOSE. 
+
+20190227
+--------
+
+Sophie - Starting to read the GB location from MOOSE for Xolotl. Testing He-H grouping with and without moments.
