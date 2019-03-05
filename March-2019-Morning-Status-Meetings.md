@@ -9,3 +9,8 @@ Sophie - Continuing on passing the GB locations from MOOSE to Xolotl and Testing
 --------
 
 Sophie - Testing the He-D-T grouping and cleaning up the examples of Xolotl MOOSE coupling.
+
+20190305
+--------
+
+Sophie - Continuing to test new He-D-T groupings. Looking at the re-solution with Xe_n.
