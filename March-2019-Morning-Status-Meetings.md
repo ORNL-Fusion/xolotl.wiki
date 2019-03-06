@@ -14,3 +14,8 @@ Sophie - Testing the He-D-T grouping and cleaning up the examples of Xolotl MOOS
 --------
 
 Sophie - Continuing to test new He-D-T groupings. Looking at the re-solution with Xe_n.
+
+20190306
+--------
+
+Sophie - Testing re-solution starting with a delay. 
