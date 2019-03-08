@@ -19,3 +19,8 @@ Sophie - Continuing to test new He-D-T groupings. Looking at the re-solution wit
 --------
 
 Sophie - Testing re-solution starting with a delay. 
+
+20190308
+--------
+
+Sophie - Checking the status of the ITER runs. Testing the re-solution with the new rate. 
