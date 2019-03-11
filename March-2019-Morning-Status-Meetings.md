@@ -24,3 +24,8 @@ Sophie - Testing re-solution starting with a delay.
 --------
 
 Sophie - Checking the status of the ITER runs. Testing the re-solution with the new rate. 
+
+20190311
+--------
+
+Sophie - Trying the Kokkos branch of Xolotl. Looking at the highest reaction rates in the PSI network.
