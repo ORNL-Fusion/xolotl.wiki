@@ -28,4 +28,9 @@ Sophie - Checking the status of the ITER runs. Testing the re-solution with the 
 20190311
 --------
 
-Sophie - Trying the Kokkos branch of Xolotl. Looking at the highest reaction rates in the PSI network.
+Sophie - Trying the Kokkos branch of Xolotl. Looking at the highest reaction rates in the PSI network. 
+
+20190312
+--------
+
+Sophie - Sending information to read HDF5 in Visit. Trying MOOSE coupling with irregular grid.
