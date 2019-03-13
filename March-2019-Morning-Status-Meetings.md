@@ -34,3 +34,8 @@ Sophie - Trying the Kokkos branch of Xolotl. Looking at the highest reaction rat
 --------
 
 Sophie - Sending information to read HDF5 in Visit. Trying MOOSE coupling with irregular grid.
+
+20190313
+--------
+
+Sophie - Trying Kokkos on different machines. Continuing to run MOOSE coupling with more realistic parameter.
