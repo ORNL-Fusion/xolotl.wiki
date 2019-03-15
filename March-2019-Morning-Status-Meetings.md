@@ -39,3 +39,8 @@ Sophie - Sending information to read HDF5 in Visit. Trying MOOSE coupling with i
 --------
 
 Sophie - Trying Kokkos on different machines. Continuing to run MOOSE coupling with more realistic parameter.
+
+20190315
+--------
+
+Sophie - Trying MOOSE coupling with different time steppers. Looking at the strange locations for ITER data.
