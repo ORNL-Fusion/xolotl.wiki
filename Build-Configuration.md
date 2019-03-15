@@ -213,11 +213,10 @@ VTK-m is a toolkit of scientific visualization algorithms for emerging processor
  
 > mkdir vtkm \
 cd vtkm \
-wget https://gitlab.kitware.com/vtk/vtk-m/-/archive/v1.3.0/vtk-m-v1.3.0.tar \
-tar -xf vtk-m-v1.3.0.tar \
+git clone https://gitlab.kitware.com/vtk/vtk-m.git \
 mkdir build \
 cd build \
-cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/VTKM ../vtk-m-v1.3.0 \
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/VTKM -DBUILD_SHARED_LIBS=OFF ../vtk-m \
 make -j 4 install 
  
 Once installed, all that is needed to enable the compilation of the visualization routines in Xolotl is to add the following flag to your cmake:
