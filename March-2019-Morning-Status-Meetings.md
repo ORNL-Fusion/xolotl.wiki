@@ -44,3 +44,8 @@ Sophie - Trying Kokkos on different machines. Continuing to run MOOSE coupling w
 --------
 
 Sophie - Trying MOOSE coupling with different time steppers. Looking at the strange locations for ITER data.
+
+20190318
+--------
+
+Sophie - Continuing to try MOOSE coupling with different time steppers and analyzing the ITER data.
