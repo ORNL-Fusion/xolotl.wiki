@@ -49,3 +49,8 @@ Sophie - Trying MOOSE coupling with different time steppers. Looking at the stra
 --------
 
 Sophie - Continuing to try MOOSE coupling with different time steppers and analyzing the ITER data.
+
+20190319
+--------
+
+Sophie - Looking at the PISCES data for surface growth. Working on analyzing 1D MOOSE coupling data.
