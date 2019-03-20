@@ -54,3 +54,8 @@ Sophie - Continuing to try MOOSE coupling with different time steppers and analy
 --------
 
 Sophie - Looking at the PISCES data for surface growth. Working on analyzing 1D MOOSE coupling data.
+
+20190320
+--------
+
+Sophie - Looking at XeRate and VacRate exchange data in MOOSE coupling.
