@@ -59,3 +59,8 @@ Sophie - Looking at the PISCES data for surface growth. Working on analyzing 1D 
 --------
 
 Sophie - Looking at XeRate and VacRate exchange data in MOOSE coupling.
+
+20190322
+--------
+
+Sophie - Setting up a simple case in 1D in MOOSE coupling to study grid and time stepping effect.
