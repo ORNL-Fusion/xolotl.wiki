@@ -64,3 +64,8 @@ Sophie - Looking at XeRate and VacRate exchange data in MOOSE coupling.
 --------
 
 Sophie - Setting up a simple case in 1D in MOOSE coupling to study grid and time stepping effect.
+
+20190325
+--------
+
+Sophie - Testing the grid and time stepping effects in 1D for MOOSE coupling. Working on the messy ITER simulations.
