@@ -69,3 +69,8 @@ Sophie - Setting up a simple case in 1D in MOOSE coupling to study grid and time
 --------
 
 Sophie - Testing the grid and time stepping effects in 1D for MOOSE coupling. Working on the messy ITER simulations.
+
+20190326
+--------
+
+Sophie - Continuing to test the grid and time stepping effects in 1D for MOOSE coupling and preparing a presentation.
