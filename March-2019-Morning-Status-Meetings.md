@@ -78,4 +78,4 @@ Sophie - Continuing to test the grid and time stepping effects in 1D for MOOSE c
 20190327
 --------
 
-Sophie - Finishing the presentation on initial MOOSE coupling.
+Sophie - Finishing the presentation on initial MOOSE coupling. Looking at the data/setup for the UCLA experiment.
