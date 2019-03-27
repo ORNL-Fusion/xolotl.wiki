@@ -74,3 +74,8 @@ Sophie - Testing the grid and time stepping effects in 1D for MOOSE coupling. Wo
 --------
 
 Sophie - Continuing to test the grid and time stepping effects in 1D for MOOSE coupling and preparing a presentation.
+
+20190327
+--------
+
+Sophie - Finishing the presentation on initial MOOSE coupling.
