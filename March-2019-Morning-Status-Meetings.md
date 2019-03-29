@@ -79,3 +79,8 @@ Sophie - Continuing to test the grid and time stepping effects in 1D for MOOSE c
 --------
 
 Sophie - Finishing the presentation on initial MOOSE coupling. Looking at the data/setup for the UCLA experiment.
+
+20190329
+--------
+
+Sophie - Looking at NE re-solution results and deuterium surface desorption.
