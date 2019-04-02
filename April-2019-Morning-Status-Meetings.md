@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Converting the He ITER data to HeDT data and starting pre-implented simulations.
+
+20190402
+--------
+
+Sophie - Continuing to work on the pre-implented simulations and the stuck cases in ITER.
