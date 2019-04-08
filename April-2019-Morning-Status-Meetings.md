@@ -19,3 +19,8 @@ Sophie - Starting the pre-implented simulations. Looking at what could cause the
 --------
 
 Sophie - Looking at the first results from the pre-implanted simulations. Running Dong-Uk case of residual Xe rate in Xolotl-MOOSE coupling.
+
+20190408
+--------
+
+Sophie - Analyzing the data from the Dong-Uk case of residual Xe rate in Xolotl-MOOSE coupling. Checking results from the 800H branch.
