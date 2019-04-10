@@ -29,3 +29,8 @@ Sophie - Analyzing the data from the Dong-Uk case of residual Xe rate in Xolotl-
 --------
 
 Sophie - Looking at the strange behavior of void diameters from the 800H branch. Continuing on the residual Xe rate in Xolotl-MOOSE coupling.
+
+20190410
+--------
+
+Sophie - Continuing to investigate the residual Xe rate in Xolotl-MOOSE coupling. Analyzing the data from ITER pre-implanted cases.
