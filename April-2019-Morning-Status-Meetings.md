@@ -34,3 +34,8 @@ Sophie - Looking at the strange behavior of void diameters from the 800H branch.
 --------
 
 Sophie - Continuing to investigate the residual Xe rate in Xolotl-MOOSE coupling. Analyzing the data from ITER pre-implanted cases.
+
+20190412
+--------
+
+Sophie - Looking at phase space data for IPS runs. Preparing for meeting with PETSc people.
