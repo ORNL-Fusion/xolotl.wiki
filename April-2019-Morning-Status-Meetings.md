@@ -39,3 +39,8 @@ Sophie - Continuing to investigate the residual Xe rate in Xolotl-MOOSE coupling
 --------
 
 Sophie - Looking at phase space data for IPS runs. Preparing for meeting with PETSc people.
+
+20190415
+--------
+
+Sophie - Preparing slides on Xolotl MOOSE coupling. Checking on IPS runs data.
