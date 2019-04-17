@@ -44,3 +44,8 @@ Sophie - Looking at phase space data for IPS runs. Preparing for meeting with PE
 --------
 
 Sophie - Preparing slides on Xolotl MOOSE coupling. Checking on IPS runs data.
+
+20190417
+--------
+
+Sophie - Adding desorption and bursting tracking to PSI case. Testing uniform grid with heat equation.
