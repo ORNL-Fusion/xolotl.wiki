@@ -135,7 +135,7 @@ To build Xolotl you now need to specify the PETSC_ARCH variable when running cma
 HDF5
 -----
 
-[HDF5](https://support.hdfgroup.org/HDF5/release/obtainsrc518.html#conf) is required for I/O in Xolotl and its dependencies. Use the following commands:
+[HDF5](https://portal.hdfgroup.org/display/support/Downloads) is required for I/O in Xolotl and its dependencies. Use the following commands:
 
 >./configure --prefix=/opt/hdf5 --enable-parallel \
 make \
