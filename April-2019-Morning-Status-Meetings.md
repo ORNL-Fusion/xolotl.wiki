@@ -49,3 +49,8 @@ Sophie - Preparing slides on Xolotl MOOSE coupling. Checking on IPS runs data.
 --------
 
 Sophie - Adding desorption and bursting tracking to PSI case. Testing uniform grid with heat equation.
+
+20190422
+--------
+
+Sophie - Updating the bursting model with hard cut-off depth and minimum helium size. Looking at the NE Booth model.
