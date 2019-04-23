@@ -54,3 +54,8 @@ Sophie - Adding desorption and bursting tracking to PSI case. Testing uniform gr
 --------
 
 Sophie - Updating the bursting model with hard cut-off depth and minimum helium size. Looking at the NE Booth model.
+
+20190423
+--------
+
+Sophie - Starting to compare pre-implanted data to pure tungsten. Continuing to work on the bursting model and data to save (desorption).
