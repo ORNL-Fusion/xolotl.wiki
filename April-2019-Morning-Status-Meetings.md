@@ -59,3 +59,8 @@ Sophie - Updating the bursting model with hard cut-off depth and minimum helium 
 --------
 
 Sophie - Starting to compare pre-implanted data to pure tungsten. Continuing to work on the bursting model and data to save (desorption).
+
+20190424
+--------
+
+Sophie - Setting up the Booth model case. Continuing to work on saving the surface desorption.
