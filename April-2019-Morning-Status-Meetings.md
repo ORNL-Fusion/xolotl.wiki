@@ -64,3 +64,8 @@ Sophie - Starting to compare pre-implanted data to pure tungsten. Continuing to 
 --------
 
 Sophie - Setting up the Booth model case. Continuing to work on saving the surface desorption.
+
+20190426
+--------
+
+Sophie - Testing the MOOSE coupling with re-solution. Working on the ITER stuck cases.
