@@ -69,3 +69,8 @@ Sophie - Setting up the Booth model case. Continuing to work on saving the surfa
 --------
 
 Sophie - Testing the MOOSE coupling with re-solution. Working on the ITER stuck cases.
+
+20190429
+--------
+
+Sophie - Continuing to test the MOOSE coupling with re-solution. Analyzing the ITER pre-implanted data.
