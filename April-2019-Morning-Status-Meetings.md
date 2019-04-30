@@ -74,3 +74,8 @@ Sophie - Testing the MOOSE coupling with re-solution. Working on the ITER stuck 
 --------
 
 Sophie - Continuing to test the MOOSE coupling with re-solution. Analyzing the ITER pre-implanted data.
+
+20190430
+--------
+
+Sophie - Running Booth model with fission rate. Testing PETSc options for stuck ITER runs.
