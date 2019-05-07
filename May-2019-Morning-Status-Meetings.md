@@ -9,3 +9,8 @@ Sophie - Gathering data about MOOSE coupling. Working of He-D-T grouping.
 --------
 
 Sophie - Investigating why Xolotl stops in MOOSE coupling.
+
+20190507
+--------
+
+Sophie - Continuing to investigate why Xolotl stops in MOOSE coupling.
