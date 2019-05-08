@@ -14,3 +14,8 @@ Sophie - Investigating why Xolotl stops in MOOSE coupling.
 --------
 
 Sophie - Continuing to investigate why Xolotl stops in MOOSE coupling.
+
+20190508
+--------
+
+Sophie - Continuing to investigate why Xolotl stops in MOOSE coupling. Looking at the He-D grouping negative concentrations.
