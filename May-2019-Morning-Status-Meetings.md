@@ -19,3 +19,8 @@ Sophie - Continuing to investigate why Xolotl stops in MOOSE coupling.
 --------
 
 Sophie - Continuing to investigate why Xolotl stops in MOOSE coupling. Looking at the He-D grouping negative concentrations.
+
+20190510
+--------
+
+Sophie - Updating the setup environment on Cori. Testing the time stepper in MOOSE coupling.
