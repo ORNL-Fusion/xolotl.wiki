@@ -24,3 +24,8 @@ Sophie - Continuing to investigate why Xolotl stops in MOOSE coupling. Looking a
 --------
 
 Sophie - Updating the setup environment on Cori. Testing the time stepper in MOOSE coupling.
+
+20190513
+--------
+
+Sophie - Working on the stuck simulation on ITER and on the He-D grouping.
