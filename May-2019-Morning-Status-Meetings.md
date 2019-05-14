@@ -29,3 +29,8 @@ Sophie - Updating the setup environment on Cori. Testing the time stepper in MOO
 --------
 
 Sophie - Working on the stuck simulation on ITER and on the He-D grouping.
+
+20190514
+--------
+
+Sophie - Running more simulations of MOOSE coupled with Xolotl to test where it is hanging. Checking for negative concentrations in the ITER simulations.
