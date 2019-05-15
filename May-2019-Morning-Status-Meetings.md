@@ -34,3 +34,8 @@ Sophie - Working on the stuck simulation on ITER and on the He-D grouping.
 --------
 
 Sophie - Running more simulations of MOOSE coupled with Xolotl to test where it is hanging. Checking for negative concentrations in the ITER simulations.
+
+20190515
+--------
+
+Sophie - Continuing to test why MOOSE coupled with Xolotl is hanging. Analyzing data from pre-implanted runs.
