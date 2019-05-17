@@ -39,3 +39,8 @@ Sophie - Running more simulations of MOOSE coupled with Xolotl to test where it 
 --------
 
 Sophie - Continuing to test why MOOSE coupled with Xolotl is hanging. Analyzing data from pre-implanted runs.
+
+20190517
+--------
+
+Sophie - Testing MOOSE-Xolotl with different time stepper. Analyzing data from stuck ITER runs.
