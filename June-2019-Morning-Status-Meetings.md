@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of June 2019.
+
+20190604
+--------
+
+Sophie - Launching simulations to study scaling of NE with GBs in 2D. Checking the status of ITER runs.
