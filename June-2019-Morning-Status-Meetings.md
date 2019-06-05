@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Launching simulations to study scaling of NE with GBs in 2D. Checking the status of ITER runs.
+
+20190605
+--------
+
+Sophie - Continuing the scaling study of NE with GBs in 2D. Writing an example to average HDF5 files.
