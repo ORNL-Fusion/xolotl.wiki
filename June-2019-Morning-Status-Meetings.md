@@ -9,3 +9,8 @@ Sophie - Launching simulations to study scaling of NE with GBs in 2D. Checking t
 --------
 
 Sophie - Continuing the scaling study of NE with GBs in 2D. Writing an example to average HDF5 files.
+
+20190607
+--------
+
+Sophie - Writing NE progress report on Xolotl development for coupling. Implementing minimum size for re-solution.
