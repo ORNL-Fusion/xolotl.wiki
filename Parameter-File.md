@@ -7,7 +7,7 @@ This page provides a description of the different key words/lines used in the in
 **voidPortion:** The portion of the grid (in %) that won't be material at the start of the simulation. It is room for the surface to grow.\
 **netParam:** Five integers are needed: the size of the largest He or Xe cluster in the network, largest D cluster, largest T cluster, the size of the largest vacancy, the size of the largest interstitial. Can be followed by "true" if the [phase-cut](http://scitation.aip.org/content/aip/journal/apl/102/1/10.1063/1.4773876) option is wanted.\
 **networkFile:** The name of the HDF5 file containing the network and the grid information. If this is used, "grid" and "netParam" are not needed anymore.\
-**process:** List of physical processes for the simulation (reaction, diff, advec, modifiedTM, movingSurface, bursting, attenuation). \
+**process:** List of physical processes for the simulation (reaction, diff, advec, modifiedTM, movingSurface, bursting, attenuation, resolution).\
 **burstingDepth:** The depth (in nm) after which there is an exponential decrease in the probability of bursting (10.0 nm if nothing is specified).\
 **material:** The material used. The available options are {W100, W110, W111,  W211, TRIDYN, Fuel}, where W is for tungsten and the numbers correspond to the surface orientation. The five first ones are for the PSI case (irradiated by He ions at 200 eV) and the last one for the NE case (irradiated by Xe). The only way to have incoming hydrogen is to use TRIDYN with an input tridyn.dat file.\
 **grouping:** The grouping parameters: the first integer is the size at which the grouping starts (HeV clusters in the PSI case, Xe in the NE case), the second is the first width of the groups (He for PSI, Xe for NE), and the third one in the second width of the groups (V for PSI).\
@@ -18,7 +18,7 @@ This page provides a description of the different key words/lines used in the in
 **sputtering:** The sputtering yield (in atoms/ion) that will be used.\
 **grain:** List of arguments for the grain boundaries. For instance Y 3.0 means that there will a GB in the Y direction at 3.0 nm.\
 **zeta:** The electronic stopping power value to select between the different fits for the re-solution of Xe.\
-**density:** Sets a density in nm-3 for the number of xenon per volume in a bubble for the NE case.\
+**density:** Sets a density in nm-3 for the number of xenon per volume in a bubble for the NE case (default is 10.162795276841 nm-3 as before).\
 **resoSize:** Minimum size for the re-solution process (default is 0).\ 
 **perfHandler:** Which set of performance handlers to use (std, dummy, os, papi).\
 **vizHandler:** Which set of visualization handlers to use (std, dummy).\
