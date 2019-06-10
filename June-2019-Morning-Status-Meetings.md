@@ -14,3 +14,8 @@ Sophie - Continuing the scaling study of NE with GBs in 2D. Writing an example t
 --------
 
 Sophie - Writing NE progress report on Xolotl development for coupling. Implementing minimum size for re-solution.
+
+20190610
+--------
+
+Sophie - Analyzing the location of the negative concentration in the ITER run. Adding bubble density option in NE.
