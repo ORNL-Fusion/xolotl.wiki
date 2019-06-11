@@ -19,3 +19,8 @@ Sophie - Writing NE progress report on Xolotl development for coupling. Implemen
 --------
 
 Sophie - Analyzing the location of the negative concentration in the ITER run. Adding bubble density option in NE.
+
+20190611
+--------
+
+Sophie - Implementing the dealing of negative dt in MOOSE coupling. Working on the MOOSE branch to understand why it is not taking the monitor PETSc options.
