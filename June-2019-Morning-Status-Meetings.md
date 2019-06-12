@@ -24,3 +24,8 @@ Sophie - Analyzing the location of the negative concentration in the ITER run. A
 --------
 
 Sophie - Implementing the dealing of negative dt in MOOSE coupling. Working on the MOOSE branch to understand why it is not taking the monitor PETSc options.
+
+20190612
+--------
+
+Sophie - Continuing to analyze the location of the negative concentration in the ITER run. 
