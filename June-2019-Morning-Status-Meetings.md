@@ -29,3 +29,8 @@ Sophie - Implementing the dealing of negative dt in MOOSE coupling. Working on t
 --------
 
 Sophie - Continuing to analyze the location of the negative concentration in the ITER run. 
+
+20190614
+--------
+
+Sophie - Starting to implement restart in the Xolotl MOOSE wrapped app. Working on setting the option database in the MOOSE branch.
