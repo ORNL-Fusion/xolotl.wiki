@@ -34,3 +34,8 @@ Sophie - Continuing to analyze the location of the negative concentration in the
 --------
 
 Sophie - Starting to implement restart in the Xolotl MOOSE wrapped app. Working on setting the option database in the MOOSE branch.
+
+20190617
+--------
+
+Sophie - Continuing to implement restart in the Xolotl MOOSE wrapped app. Working on setting the option database in the MOOSE branch. 
