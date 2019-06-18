@@ -39,3 +39,8 @@ Sophie - Starting to implement restart in the Xolotl MOOSE wrapped app. Working 
 --------
 
 Sophie - Continuing to implement restart in the Xolotl MOOSE wrapped app. Working on setting the option database in the MOOSE branch. 
+
+20190618
+--------
+
+Sophie - Continuing to implement restart in the Xolotl MOOSE wrapped app. Working on setting the option database in the MOOSE branch. 
