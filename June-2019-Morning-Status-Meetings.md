@@ -44,3 +44,8 @@ Sophie - Continuing to implement restart in the Xolotl MOOSE wrapped app. Workin
 --------
 
 Sophie - Continuing to implement restart in the Xolotl MOOSE wrapped app. Working on setting the option database in the MOOSE branch. 
+
+20190619
+--------
+
+Sophie - Continuing to implement restart in the Xolotl MOOSE wrapped app. Profiling the memory usage of re-solution.
