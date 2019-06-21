@@ -49,3 +49,8 @@ Sophie - Continuing to implement restart in the Xolotl MOOSE wrapped app. Workin
 --------
 
 Sophie - Continuing to implement restart in the Xolotl MOOSE wrapped app. Profiling the memory usage of re-solution.
+
+20190621
+--------
+
+Sophie - Continuing to implement restart in the Xolotl MOOSE wrapped app. Working on the stuck locations for ITER.
