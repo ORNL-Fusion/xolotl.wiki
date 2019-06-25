@@ -59,3 +59,8 @@ Sophie - Continuing to implement restart in the Xolotl MOOSE wrapped app. Workin
 --------
 
 Sophie - Working on the stuck locations for ITER. Looking at the strange behavior on the PISCES He runs.
+
+20190625
+--------
+
+Sophie - Working on the stuck locations for ITER. Building Xolotl in full debug mode, including dependencies.
