@@ -64,3 +64,8 @@ Sophie - Working on the stuck locations for ITER. Looking at the strange behavio
 --------
 
 Sophie - Working on the stuck locations for ITER. Building Xolotl in full debug mode, including dependencies.
+
+20190626
+--------
+
+Sophie - Gathering data from the pre-implanted runs and working on the stuck locations for ITER. 
