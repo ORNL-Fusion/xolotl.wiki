@@ -69,3 +69,8 @@ Sophie - Working on the stuck locations for ITER. Building Xolotl in full debug 
 --------
 
 Sophie - Gathering data from the pre-implanted runs and working on the stuck locations for ITER. 
+
+20190628
+--------
+
+Sophie - Running MOOSE coupled simulations and looking at the total Xe passed to MOOSE. Working on the stuck locations for ITER.
