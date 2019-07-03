@@ -9,3 +9,8 @@ Sophie - Analyzing the coupled simulation results and migrating to the ACF.
 --------
 
 Sophie - Working on why there is a divergence issue in the coupled code. Testing Cori and the ACF. Working on the ITER stuck simulations.
+
+20190703
+--------
+
+Sophie - Passing the volume fraction to MOOSE. Working on the ITER stuck simulations.
