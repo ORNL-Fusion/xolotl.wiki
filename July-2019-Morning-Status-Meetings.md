@@ -14,3 +14,8 @@ Sophie - Working on why there is a divergence issue in the coupled code. Testing
 --------
 
 Sophie - Passing the volume fraction to MOOSE. Working on the ITER stuck simulations.
+
+20190703
+--------
+
+Sophie - Working on the ITER stuck simulations. Starting the SciDAC poster.
