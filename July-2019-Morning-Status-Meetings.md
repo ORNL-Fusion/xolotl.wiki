@@ -15,7 +15,12 @@ Sophie - Working on why there is a divergence issue in the coupled code. Testing
 
 Sophie - Passing the volume fraction to MOOSE. Working on the ITER stuck simulations.
 
-20190703
+20190705
 --------
 
 Sophie - Working on the ITER stuck simulations. Starting the SciDAC poster.
+
+20190708
+--------
+
+Sophie - Analyzing the scaling of Xolotl NE in 2D. Continuing on the SciDAC poster.
