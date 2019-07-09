@@ -24,3 +24,8 @@ Sophie - Working on the ITER stuck simulations. Starting the SciDAC poster.
 --------
 
 Sophie - Analyzing the scaling of Xolotl NE in 2D. Continuing on the SciDAC poster.
+
+20190709
+--------
+
+Sophie - Working on the ITER stuck simulations, profiling the coupled code in Valgrind to find uninitialized variables.
