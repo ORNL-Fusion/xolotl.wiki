@@ -34,3 +34,8 @@ Sophie - Working on the ITER stuck simulations, profiling the coupled code in Va
 --------
 
 Sophie - Working on the PI SciDAC poster.
+
+20190712
+--------
+
+Sophie - Finishing the SciDAC poster. Implementing to skip the pre-loop for modified TM when not needed.
