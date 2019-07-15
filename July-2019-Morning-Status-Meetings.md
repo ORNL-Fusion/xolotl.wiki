@@ -39,3 +39,8 @@ Sophie - Working on the PI SciDAC poster.
 --------
 
 Sophie - Finishing the SciDAC poster. Implementing to skip the pre-loop for modified TM when not needed.
+
+20190715
+--------
+
+Sophie - Implementing Shashi's method of limiting small numbers in the solver. Checking the pre-implanted ITER runs.
