@@ -44,3 +44,8 @@ Sophie - Finishing the SciDAC poster. Implementing to skip the pre-loop for modi
 --------
 
 Sophie - Implementing Shashi's method of limiting small numbers in the solver. Checking the pre-implanted ITER runs.
+
+20190723
+--------
+
+Sophie - Testing the heat equation with different grids. Working on visualization data in 1D.
