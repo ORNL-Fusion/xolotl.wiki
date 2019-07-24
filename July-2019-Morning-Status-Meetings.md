@@ -49,3 +49,8 @@ Sophie - Implementing Shashi's method of limiting small numbers in the solver. C
 --------
 
 Sophie - Testing the heat equation with different grids. Working on visualization data in 1D.
+
+20190724
+--------
+
+Sophie - Working on the stuck ITER cases. Continuing to test the heat equation with different grids. 
