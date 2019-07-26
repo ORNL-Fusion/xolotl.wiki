@@ -54,3 +54,8 @@ Sophie - Testing the heat equation with different grids. Working on visualizatio
 --------
 
 Sophie - Working on the stuck ITER cases. Continuing to test the heat equation with different grids. 
+
+20190726
+--------
+
+Sophie - Gathering the differences between SPICES and Xolotl for 800H case. Trying to reproduce old modified trap mutation results.
