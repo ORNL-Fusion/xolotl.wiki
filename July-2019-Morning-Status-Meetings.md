@@ -58,4 +58,9 @@ Sophie - Working on the stuck ITER cases. Continuing to test the heat equation w
 20190726
 --------
 
-Sophie - Gathering the differences between SPICES and Xolotl for 800H case. Trying to reproduce old modified trap mutation results.
+Sophie - Gathering the differences between SPICES and Xolotl for 800H case. Trying to reproduce old modified trap mutation results. 
+
+20190729
+--------
+
+Sophie - Merging the 800H branch improvement on the NE network back to the trunk. Continuing to work on reproducing old modified trap mutation results.
