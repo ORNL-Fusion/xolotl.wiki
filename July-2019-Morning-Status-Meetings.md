@@ -64,3 +64,8 @@ Sophie - Gathering the differences between SPICES and Xolotl for 800H case. Tryi
 --------
 
 Sophie - Merging the 800H branch improvement on the NE network back to the trunk. Continuing to work on reproducing old modified trap mutation results.
+
+20190730
+--------
+
+Sophie - Recompiling on Cori. Continuing to work on reproducing old modified trap mutation results.
