@@ -69,3 +69,8 @@ Sophie - Merging the 800H branch improvement on the NE network back to the trunk
 --------
 
 Sophie - Recompiling on Cori. Continuing to work on reproducing old modified trap mutation results.
+
+20190731
+--------
+
+Sophie - Working on the SPICES Xolotl comparison and testing a shutdown cycle on the NE fuel.
