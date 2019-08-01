@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of August 2019.
+
+20190801
+--------
+
+Sophie - Analyzing the PISCES He data to check Xolotl is behaving correctly. Updating the MOOSE coupling branch with the latest improvements of the NE network.
