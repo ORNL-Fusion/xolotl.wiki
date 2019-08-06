@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Analyzing the PISCES He data to check Xolotl is behaving correctly. Updating the MOOSE coupling branch with the latest improvements of the NE network.
+
+20190806
+--------
+
+Sophie - Updating the MOOSE coupling branch with the latest improvements of the NE network. Continuing to work on PISCES and ITER data.
