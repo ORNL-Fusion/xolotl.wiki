@@ -9,3 +9,8 @@ Sophie - Analyzing the PISCES He data to check Xolotl is behaving correctly. Upd
 --------
 
 Sophie - Updating the MOOSE coupling branch with the latest improvements of the NE network. Continuing to work on PISCES and ITER data.
+
+20190807
+--------
+
+Sophie - Starting to test C++14. Continuing to work on PISCES and ITER data.
