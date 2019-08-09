@@ -14,3 +14,8 @@ Sophie - Updating the MOOSE coupling branch with the latest improvements of the 
 --------
 
 Sophie - Starting to test C++14. Continuing to work on PISCES and ITER data.
+
+20190809
+--------
+
+Sophie - Continuing to work on ITER data and heat equation. Checking the refinement of the grid script for the PISCES data.
