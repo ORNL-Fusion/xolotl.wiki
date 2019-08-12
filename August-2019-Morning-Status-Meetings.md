@@ -19,3 +19,8 @@ Sophie - Starting to test C++14. Continuing to work on PISCES and ITER data.
 --------
 
 Sophie - Continuing to work on ITER data and heat equation. Checking the refinement of the grid script for the PISCES data.
+
+20190812
+--------
+
+Sophie - Continuing to work on ITER data and heat equation. Testing Cori KNL.
