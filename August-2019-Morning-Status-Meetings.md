@@ -29,3 +29,8 @@ Sophie - Continuing to work on ITER data and heat equation. Testing Cori KNL.
 --------
 
 Sophie - Building MOOSE and Xolotl on Falcon. Testing the scaling of Xolotl PSI 1D.
+
+20190814
+--------
+
+Sophie - Testing MOOSE and Xolotl on Falcon. Continuing the scaling of Xolotl PSI 2D.
