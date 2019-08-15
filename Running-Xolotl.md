@@ -14,7 +14,7 @@ Time-Dependent Flux
 --------
 
 As briefly described in [Parameter File](https://github.com/ORNL-Fusion/xolotl/wiki/Parameter-File), it is possible to provide a time-dependent flux profile to Xolotl. Xolotl will read the information from the file which name is defined by the parameter file option "fluxFile", where the first column should correspond to the time in second and the second column to the flux amplitude in #/nm2/s. Here is an example:
->0.5 1.0e6
+>0.5 1.0e6\
 >1.0 5.0e5
 
 In this case, Xolotl will use a constant flux amplitude of 1.0e6 #/nm2/s from 0s to 0.5s, then a linear decreasing ramp from 0.5s to 1s, starting at 1.0e6 #/nm2/s and decreasing to 5.0e5 #/nm2/s, and for anytime larger than 1s the flux will be 5.0e5 #/nm2/s . 
@@ -23,7 +23,7 @@ Time-Dependent Temperature
 --------
 
 As briefly described in [Parameter File](https://github.com/ORNL-Fusion/xolotl/wiki/Parameter-File), it is possible to provide a time-dependent temperature profile to Xolotl. Similarly the the time-dependent flux, Xolotl will read the information from the file which name is defined by the parameter file option "tempFile", where the first column should correspond to the time in second and the second column to the temperature in K. It is important to note that the temperature will be the same on every grid point in Xolotl when using this option. Here is an example:
->0.5 1000
+>0.5 1000\
 >1.0 1500
 
 In this case, Xolotl will use a constant temperature of 1000 K from 0s to 0.5s, then a linear ramp from 0.5s to 1s, starting at 1000 K and increasing to 1500 K, and for anytime larger than 1s the temperature will be 1500 K .
