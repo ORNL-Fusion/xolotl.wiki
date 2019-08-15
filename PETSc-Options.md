@@ -35,9 +35,9 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-start_stop:** will create a HDF5 file storing the network and the cluster concentrations at each time step. If a number b is following the option, the concentrations will be written only every b seconds.
 
-**-helium_retention:** will compute and print the helium retention in the material at each time step.
+**-helium_retention:** will compute and print the helium, deuterium, and tritium integrated content in the material at each time step. It will also create a file named "retentionOut.txt" containing a new line per time step, where the first column is the fluence in #/nm2, the second the helium content in #/nm2, then the deuterium and tritium content, the three last columns correspond to the helium, deuterium, tritium amount that diffused to the bulk from the deepest grid point when the bulk boundary condition is a free surface.
 
-**-xenon_retention:** will compute and print the xenon retention in the material at each time step.
+**-xenon_retention:** will compute and print the xenon content in the material at each time step. A "retentionOut.txt" file is also created and contains one line per time step, where the first column is the time in s, the second column is the integrated xenon content in #/nm2, the third is the average radius, and the last one the average radius taking into account only the clusters of size larger than the parameter file option "radiusSize".
 
 **-plot_1d:** will represent at each timestep the size distribution of xenon clusters on the middle of the grid. 
     
