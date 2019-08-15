@@ -15,6 +15,7 @@ This page provides a description of the different key words/lines used in the in
 **heat:** To use the heat equation with an incoming heat flux at the surface. The first value should be the heat flux (in W nm-2) at the surface and the second one the temperature in the bulk (Kelvin).\
 **tempFile:** A temperature profile is given by the specified file, then linear interpolation is used to fit the data. (NOTE: If a temperature file is given, constant temperature should NOT be given).\
 **flux:** The value of the incoming flux in #/nm2/s. If the Fuel case is used it actually corresponds to the fission rate in #/nm3/s.\
+**fluxFile:** A time profile for the flux is given by the specified file, then linear interpolation is used to fit the data. (NOTE: If a flux profile file is given, a constant helium flux should NOT be given).\
 **initialV:** The initial concentration of vacancies in the material (in #/nm3).\
 **sputtering:** The sputtering yield (in atoms/ion) that will be used.\
 **grain:** List of arguments for the grain boundaries. For instance Y 3.0 means that there will a GB in the Y direction at 3.0 nm.\
