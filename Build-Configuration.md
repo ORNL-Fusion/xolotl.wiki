@@ -225,4 +225,4 @@ Once installed, all that is needed to enable the compilation of the visualizatio
 Running Xolotl
 =====
 
-You should now be able to run Xolotl and its preprocessor. Check out our page on [Running Xolotl](#running-xolotl).
+You should now be able to run Xolotl and its preprocessor. Check out our page on [Running Xolotl](https://github.com/ORNL-Fusion/xolotl/wiki/Running-Xolotl).
