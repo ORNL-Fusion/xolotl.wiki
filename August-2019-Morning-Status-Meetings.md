@@ -34,3 +34,8 @@ Sophie - Building MOOSE and Xolotl on Falcon. Testing the scaling of Xolotl PSI 
 --------
 
 Sophie - Testing MOOSE and Xolotl on Falcon. Continuing the scaling of Xolotl PSI 2D.
+
+20190816
+--------
+
+Sophie - Profiling Xolotl PSI in 2D. Working on improving the Wiki.
