@@ -28,38 +28,40 @@ Native PETSc Options
 Xolotl Specific Options
 -----------------------
 
-Additionally to the previous options, some are specific to Xolotl use. They will make PETSc set monitors that are defined in xolotlSolver/monitor/. To use these options you simply have to add them to the list of PETSc options. For the plotting ones, EAVL and MESA need to be installed and the visualization handler needs to be set to std (see [Preprocessor]). Different options are available for 1D, 2D, and 3D. Here are their descriptions.
+Additionally to the previous options, some are specific to Xolotl use. They will make PETSc set monitors that are defined in xolotlSolver/monitor/. To use these options you simply have to add them to the list of PETSc options. For the plotting ones, VTK-m need to be installed and the visualization handler needs to be set to std (see [Preprocessor]). Different options are available for 1D, 2D, and 3D. Some of the options are only meaningful for specific physics cases (PSI, NE, Iron, Alloy) reflecting the material that is modeled. Here are their descriptions.
 
 1D case
 -------
 
 **-start_stop:** will create a HDF5 file storing the network and the cluster concentrations at each time step. If a number b is following the option, the concentrations will be written only every b seconds.
 
-**-helium_retention:** will compute and print the helium, deuterium, and tritium integrated content in the material at each time step. It will also create a file named "retentionOut.txt" containing a new line per time step, where the first column is the fluence in #/nm2, the second the helium content in #/nm2, then the deuterium and tritium content, the three last columns correspond to the helium, deuterium, tritium amount that diffused to the bulk from the deepest grid point when the bulk boundary condition is a free surface.
+**-helium_retention:** will compute and print the helium, deuterium, and tritium integrated content in the material at each time step. It will also create a file named "retentionOut.txt" containing a new line per time step, where the first column is the fluence in #/nm2, the second the helium content in #/nm2, then the deuterium and tritium content, the three last columns correspond to the helium, deuterium, tritium amount that diffused to the bulk from the deepest grid point when the bulk boundary condition is a free surface. (PSI)
 
-**-xenon_retention:** will compute and print the xenon content in the material at each time step. A "retentionOut.txt" file is also created and contains one line per time step, where the first column is the time in s, the second column is the integrated xenon content in #/nm2, the third is the average radius, and the last one the average radius taking into account only the clusters of size larger than the parameter file option "radiusSize".
+**-xenon_retention:** will compute and print the xenon content in the material at each time step. A "retentionOut.txt" file is also created and contains one line per time step, where the first column is the time in s, the second column is the integrated xenon content in #/nm2, the third is the average radius, and the last one the average radius taking into account only the clusters of size larger than the parameter file option "radiusSize". (NE)
 
-**-plot_1d:** will represent at each timestep the size distribution of xenon clusters on the middle of the grid. 
+**-alloy:** will compute and write in a file at each time step: the time step number, the current time, the interstitial average density and average diameter, the vacancy average density and diameter, same with void, faulted and perfect loops, frank, followed by partial densities and diameter for void, faulted, perfect, frank, partial meaning that the average is computed starting with a minimum size defined by the parameter file option "radiusSize". (Alloy)
+
+**-plot_1d:** will represent at each timestep the size distribution of xenon clusters on the middle of the grid. (NE)
     
 **-plot_series:** will represent at each time step the concentration of the first 18 clusters in the network, with a different color for each of them.
 
-**-plot_2d:** will represent the concentration of all the He and HeV cluster in the network, at each depth and each timestep. One has to be careful when using this option because it can quickly create a huge number of files.
+**-plot_2d:** will represent the concentration of all the He and HeV cluster in the network, at each depth and each timestep. One has to be careful when using this option because it can quickly create a huge number of files. (PSI)
 
 **-plot_perf:** will represent the time given by the solver timer for each core. For this to work, one needs to run in parallel and have the performance handler set to std (see [Preprocessor]).
 
-**-max_cluster_conc:** will monitor when the biggest HeV cluster present in the network reaches a concentration of 1.0e-16 and prints the information when it happens.
+**-max_cluster_conc:** will monitor when the biggest HeV cluster present in the network reaches a concentration of 1.0e-16 and prints the information when it happens. (PSI)
 
-**-helium_cumul:** will compute the cumulative fraction of helium at each time step as a function of depth. 
+**-helium_cumul:** will compute the cumulative fraction of helium at each time step as a function of depth. (PSI)
 
-**-helium_conc:** will compute the concentration of helium at each time step as a function of depth. 
+**-helium_conc:** will compute the concentration of helium at each time step as a function of depth. (PSI)
 
-**-mean_size:** will compute average size of helium clusters at each time step as a function of depth. 
+**-mean_size:** will compute average size of helium clusters at each time step as a function of depth. (PSI)
 
-**-check_negative:** will check if there is a concentration smaller than -1.0e-14 and print it. If a number b is following the option, the concentrations will be checked only every b seconds.
+**-check_negative:** will check if there is a concentration which absolute value is smaller than a threshold (by default 1.0e-30) and will set it to the threshold if it is. If a number b is following the option, the threshold will be b.
 
 **-check_collapse:** will check if the time step decreases to a value smaller than 1.0e-16, or the given value, and stops the simulation if it does. It will also create a solverStatus.txt file at the end of the simulation describing why it stopped ("collapsed", "diverged", "good", "overgrid").
 
-**-tridyn:** will create an HDF5 file containing the total concentration of He, D, T, V, I, and temperature at each depth, at each time step.
+**-tridyn:** will create an HDF5 file containing the total concentration of He, D, T, V, I, and temperature at each depth, at each time step.  (PSI)
 
 2D case
 -------
@@ -108,4 +110,8 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-xenon_retention:** same as in 1D.
 
-**-plot_1d:** will represent at each timestep the size distribution of xenon clusters. 
+**-alloy:** same as in 1D.
+
+**-plot_1d:** will represent at each timestep the size distribution of xenon clusters. (NE)
+ 
+**-bubble:** will create a file at each time step containing the size or boundaries of each bubble followed by its concentration. (Iron)
