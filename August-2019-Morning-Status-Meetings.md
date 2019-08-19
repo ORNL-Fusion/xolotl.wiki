@@ -39,3 +39,8 @@ Sophie - Testing MOOSE and Xolotl on Falcon. Continuing the scaling of Xolotl PS
 --------
 
 Sophie - Profiling Xolotl PSI in 2D. Working on improving the Wiki.
+
+20190819
+--------
+
+Sophie - Testing a bi-modal distribution with re-solution in NE. Working on ITER stuck simulations.
