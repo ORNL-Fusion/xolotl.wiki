@@ -44,3 +44,8 @@ Sophie - Profiling Xolotl PSI in 2D. Working on improving the Wiki.
 --------
 
 Sophie - Testing a bi-modal distribution with re-solution in NE. Working on ITER stuck simulations.
+
+20190820
+--------
+
+Sophie - Testing Shashi's solution on grouping with moments. Working on ITER stuck simulations.
