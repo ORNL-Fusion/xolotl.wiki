@@ -49,3 +49,8 @@ Sophie - Testing a bi-modal distribution with re-solution in NE. Working on ITER
 --------
 
 Sophie - Testing Shashi's solution on grouping with moments. Working on ITER stuck simulations.
+
+20190821
+--------
+
+Sophie - Working on ITER stuck simulations. Testing Cori KNL.
