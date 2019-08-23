@@ -54,3 +54,8 @@ Sophie - Testing Shashi's solution on grouping with moments. Working on ITER stu
 --------
 
 Sophie - Working on ITER stuck simulations. Testing Cori KNL.
+
+20190823
+--------
+
+Sophie - Analyzing PISCES simulations, comparing regridded results to standard ones. Continuing boost program options implementation.
