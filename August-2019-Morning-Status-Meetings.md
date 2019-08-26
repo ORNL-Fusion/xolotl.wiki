@@ -59,3 +59,8 @@ Sophie - Working on ITER stuck simulations. Testing Cori KNL.
 --------
 
 Sophie - Analyzing PISCES simulations, comparing regridded results to standard ones. Continuing boost program options implementation.
+
+20190826
+--------
+
+Sophie - Improving the regridding script to start at the same depth as the original one. Continuing boost program options implementation.
