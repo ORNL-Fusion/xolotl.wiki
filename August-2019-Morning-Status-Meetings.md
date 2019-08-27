@@ -64,3 +64,8 @@ Sophie - Analyzing PISCES simulations, comparing regridded results to standard o
 --------
 
 Sophie - Improving the regridding script to start at the same depth as the original one. Continuing boost program options implementation.
+
+20190827
+--------
+
+Sophie - Analyzing the data from PSI 2D scaling. Working on D trapping model.
