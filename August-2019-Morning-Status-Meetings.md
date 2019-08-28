@@ -69,3 +69,8 @@ Sophie - Improving the regridding script to start at the same depth as the origi
 --------
 
 Sophie - Analyzing the data from PSI 2D scaling. Working on D trapping model.
+
+20190828
+--------
+
+Sophie - Starting to think about implementation of a dynamic grid.
