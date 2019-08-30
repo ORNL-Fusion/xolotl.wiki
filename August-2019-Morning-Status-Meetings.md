@@ -74,3 +74,8 @@ Sophie - Analyzing the data from PSI 2D scaling. Working on D trapping model.
 --------
 
 Sophie - Starting to think about implementation of a dynamic grid.
+
+20190830
+--------
+
+Sophie - Continuing the implementation of a dynamic grid (for surface growth first), and working on the heat equation cases.
