@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continuing the implementation of the growing dynamic grid and working on the heat equations.
+
+20190904
+--------
+
+Sophie - Continuing the implementation of the growing dynamic grid and working on the heat equations.
