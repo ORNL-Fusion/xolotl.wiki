@@ -9,3 +9,8 @@ Sophie - Continuing the implementation of the growing dynamic grid and working o
 --------
 
 Sophie - Continuing the implementation of the growing dynamic grid and working on the heat equations.
+
+20190906
+--------
+
+Sophie - Continuing to work on transferring the data from the solution vector for the dynamic grid. Testing the PSI case with Shashi's grid.
