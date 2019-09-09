@@ -14,3 +14,8 @@ Sophie - Continuing the implementation of the growing dynamic grid and working o
 --------
 
 Sophie - Continuing to work on transferring the data from the solution vector for the dynamic grid. Testing the PSI case with Shashi's grid.
+
+20190909
+--------
+
+Sophie - Testing the heat equation with different grids from Shashi. Create network for NE with initial bi-modal distribution.
