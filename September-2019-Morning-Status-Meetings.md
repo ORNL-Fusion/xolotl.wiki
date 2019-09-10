@@ -19,3 +19,8 @@ Sophie - Continuing to work on transferring the data from the solution vector fo
 --------
 
 Sophie - Testing the heat equation with different grids from Shashi. Create network for NE with initial bi-modal distribution.
+
+20190910
+--------
+
+Sophie - Setting-up 3D NE simulation to study strong scaling. Finishing reading Ane's ITER paper.
