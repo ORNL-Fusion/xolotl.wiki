@@ -100,7 +100,7 @@ PETSc
 
 [PETSc](http://www.mcs.anl.gov/petsc/) is used to solve the ADR equation in Xolotl. We build PETSc without debugging enabled. Xolotl now uses the "master" version of PETSc. You can download it (for instance in /opt/) using git with the following command:
 
-git clone https://bitbucket.org/petsc/petsc petsc
+git clone https://gitlab.com/petsc/petsc.git petsc
 
 Enter the petsc directory and build it using the following commands (hint: after the configure step, PETSc will print you what to execute):
 
