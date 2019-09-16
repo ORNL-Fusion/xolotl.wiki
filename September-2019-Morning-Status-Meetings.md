@@ -24,3 +24,8 @@ Sophie - Testing the heat equation with different grids from Shashi. Create netw
 --------
 
 Sophie - Setting-up 3D NE simulation to study strong scaling. Finishing reading Ane's ITER paper.
+
+20190916
+--------
+
+Sophie - Comparing results with cell centered to previous results. Working on 3D scaling error message.
