@@ -29,3 +29,8 @@ Sophie - Setting-up 3D NE simulation to study strong scaling. Finishing reading 
 --------
 
 Sophie - Comparing results with cell centered to previous results. Working on 3D scaling error message.
+
+20190917
+--------
+
+Sophie - Changing the advection and trap-mutation handlers to only use the local grid. 
