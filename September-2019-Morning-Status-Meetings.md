@@ -34,3 +34,8 @@ Sophie - Comparing results with cell centered to previous results. Working on 3D
 --------
 
 Sophie - Changing the advection and trap-mutation handlers to only use the local grid. 
+
+20190918
+--------
+
+Sophie - Finishing to implement cell centered scheme. Testing suggestions on heat equation.
