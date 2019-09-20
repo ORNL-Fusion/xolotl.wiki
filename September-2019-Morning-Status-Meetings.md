@@ -39,3 +39,8 @@ Sophie - Changing the advection and trap-mutation handlers to only use the local
 --------
 
 Sophie - Finishing to implement cell centered scheme. Testing suggestions on heat equation.
+
+20190920
+--------
+
+Sophie - Scaling larger case in 3D for NE. Thinking about simplified model for PSI, tracking only the average sizes for He and V.
