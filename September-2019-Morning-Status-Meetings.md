@@ -45,7 +45,7 @@ Sophie - Finishing to implement cell centered scheme. Testing suggestions on hea
 
 Sophie - Scaling larger case in 3D for NE. Thinking about simplified model for PSI, tracking only the average sizes for He and V.
 
-20190920
+20190923
 --------
 
 Sophie - Working on 3D NE case.
