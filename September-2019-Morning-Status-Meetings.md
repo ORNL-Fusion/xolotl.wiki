@@ -49,3 +49,8 @@ Sophie - Scaling larger case in 3D for NE. Thinking about simplified model for P
 --------
 
 Sophie - Working on 3D NE case.
+
+20190924
+--------
+
+Sophie - Continuing to work on 3D NE case and on the dynamic grid to transfer data in parallel.
