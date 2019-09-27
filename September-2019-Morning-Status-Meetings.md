@@ -59,3 +59,8 @@ Sophie - Continuing to work on 3D NE case and on the dynamic grid to transfer da
 --------
 
 Sophie - Trying allgather of the PETSc data for the dynamic grid. Looking at the differences between SPICES and Xolotl.
+
+20190927
+--------
+
+Sophie - Continuing to investigate the 3D NE scaling. Working on grid refinement in dynamic grid.
