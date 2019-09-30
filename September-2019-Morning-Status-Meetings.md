@@ -64,3 +64,8 @@ Sophie - Trying allgather of the PETSc data for the dynamic grid. Looking at the
 --------
 
 Sophie - Continuing to investigate the 3D NE scaling. Working on grid refinement in dynamic grid.
+
+20190930
+--------
+
+Sophie - Gathering data about creating a bi-modal distribution in NE. Merging the boost program option branch and adding an intermittent flux option.
