@@ -219,7 +219,7 @@ cd build \
 cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/VTKM -DBUILD_SHARED_LIBS=OFF ../vtk-m \
 make -j 4 install 
  
-Once installed, all that is needed to enable the compilation of the visualization routines in Xolotl is to add the following flag to your cmake:
+Once installed, all that is needed to enable the compilation of the visualization routines in Xolotl is to add the following flag to your cmake (using the absolute path):
 -DVTKM_DIR=/opt/VTKM
 
 Running Xolotl
