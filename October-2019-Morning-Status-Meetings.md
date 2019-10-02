@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continuing on the intermittent flux option and on the dynamic grid refinement.
+
+20191002
+--------
+
+Sophie - Continuing on the dynamic grid refinement and updating the MOOSE branch with all the recent changes.
