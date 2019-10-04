@@ -9,3 +9,8 @@ Sophie - Continuing on the intermittent flux option and on the dynamic grid refi
 --------
 
 Sophie - Continuing on the dynamic grid refinement and updating the MOOSE branch with all the recent changes.
+
+20191004
+--------
+
+Sophie - Making the dynamic grid refinement work in parallel. Adding heterogenous nucleation term in NE.
