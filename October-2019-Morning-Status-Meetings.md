@@ -19,3 +19,8 @@ Sophie - Making the dynamic grid refinement work in parallel. Adding heterogenou
 --------
 
 Sophie - Continuing to add the heterogenous nucleation term in NE and understanding the 3D scaling.
+
+20191008
+--------
+
+Sophie - Continuing to add the heterogenous nucleation term in NE and exposing more parameters for UQ.
