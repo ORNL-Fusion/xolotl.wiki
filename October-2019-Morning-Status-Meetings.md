@@ -24,3 +24,8 @@ Sophie - Continuing to add the heterogenous nucleation term in NE and understand
 --------
 
 Sophie - Continuing to add the heterogenous nucleation term in NE and exposing more parameters for UQ.
+
+20191009
+--------
+
+Sophie - Exposing more parameters for UQ and working on the dynamic grid comparison with previous results.
