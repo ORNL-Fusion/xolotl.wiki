@@ -29,3 +29,8 @@ Sophie - Continuing to add the heterogenous nucleation term in NE and exposing m
 --------
 
 Sophie - Exposing more parameters for UQ and working on the dynamic grid comparison with previous results.
+
+20191011
+--------
+
+Sophie - Finishing to make the dynamic grid work with restart. Working on 3D scaling in NE.
