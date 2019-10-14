@@ -34,3 +34,8 @@ Sophie - Exposing more parameters for UQ and working on the dynamic grid compari
 --------
 
 Sophie - Finishing to make the dynamic grid work with restart. Working on 3D scaling in NE.
+
+20191014
+--------
+
+Sophie - Improving benchmark PETSc options and add a 2D one. Checking the boundary conditions in the monitors.
