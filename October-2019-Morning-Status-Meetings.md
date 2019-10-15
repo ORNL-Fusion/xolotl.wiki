@@ -39,3 +39,8 @@ Sophie - Finishing to make the dynamic grid work with restart. Working on 3D sca
 --------
 
 Sophie - Improving benchmark PETSc options and add a 2D one. Checking the boundary conditions in the monitors.
+
+20191015
+--------
+
+Sophie - Starting to test the dynamic grid on physics cases. Investigating the 800H case struggle.
