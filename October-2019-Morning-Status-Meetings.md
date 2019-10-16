@@ -44,3 +44,8 @@ Sophie - Improving benchmark PETSc options and add a 2D one. Checking the bounda
 --------
 
 Sophie - Starting to test the dynamic grid on physics cases. Investigating the 800H case struggle.
+
+20191016
+--------
+
+Sophie - Continuing to investigate the 800H case struggle. Running heterogeneous nucleation to longer times.
