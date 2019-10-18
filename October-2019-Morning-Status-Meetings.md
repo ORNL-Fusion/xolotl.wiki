@@ -49,3 +49,8 @@ Sophie - Starting to test the dynamic grid on physics cases. Investigating the 8
 --------
 
 Sophie - Continuing to investigate the 800H case struggle. Running heterogeneous nucleation to longer times.
+
+20191018
+--------
+
+Sophie - Continuing to investigate the 800H case struggle. Implementing refining grid for increasing surface dynamic grid.
