@@ -54,3 +54,8 @@ Sophie - Continuing to investigate the 800H case struggle. Running heterogeneous
 --------
 
 Sophie - Continuing to investigate the 800H case struggle. Implementing refining grid for increasing surface dynamic grid.
+
+20191021
+--------
+
+Sophie - Continuing to investigate the 800H case struggle and cleaning up the dynamic grid branch.
