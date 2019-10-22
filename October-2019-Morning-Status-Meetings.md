@@ -59,3 +59,8 @@ Sophie - Continuing to investigate the 800H case struggle. Implementing refining
 --------
 
 Sophie - Continuing to investigate the 800H case struggle and cleaning up the dynamic grid branch.
+
+20191022
+--------
+
+Sophie - Continuing to investigate the 800H case struggle and starting to add the coefs to the plsm branch.
