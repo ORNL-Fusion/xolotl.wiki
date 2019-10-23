@@ -64,3 +64,8 @@ Sophie - Continuing to investigate the 800H case struggle and cleaning up the dy
 --------
 
 Sophie - Continuing to investigate the 800H case struggle and starting to add the coefs to the plsm branch.
+
+20191023
+--------
+
+Sophie - Continuing to add the coefs to the plsm branch and work on the 800H case.
