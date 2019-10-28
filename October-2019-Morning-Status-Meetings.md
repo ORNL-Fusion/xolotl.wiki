@@ -74,3 +74,8 @@ Sophie - Continuing to add the coefs to the plsm branch and work on the 800H cas
 --------
 
 Sophie - Continuing on the 800H case and testing the NE coupling code in 3D.
+
+20191028
+--------
+
+Sophie - Fixing the linking issues for the coupling code in NE and continuing on the 800H case.
