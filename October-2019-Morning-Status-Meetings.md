@@ -79,3 +79,8 @@ Sophie - Continuing on the 800H case and testing the NE coupling code in 3D.
 --------
 
 Sophie - Fixing the linking issues for the coupling code in NE and continuing on the 800H case.
+
+20191029
+--------
+
+Sophie - Running NE coupled code simulations with the grain tracker. Profiling TSSetFromOption in 3D.
