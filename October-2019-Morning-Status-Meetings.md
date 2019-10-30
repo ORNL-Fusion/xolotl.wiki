@@ -84,3 +84,8 @@ Sophie - Fixing the linking issues for the coupling code in NE and continuing on
 --------
 
 Sophie - Running NE coupled code simulations with the grain tracker. Profiling TSSetFromOption in 3D.
+
+20191030
+--------
+
+Sophie - Tracking what is causing the string error in NE coupling. Looking at the heterogeneous nucleation rates.
