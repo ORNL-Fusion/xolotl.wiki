@@ -9,3 +9,8 @@ Sophie - Adding the kinetics for interstitial to study pulsed fluxes. Running NE
 --------
 
 Sophie - Setting up shared space on Falcon for coupled code. Re-running simulations with heterogeneous nucleation with the correct rate.
+
+20191115
+--------
+
+Sophie - Working on the reaction fluxes for plsm branch. Testing the 800H case with new PETSc options.
