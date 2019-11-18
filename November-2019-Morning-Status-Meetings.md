@@ -14,3 +14,8 @@ Sophie - Setting up shared space on Falcon for coupled code. Re-running simulati
 --------
 
 Sophie - Working on the reaction fluxes for plsm branch. Testing the 800H case with new PETSc options.
+
+20191118
+--------
+
+Sophie - Working on the reaction partial derivatives for plsm branch. Checking the state of the bubble bursting in 2D and 3D.
