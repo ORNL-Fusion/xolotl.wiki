@@ -19,3 +19,8 @@ Sophie - Working on the reaction fluxes for plsm branch. Testing the 800H case w
 --------
 
 Sophie - Working on the reaction partial derivatives for plsm branch. Checking the state of the bubble bursting in 2D and 3D.
+
+20191119
+--------
+
+Sophie - Continuing to work on the reaction partial derivatives for plsm branch. Updating the 800H branch.
