@@ -24,3 +24,8 @@ Sophie - Working on the reaction partial derivatives for plsm branch. Checking t
 --------
 
 Sophie - Continuing to work on the reaction partial derivatives for plsm branch. Updating the 800H branch.
+
+20191120
+--------
+
+Sophie - Working on the 1st moment prefactors for plsm branch. Merging master into the 800H branch.
