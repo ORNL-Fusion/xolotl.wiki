@@ -29,3 +29,8 @@ Sophie - Continuing to work on the reaction partial derivatives for plsm branch.
 --------
 
 Sophie - Working on the 1st moment prefactors for plsm branch. Merging master into the 800H branch.
+
+20191122
+--------
+
+Sophie - Adding bursting and network options to the min-size-bursting branch. Reverting the dynamic branch not to use TSReset. Starting on solver handler for plsm.
