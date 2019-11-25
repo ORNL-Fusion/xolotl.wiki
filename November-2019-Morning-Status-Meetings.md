@@ -34,3 +34,8 @@ Sophie - Working on the 1st moment prefactors for plsm branch. Merging master in
 --------
 
 Sophie - Adding bursting and network options to the min-size-bursting branch. Reverting the dynamic branch not to use TSReset. Starting on solver handler for plsm.
+
+20191125
+--------
+
+Sophie - Working on experimental solver handler in plsm branch.
