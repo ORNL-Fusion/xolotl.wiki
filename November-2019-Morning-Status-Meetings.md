@@ -39,3 +39,8 @@ Sophie - Adding bursting and network options to the min-size-bursting branch. Re
 --------
 
 Sophie - Working on experimental solver handler in plsm branch.
+
+20191129
+--------
+
+Sophie - Working on the partial derivatives in the experimental solver handler in plsm branch.
