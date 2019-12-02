@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of December 2019.
+
+20191202
+--------
+
+Sophie - Analyzing the dynamic branch data. Working on connectivity in the plsm branch.
