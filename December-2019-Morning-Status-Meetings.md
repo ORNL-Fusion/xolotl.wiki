@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Analyzing the dynamic branch data. Working on connectivity in the plsm branch.
+
+20191203
+--------
+
+Sophie - Continuing to work on connectivity in plsm branch. Investigating 3D NE issues.
