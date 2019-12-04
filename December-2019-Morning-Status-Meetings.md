@@ -9,3 +9,8 @@ Sophie - Analyzing the dynamic branch data. Working on connectivity in the plsm 
 --------
 
 Sophie - Continuing to work on connectivity in plsm branch. Investigating 3D NE issues.
+
+20191204
+--------
+
+Sophie - Continuing to work on connectivity in plsm branch and the  3D NE issues.
