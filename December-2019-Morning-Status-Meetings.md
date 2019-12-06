@@ -14,3 +14,8 @@ Sophie - Continuing to work on connectivity in plsm branch. Investigating 3D NE 
 --------
 
 Sophie - Continuing to work on connectivity in plsm branch and the  3D NE issues.
+
+20191206
+--------
+
+Sophie - Adding reactions to the plsm branch. Testing the set-up for pulsed cases.
