@@ -24,3 +24,8 @@ Sophie - Adding reactions to the plsm branch. Testing the set-up for pulsed case
 --------
 
 Sophie - Continuing to test the set-up for pulsed cases. Working on the 3D NE case.
+
+20191210
+--------
+
+Sophie - Working on the 3D NE case. Adding special cases for I reactions in plsm network.
