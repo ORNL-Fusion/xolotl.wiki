@@ -29,3 +29,8 @@ Sophie - Continuing to test the set-up for pulsed cases. Working on the 3D NE ca
 --------
 
 Sophie - Working on the 3D NE case. Adding special cases for I reactions in plsm network.
+
+20191211
+--------
+
+Sophie - Continuing on cases with I in plsm network. Plotting the results from the heat flux study with new parameters.
