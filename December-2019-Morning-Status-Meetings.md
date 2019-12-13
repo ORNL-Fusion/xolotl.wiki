@@ -34,3 +34,8 @@ Sophie - Working on the 3D NE case. Adding special cases for I reactions in plsm
 --------
 
 Sophie - Continuing on cases with I in plsm network. Plotting the results from the heat flux study with new parameters.
+
+20191213
+--------
+
+Sophie - Continuing on cases with I in plsm network for coefs. Looking at T diffusion for ITER simulations.
