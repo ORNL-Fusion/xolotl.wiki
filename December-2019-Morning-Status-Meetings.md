@@ -39,3 +39,8 @@ Sophie - Continuing on cases with I in plsm network. Plotting the results from t
 --------
 
 Sophie - Continuing on cases with I in plsm network for coefs. Looking at T diffusion for ITER simulations.
+
+20191216
+--------
+
+Sophie - Continuing to study the T diffusion for ITER simulations. Profile 3D NE with Valgrind.
