@@ -44,3 +44,8 @@ Sophie - Continuing on cases with I in plsm network for coefs. Looking at T diff
 --------
 
 Sophie - Continuing to study the T diffusion for ITER simulations. Profile 3D NE with Valgrind.
+
+20191217
+--------
+
+Sophie - Building plsm on Iguazu to test different compilers. Starting 3D coupled code simulations.
