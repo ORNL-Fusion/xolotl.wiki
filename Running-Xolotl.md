@@ -10,6 +10,11 @@ Running in parallel:
 
 This will work from any other directory if Xolotl is on your path. 
 
+Grid Constraints
+--------
+
+Because we are using PETSc as the solver and that it takes care of the MPI parallelization, there are a couple constraints to the grid geometry that can be used. The first one is that there should not be too few grid points per MPI process when running in parallel, in 1D it means that we should have at least 2 grid points per process. The second one is that in 3D, the number of grid points in the Y and Z direction should be a multiple of 3 (2*stencil_width + 1). The code will give an error if these rules are not respected.
+
 Time-Dependent Flux
 --------
 
