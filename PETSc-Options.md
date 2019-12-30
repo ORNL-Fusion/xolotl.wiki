@@ -1,4 +1,4 @@
-To solve the ADR equations Xolotl uses [PETSc](http://www.mcs.anl.gov/petsc/) (the Portable, Extensible Toolkit for Scientific Computation), and PETSc can be told what to do through PETSc options. The list of these options can be very long but here are gathered the ones that we consider important for Xolotl use. The [Preprocessor] generates default ones, but you can easily modify them by running the preprocessor with the --petscArg option followed by the PETSc options you want to use, or simply modifying the text parameter file.
+To solve the ADR equations Xolotl uses [PETSc](http://www.mcs.anl.gov/petsc/) (the Portable, Extensible Toolkit for Scientific Computation), and PETSc can be told what to do through PETSc options. The list of these options can be very long but here are gathered the ones that we consider important for Xolotl use. The [Benchmark Problems](https://github.com/ORNL-Fusion/xolotl/wiki/Benchmark-Problems) give you default ones and you can easily change them by modifying the text parameter file.
 
 Native PETSc Options
 --------------------
