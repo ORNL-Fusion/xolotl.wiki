@@ -24,6 +24,12 @@ Native PETSc Options
 
 **Preconditioner options (bis):** if the gamg preconditioner is used and the "Have un-symmetric graph (apparently)." PETSc error appears, add **-fieldsplit_1_pc_gamg_threshold -1** to the list of PETSc option like what the PETSc comment suggest. It should solve your problem.
 
+**-snes_force_iteration:** forces the SNES solver to take at least one iteration regardless of the initial residual norm. Can be useful in case the solution vector stops changing with time but should be changing.
+
+**-snes_stol:** convergence tolerance in terms of the norm of the change in the solution between steps. Can be useful in case the solution vector stops changing with time but should be changing.
+
+**-ts_adapt_time_step_increase_delay:** the number of timesteps to wait after a decrease in the timestep due to failed solver before increasing the time step. Can be useful in case the solution vector stops changing with time but should be changing.
+
 
 Xolotl Specific Options
 -----------------------
@@ -35,7 +41,7 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-start_stop:** will create a HDF5 file storing the network and the cluster concentrations at each time step. If a number b is following the option, the concentrations will be written only every b seconds.
 
-**-helium_retention:** will compute and print the helium, deuterium, and tritium integrated content in the material at each time step. It will also create a file named "retentionOut.txt" containing a new line per time step, where the first column is the fluence in #/nm2, the second the helium content in #/nm2, then the deuterium and tritium content, the three last columns correspond to the helium, deuterium, tritium amount that diffused to the bulk from the deepest grid point when the bulk boundary condition is a free surface. (PSI)
+**-helium_retention:** will compute and print the helium, deuterium, tritium, vacancy, and interstitial integrated content in the material at each time step. It will also create a file named "retentionOut.txt" containing a new line per time step, where the first column is the fluence in #/nm2, the second the helium content in #/nm2, then the deuterium, tritium, vacancy, and interstitial content, the three last columns correspond to the helium, deuterium, tritium, vacancy, interstitial amount that diffused to the bulk from the deepest grid point when the bulk boundary condition is a free surface. (PSI)
 
 **-xenon_retention:** will compute and print the xenon content in the material at each time step. A "retentionOut.txt" file is also created and contains one line per time step, where the first column is the time in s, the second column is the integrated xenon content in #/nm2, the third is the average radius, and the last one the average radius taking into account only the clusters of size larger than the parameter file option "radiusSize". (NE)
 
@@ -49,19 +55,13 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-plot_perf:** will represent the time given by the solver timer for each core. For this to work, one needs to run in parallel and have the performance handler set to std (see [Preprocessor]).
 
-**-max_cluster_conc:** will monitor when the biggest HeV cluster present in the network reaches a concentration of 1.0e-16 and prints the information when it happens. (PSI)
-
-**-helium_cumul:** will compute the cumulative fraction of helium at each time step as a function of depth. (PSI)
-
-**-helium_conc:** will compute the concentration of helium at each time step as a function of depth. (PSI)
-
-**-mean_size:** will compute average size of helium clusters at each time step as a function of depth. (PSI)
-
 **-check_negative:** will check if there is a concentration which absolute value is smaller than a threshold (by default 1.0e-30) and will set it to the threshold if it is. If a number b is following the option, the threshold will be b.
 
 **-check_collapse:** will check if the time step decreases to a value smaller than 1.0e-16, or the given value, and stops the simulation if it does. It will also create a solverStatus.txt file at the end of the simulation describing why it stopped ("collapsed", "diverged", "good", "overgrid").
 
 **-tridyn:** will create an HDF5 file containing the total concentration of He, D, T, V, I, and temperature at each depth, at each time step.  (PSI)
+
+**-temp_profile:** will create the tempProf.txt file which first line corresponds to the grid points location, and each following line is the temperature at each grid point for this timestep.
 
 2D case
 -------
