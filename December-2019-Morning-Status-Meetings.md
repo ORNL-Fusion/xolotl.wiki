@@ -49,3 +49,8 @@ Sophie - Continuing to study the T diffusion for ITER simulations. Profile 3D NE
 --------
 
 Sophie - Building plsm on Iguazu to test different compilers. Starting 3D coupled code simulations.
+
+20191230
+--------
+
+Sophie - Continuing to test 3D NE simulation (both coupling and stand alone profiling). Generating input files for He keV case.
