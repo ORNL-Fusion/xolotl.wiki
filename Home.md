@@ -7,7 +7,6 @@ Here are some of the pages that may be of interest to you:
 
 [Build Configuration](https://github.com/ORNL-Fusion/xolotl/wiki/Build-Configuration)\
 [Running Xolotl](https://github.com/ORNL-Fusion/xolotl/wiki/Running-Xolotl)\
-[Preprocessor](https://github.com/ORNL-Fusion/xolotl/wiki/Preprocessor)\
 [Parameter File](https://github.com/ORNL-Fusion/xolotl/wiki/Parameter-File)\
 [PETSc Options](https://github.com/ORNL-Fusion/xolotl/wiki/PETSc-Options)\
 [Benchmark Problems](https://github.com/ORNL-Fusion/xolotl/wiki/Benchmark-Problems)\
