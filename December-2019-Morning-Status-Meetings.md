@@ -54,3 +54,8 @@ Sophie - Building plsm on Iguazu to test different compilers. Starting 3D couple
 --------
 
 Sophie - Continuing to test 3D NE simulation (both coupling and stand alone profiling). Generating input files for He keV case.
+
+20191231
+--------
+
+Sophie - Trying to fix the the composition initialization issue with clang in the plsm branch. Adding a He desorption monitor option.
