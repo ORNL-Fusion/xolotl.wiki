@@ -9,3 +9,8 @@ Sophie - Continuing scaling study of 2D/3D NE. Checking the reactions in plsm.
 --------
 
 Sophie - Analyzing the dynamic grid data. Working on creating a grouped network in plsm.
+
+20200107
+--------
+
+Sophie - Continuing to work on grouped network in plsm. Investigating the PETSc error in the coupled code.
