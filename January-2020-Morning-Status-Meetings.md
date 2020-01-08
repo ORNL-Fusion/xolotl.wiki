@@ -14,3 +14,8 @@ Sophie - Analyzing the dynamic grid data. Working on creating a grouped network 
 --------
 
 Sophie - Continuing to work on grouped network in plsm. Investigating the PETSc error in the coupled code.
+
+20200108
+--------
+
+Sophie - Continuing to work on grouped network in plsm and investigating the PETSc error in the coupled code.
