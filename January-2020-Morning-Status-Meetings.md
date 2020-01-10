@@ -19,3 +19,8 @@ Sophie - Continuing to work on grouped network in plsm. Investigating the PETSc 
 --------
 
 Sophie - Continuing to work on grouped network in plsm and investigating the PETSc error in the coupled code.
+
+20200110
+--------
+
+Sophie - Connecting the plsm network to the rest of the code, continuing to investigate the PETSc error in the coupled code.
