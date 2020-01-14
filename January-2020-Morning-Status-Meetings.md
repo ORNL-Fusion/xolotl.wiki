@@ -29,3 +29,8 @@ Sophie - Connecting the plsm network to the rest of the code, continuing to inve
 --------
 
 Sophie - Fixing the partial derivatives in plsm branch. Starting on the NE network implementation.
+
+20200114
+--------
+
+Sophie - Running 0D NE simulations with and without re-solution. Continuing on the NE network plsm implementation.
