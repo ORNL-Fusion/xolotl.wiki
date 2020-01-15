@@ -34,3 +34,8 @@ Sophie - Fixing the partial derivatives in plsm branch. Starting on the NE netwo
 --------
 
 Sophie - Running 0D NE simulations with and without re-solution. Continuing on the NE network plsm implementation.
+
+20200115
+--------
+
+Sophie - Working on the issue with rates in plsm NE network and face to face presentation.
