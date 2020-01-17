@@ -39,3 +39,8 @@ Sophie - Running 0D NE simulations with and without re-solution. Continuing on t
 --------
 
 Sophie - Working on the issue with rates in plsm NE network and face to face presentation.
+
+20200117
+--------
+
+Sophie - Working on the face to face presentation.
