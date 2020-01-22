@@ -49,3 +49,8 @@ Sophie - Working on the face to face presentation.
 --------
 
 Sophie - Working on the face to face presentation and continuing on the rate in NE plsm.
+
+20200122
+--------
+
+Sophie - Working on the rates in NE plsm.
