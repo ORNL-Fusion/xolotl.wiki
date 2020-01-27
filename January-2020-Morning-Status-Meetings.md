@@ -54,3 +54,8 @@ Sophie - Working on the face to face presentation and continuing on the rate in 
 --------
 
 Sophie - Working on the rates in NE plsm.
+
+20200127
+--------
+
+Sophie - Working on the rates in NE plsm and starting on DD's bubble bursting.
