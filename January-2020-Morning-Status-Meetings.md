@@ -64,3 +64,8 @@ Sophie - Working on the rates in NE plsm and starting on DD's bubble bursting.
 --------
 
 Sophie - Working on DD's bubble bursting and installing plsm branch with CUDA.
+
+20200129
+--------
+
+Sophie - Continuing on DD's bubble bursting and testing the plsm branch with CUDA.
