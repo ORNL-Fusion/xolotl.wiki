@@ -69,3 +69,8 @@ Sophie - Working on DD's bubble bursting and installing plsm branch with CUDA.
 --------
 
 Sophie - Continuing on DD's bubble bursting and testing the plsm branch with CUDA.
+
+20200131
+--------
+
+Sophie - Running the NE coupled code with gperftools, looking at the boundary conditions.
