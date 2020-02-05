@@ -8,4 +8,9 @@ Sophie - Continuing to try to run the NE coupled code with gperftools. Investiga
 20200204
 --------
 
-Sophie - Profiling NE coupled code with gperftools and compiling MOOSE with it on Falcon. Working on network factor for plsm.
+Sophie - Profiling NE coupled code with gperftools and compiling MOOSE with it on Falcon. Working on network factory for plsm.
+
+20200205
+--------
+
+Sophie - Working on the network factory for plsm and on saving bursting data in HDF5.
