@@ -14,3 +14,8 @@ Sophie - Profiling NE coupled code with gperftools and compiling MOOSE with it o
 --------
 
 Sophie - Working on the network factory for plsm and on saving bursting data in HDF5.
+
+20200210
+--------
+
+Sophie - Comparing data from the dynamic grid branch. Working on diffusion and advection in the plsm branch.
