@@ -19,3 +19,8 @@ Sophie - Working on the network factory for plsm and on saving bursting data in 
 --------
 
 Sophie - Comparing data from the dynamic grid branch. Working on diffusion and advection in the plsm branch.
+
+20200211
+--------
+
+Sophie - Working on the erosion with the dynamic grid branch and on diffusion and advection in the plsm branch.
