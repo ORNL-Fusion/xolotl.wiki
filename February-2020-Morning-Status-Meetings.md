@@ -24,3 +24,8 @@ Sophie - Comparing data from the dynamic grid branch. Working on diffusion and a
 --------
 
 Sophie - Working on the erosion with the dynamic grid branch and on diffusion and advection in the plsm branch.
+
+20200212
+--------
+
+Sophie - Fixing the tests in plsm branch. Looking at the boundary conditions for NE coupling.
