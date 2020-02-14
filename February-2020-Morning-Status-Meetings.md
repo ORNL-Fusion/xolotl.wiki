@@ -29,3 +29,8 @@ Sophie - Working on the erosion with the dynamic grid branch and on diffusion an
 --------
 
 Sophie - Fixing the tests in plsm branch. Looking at the boundary conditions for NE coupling.
+
+20200214
+--------
+
+Sophie - Updating the modified reactions with plsm network. 
