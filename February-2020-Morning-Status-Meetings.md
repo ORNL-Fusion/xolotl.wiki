@@ -39,3 +39,8 @@ Sophie - Updating the modified reactions with plsm network.
 --------
 
 Sophie - Testing the modified reactions in 0D in the plsm branch and updating the tests. Gathering data on the dynamic surface.
+
+20200221
+--------
+
+Sophie - Continuing to test the modified reactions in 0D in the plsm branch.
