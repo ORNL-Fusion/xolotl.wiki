@@ -44,3 +44,8 @@ Sophie - Testing the modified reactions in 0D in the plsm branch and updating th
 --------
 
 Sophie - Continuing to test the modified reactions in 0D in the plsm branch.
+
+20200224
+--------
+
+Sophie - Continuing to test the modified reactions in 0D in the plsm branch and cleaning up the tests.
