@@ -54,3 +54,8 @@ Sophie - Continuing to test the modified reactions in 0D in the plsm branch and 
 --------
 
 Sophie - Continuing to test the modified reactions in 0D in the plsm branch.
+
+20200226
+--------
+
+Sophie - Starting on the experimental network in 1D.
