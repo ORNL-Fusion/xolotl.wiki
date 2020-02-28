@@ -59,3 +59,8 @@ Sophie - Continuing to test the modified reactions in 0D in the plsm branch.
 --------
 
 Sophie - Starting on the experimental network in 1D.
+
+20200228
+--------
+
+Sophie - Continuing to work on the experimental network in 1D. Looking at using less memory in the pulsed cases.
