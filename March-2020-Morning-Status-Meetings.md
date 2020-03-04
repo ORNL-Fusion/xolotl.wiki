@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continuing to test the PSI experimental network in 1D.
+
+20200304
+--------
+
+Sophie - Continuing to test the PSI experimental network in 1D and looking at a limit for the I diffusion.
