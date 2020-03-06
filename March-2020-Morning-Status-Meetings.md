@@ -9,3 +9,8 @@ Sophie - Continuing to test the PSI experimental network in 1D.
 --------
 
 Sophie - Continuing to test the PSI experimental network in 1D and looking at a limit for the I diffusion.
+
+20200306
+--------
+
+Sophie - Continuing to test the PSI experimental network in 1D and looking at the I flux at the surface.
