@@ -14,3 +14,8 @@ Sophie - Continuing to test the PSI experimental network in 1D and looking at a 
 --------
 
 Sophie - Continuing to test the PSI experimental network in 1D and looking at the I flux at the surface.
+
+20200309
+--------
+
+Sophie - Working on the bubble bursting in the experimental network and looking at the I flux at the surface.
