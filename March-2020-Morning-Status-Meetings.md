@@ -19,3 +19,8 @@ Sophie - Continuing to test the PSI experimental network in 1D and looking at th
 --------
 
 Sophie - Working on the bubble bursting in the experimental network and looking at the I flux at the surface.
+
+20200310
+--------
+
+Sophie - Working on the grouping in the experimental PSI network. Restarting some bursting simulations.
