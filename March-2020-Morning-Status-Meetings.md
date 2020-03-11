@@ -24,3 +24,8 @@ Sophie - Working on the bubble bursting in the experimental network and looking 
 --------
 
 Sophie - Working on the grouping in the experimental PSI network. Restarting some bursting simulations.
+
+20200311
+--------
+
+Sophie - Continuing to work on the grouping in the experimental PSI network. 
