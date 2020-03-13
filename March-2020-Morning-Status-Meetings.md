@@ -29,3 +29,8 @@ Sophie - Working on the grouping in the experimental PSI network. Restarting som
 --------
 
 Sophie - Continuing to work on the grouping in the experimental PSI network. 
+
+20200313
+--------
+
+Sophie - Continuing to test the grouping coefficients in the experimental network. 
