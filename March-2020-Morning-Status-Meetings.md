@@ -33,4 +33,9 @@ Sophie - Continuing to work on the grouping in the experimental PSI network.
 20200313
 --------
 
-Sophie - Continuing to test the grouping coefficients in the experimental network. 
+Sophie - Continuing to test the grouping coefficients in the experimental network.  
+
+20200316
+--------
+
+Sophie - Testing the PSI benchmark with experimental network.
