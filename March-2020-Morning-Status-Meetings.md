@@ -38,4 +38,9 @@ Sophie - Continuing to test the grouping coefficients in the experimental networ
 20200316
 --------
 
-Sophie - Testing the PSI benchmark with experimental network.
+Sophie - Testing the PSI benchmark with experimental network.  
+
+20200317
+--------
+
+Sophie - Working on the full PSI phasespace grouping in the experimental network.
