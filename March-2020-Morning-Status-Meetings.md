@@ -49,3 +49,8 @@ Sophie - Working on the full PSI phasespace grouping in the experimental network
 --------
 
 Sophie - Working on the HeDV phasespace grouping in the experimental network. Analyzing 2D coupled simulations.
+
+20200320
+--------
+
+Sophie - Working on the HeDV phasespace grouping in the experimental network and the VTK visualization.
