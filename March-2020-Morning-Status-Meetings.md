@@ -54,3 +54,8 @@ Sophie - Working on the HeDV phasespace grouping in the experimental network. An
 --------
 
 Sophie - Working on the HeDV phasespace grouping in the experimental network and the VTK visualization.
+
+20200323
+--------
+
+Sophie - Working on the HeDV phasespace grouping with the help of the visualization.
