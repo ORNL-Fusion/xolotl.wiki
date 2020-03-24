@@ -59,3 +59,8 @@ Sophie - Working on the HeDV phasespace grouping in the experimental network and
 --------
 
 Sophie - Working on the HeDV phasespace grouping with the help of the visualization.
+
+20200324
+--------
+
+Sophie - Working on the HeDTV phasespace grouping with the help of the visualization. Adding monitor for the largest cluster concentration in MOOSE branch.
