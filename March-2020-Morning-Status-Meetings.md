@@ -64,3 +64,8 @@ Sophie - Working on the HeDV phasespace grouping with the help of the visualizat
 --------
 
 Sophie - Working on the HeDTV phasespace grouping with the help of the visualization. Adding monitor for the largest cluster concentration in MOOSE branch.
+
+20200325
+--------
+
+Sophie - Cleaning up the HeDTV grouping in plsm branch. Re-running longer 2D NE coupling simulations.
