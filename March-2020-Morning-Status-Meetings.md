@@ -69,3 +69,8 @@ Sophie - Working on the HeDTV phasespace grouping with the help of the visualiza
 --------
 
 Sophie - Cleaning up the HeDTV grouping in plsm branch. Re-running longer 2D NE coupling simulations.
+
+20200327
+--------
+
+Sophie - Creating a new branch for U-Zr material. Updating the HDF5 file with experimental network.
