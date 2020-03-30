@@ -74,3 +74,8 @@ Sophie - Cleaning up the HeDTV grouping in plsm branch. Re-running longer 2D NE 
 --------
 
 Sophie - Creating a new branch for U-Zr material. Updating the HDF5 file with experimental network.
+
+20200330
+--------
+
+Sophie - Continuing to update the HDF5 file with experimental network.
