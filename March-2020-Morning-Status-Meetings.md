@@ -79,3 +79,8 @@ Sophie - Creating a new branch for U-Zr material. Updating the HDF5 file with ex
 --------
 
 Sophie - Continuing to update the HDF5 file with experimental network.
+
+20200331
+--------
+
+Sophie - Starting the implementation of the Fe network in experimental. Continuing to test the too large concentration option in the NE coupling code.
