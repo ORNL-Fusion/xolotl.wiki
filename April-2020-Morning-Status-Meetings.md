@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Testing the implementation of the Fe network in experimental. Continuing to test the too large concentration option in the NE coupling code.
+
+20200403
+--------
+
+Sophie - Investigating the NE system test with cuda. Writing introduction to Xolotl for NE paper. Testing PETSc createDMDA with given node per process.
