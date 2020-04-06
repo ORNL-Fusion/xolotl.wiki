@@ -9,3 +9,8 @@ Sophie - Testing the implementation of the Fe network in experimental. Continuin
 --------
 
 Sophie - Investigating the NE system test with cuda. Writing introduction to Xolotl for NE paper. Testing PETSc createDMDA with given node per process.
+
+20200406
+--------
+
+Sophie - Adding modified reaction to experimental iron case and working on grouping.
