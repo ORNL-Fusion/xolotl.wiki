@@ -14,3 +14,8 @@ Sophie - Investigating the NE system test with cuda. Writing introduction to Xol
 --------
 
 Sophie - Adding modified reaction to experimental iron case and working on grouping.
+
+20200407
+--------
+
+Sophie - Continuing to add modified reaction to experimental iron case and working on grouping.
