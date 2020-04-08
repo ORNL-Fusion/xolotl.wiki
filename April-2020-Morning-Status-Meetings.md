@@ -19,3 +19,8 @@ Sophie - Adding modified reaction to experimental iron case and working on group
 --------
 
 Sophie - Continuing to add modified reaction to experimental iron case and working on grouping.
+
+20200408
+--------
+
+Sophie - Writing scripts for bursting data and interstitial to the surface for the bursting branch, and for network subpaving in plsm.
