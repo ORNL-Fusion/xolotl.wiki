@@ -24,3 +24,8 @@ Sophie - Continuing to add modified reaction to experimental iron case and worki
 --------
 
 Sophie - Writing scripts for bursting data and interstitial to the surface for the bursting branch, and for network subpaving in plsm.
+
+20200413
+--------
+
+Sophie - Plotting rates for MeV project. Moving re-solution to experimental network.
