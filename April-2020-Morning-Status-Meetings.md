@@ -29,3 +29,8 @@ Sophie - Writing scripts for bursting data and interstitial to the surface for t
 --------
 
 Sophie - Plotting rates for MeV project. Moving re-solution to experimental network.
+
+20200414
+--------
+
+Sophie - Adding toString for species enum. Preparing presentation for NE telecon.
