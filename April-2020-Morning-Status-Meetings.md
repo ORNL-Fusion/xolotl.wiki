@@ -34,3 +34,8 @@ Sophie - Plotting rates for MeV project. Moving re-solution to experimental netw
 --------
 
 Sophie - Adding toString for species enum. Preparing presentation for NE telecon.
+
+20200415
+--------
+
+Sophie - Finishing script to plot phasespace from HDF5 file. Continuing re-solution implementation in experimental network.
