@@ -39,3 +39,8 @@ Sophie - Adding toString for species enum. Preparing presentation for NE telecon
 --------
 
 Sophie - Finishing script to plot phasespace from HDF5 file. Continuing re-solution implementation in experimental network.
+
+20200417
+--------
+
+Sophie - Creating a map between HeV network up to 250 to HeDTV up to 50. Adding NE options to experimental network.
