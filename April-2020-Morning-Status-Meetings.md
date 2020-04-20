@@ -44,3 +44,8 @@ Sophie - Finishing script to plot phasespace from HDF5 file. Continuing re-solut
 --------
 
 Sophie - Creating a map between HeV network up to 250 to HeDTV up to 50. Adding NE options to experimental network.
+
+20200420
+--------
+
+Sophie - Continuing to add options to experimental network, converting PISCES network to BPO.
