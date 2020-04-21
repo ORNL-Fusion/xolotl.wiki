@@ -49,3 +49,8 @@ Sophie - Creating a map between HeV network up to 250 to HeDTV up to 50. Adding 
 --------
 
 Sophie - Continuing to add options to experimental network, converting PISCES network to BPO.
+
+20200420
+--------
+
+Sophie - Starting on iron grouping with variable size in experimental network.
