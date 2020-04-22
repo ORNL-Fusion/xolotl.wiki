@@ -54,3 +54,8 @@ Sophie - Continuing to add options to experimental network, converting PISCES ne
 --------
 
 Sophie - Starting on iron grouping with variable size in experimental network.
+
+20200422
+--------
+
+Sophie - Making presentation for NE coupling meeting.
