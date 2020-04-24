@@ -59,3 +59,8 @@ Sophie - Starting on iron grouping with variable size in experimental network.
 --------
 
 Sophie - Making presentation for NE coupling meeting.
+
+20200424
+--------
+
+Sophie - Continuing on iron grouping with variable size in experimental network.
