@@ -64,3 +64,8 @@ Sophie - Making presentation for NE coupling meeting.
 --------
 
 Sophie - Continuing on iron grouping with variable size in experimental network.
+
+20200427
+--------
+
+Sophie - Continuing on iron grouping with variable size in experimental network. Testing NE coupling restart in 3D.
