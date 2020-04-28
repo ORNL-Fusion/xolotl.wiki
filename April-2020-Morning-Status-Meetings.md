@@ -69,3 +69,8 @@ Sophie - Continuing on iron grouping with variable size in experimental network.
 --------
 
 Sophie - Continuing on iron grouping with variable size in experimental network. Testing NE coupling restart in 3D.
+
+20200428
+--------
+
+Sophie - Continuing on iron grouping with variable size in experimental network. Creating small tests for NE coupling.
