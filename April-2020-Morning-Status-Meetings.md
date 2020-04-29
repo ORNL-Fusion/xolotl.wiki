@@ -74,3 +74,8 @@ Sophie - Continuing on iron grouping with variable size in experimental network.
 --------
 
 Sophie - Continuing on iron grouping with variable size in experimental network. Creating small tests for NE coupling.
+
+20200429
+--------
+
+Sophie - Continuing on iron grouping with variable size in experimental network. Attending IPS tutorial.
