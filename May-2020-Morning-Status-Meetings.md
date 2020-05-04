@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Running NE 2D simulations to test the timestep. Continuing on plsm iron network with grouping.
+
+20200504
+--------
+
+Sophie - Continuing to analyze the NE 2D simulation timesteps,and checking the re-solution rates in plsm.
