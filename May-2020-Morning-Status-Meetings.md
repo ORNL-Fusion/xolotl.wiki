@@ -8,4 +8,9 @@ Sophie - Running NE 2D simulations to test the timestep. Continuing on plsm iron
 20200504
 --------
 
-Sophie - Continuing to analyze the NE 2D simulation timesteps,and checking the re-solution rates in plsm.
+Sophie - Continuing to analyze the NE 2D simulation timesteps, and checking the re-solution rates in plsm.
+
+20200505
+--------
+
+Sophie - Testing the Fe case with larger networks. Looking at homogeneous re-solution.
