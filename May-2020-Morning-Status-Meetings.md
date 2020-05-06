@@ -14,3 +14,8 @@ Sophie - Continuing to analyze the NE 2D simulation timesteps, and checking the 
 --------
 
 Sophie - Testing the Fe case with larger networks. Looking at homogeneous re-solution.
+
+20200506
+--------
+
+Sophie - Starting to implement full bubble destruction re-solution. Finishing to convert the files for PISCES BPO.
