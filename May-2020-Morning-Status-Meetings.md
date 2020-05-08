@@ -19,3 +19,8 @@ Sophie - Testing the Fe case with larger networks. Looking at homogeneous re-sol
 --------
 
 Sophie - Starting to implement full bubble destruction re-solution. Finishing to convert the files for PISCES BPO.
+
+20200508
+--------
+
+Sophie - Trying the CADNA library for round-off errors in cuda version. Analyzing time step data for NE coupling.
