@@ -24,3 +24,8 @@ Sophie - Starting to implement full bubble destruction re-solution. Finishing to
 --------
 
 Sophie - Trying the CADNA library for round-off errors in cuda version. Analyzing time step data for NE coupling.
+
+20200511
+--------
+
+Sophie - Continuing to analyze time step data and testing iron case with larger networks.
