@@ -29,3 +29,8 @@ Sophie - Trying the CADNA library for round-off errors in cuda version. Analyzin
 --------
 
 Sophie - Continuing to analyze time step data and testing iron case with larger networks.
+
+20200512
+--------
+
+Sophie - Finishing to analyze time step data. Thinking about the 800H case in plsm. Working on partial re-solution.
