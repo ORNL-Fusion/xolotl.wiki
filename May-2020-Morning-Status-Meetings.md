@@ -34,3 +34,8 @@ Sophie - Continuing to analyze time step data and testing iron case with larger 
 --------
 
 Sophie - Finishing to analyze time step data. Thinking about the 800H case in plsm. Working on partial re-solution.
+
+20200513
+--------
+
+Sophie - Starting to add the 800H case in plsm. Creating tests for NE code coupling.
