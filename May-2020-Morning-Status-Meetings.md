@@ -39,3 +39,8 @@ Sophie - Finishing to analyze time step data. Thinking about the 800H case in pl
 --------
 
 Sophie - Starting to add the 800H case in plsm. Creating tests for NE code coupling.
+
+20200515
+--------
+
+Sophie - Continuing to add the 800H case in plsm and making tests for NE code coupling.
