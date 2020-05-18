@@ -44,3 +44,8 @@ Sophie - Starting to add the 800H case in plsm. Creating tests for NE code coupl
 --------
 
 Sophie - Continuing to add the 800H case in plsm and making tests for NE code coupling.
+
+20200518
+--------
+
+Sophie - Continuing to add tests for NE code coupling and working on the 800H rates in plsm.
