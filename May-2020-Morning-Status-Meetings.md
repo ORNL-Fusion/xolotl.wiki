@@ -54,3 +54,8 @@ Sophie - Continuing to add tests for NE code coupling and working on the 800H ra
 --------
 
 Sophie - Finishing 800H case in plsm and merging master in that branch.
+
+20200520
+--------
+
+Sophie - Profiling the NE coupling code for memory leaks and continuing on tests.
