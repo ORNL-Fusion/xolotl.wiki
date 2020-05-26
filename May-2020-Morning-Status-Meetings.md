@@ -59,3 +59,8 @@ Sophie - Finishing 800H case in plsm and merging master in that branch.
 --------
 
 Sophie - Profiling the NE coupling code for memory leaks and continuing on tests.
+
+20200526
+--------
+
+Sophie - Profiling the NE coupling code with in-situ performance infrastructure. Cleaning-up folders in plsm branch.
