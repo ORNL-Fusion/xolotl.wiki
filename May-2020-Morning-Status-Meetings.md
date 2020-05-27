@@ -64,3 +64,8 @@ Sophie - Profiling the NE coupling code for memory leaks and continuing on tests
 --------
 
 Sophie - Profiling the NE coupling code with in-situ performance infrastructure. Cleaning-up folders in plsm branch.
+
+20200527
+--------
+
+Sophie - Reading about licenses. Profiling memory usage of the NE coupling code with different network sizes.
