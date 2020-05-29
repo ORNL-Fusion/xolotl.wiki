@@ -69,3 +69,8 @@ Sophie - Profiling the NE coupling code with in-situ performance infrastructure.
 --------
 
 Sophie - Reading about licenses. Profiling memory usage of the NE coupling code with different network sizes.
+
+20200529
+--------
+
+Sophie - Investigating why the coupling code jobs keep being killed on Falcon. Finishing the partial re-solution.
