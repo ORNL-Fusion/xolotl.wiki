@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of June 2020.
+
+20200601
+--------
+
+Sophie - Updating dynamic grid results and memory leaks for NE coupling code.
