@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Updating dynamic grid results and memory leaks for NE coupling code.
+
+20200602
+--------
+
+Sophie - Adding plsm network tests and working on the NE review presentation.
