@@ -9,3 +9,8 @@ Sophie - Updating dynamic grid results and memory leaks for NE coupling code.
 --------
 
 Sophie - Adding plsm network tests and working on the NE review presentation.
+
+20200603
+--------
+
+Sophie - Continuing on plsm network tests and figuring out why checking the GB vectors in coupling gives a segfault.
