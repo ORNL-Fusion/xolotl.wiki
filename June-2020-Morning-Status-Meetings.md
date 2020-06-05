@@ -14,3 +14,8 @@ Sophie - Adding plsm network tests and working on the NE review presentation.
 --------
 
 Sophie - Continuing on plsm network tests and figuring out why checking the GB vectors in coupling gives a segfault.
+
+20200605
+--------
+
+Sophie - Cleaning the monitors in plsm branch and analyzing the dynamic grid results.
