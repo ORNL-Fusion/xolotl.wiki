@@ -19,3 +19,8 @@ Sophie - Continuing on plsm network tests and figuring out why checking the GB v
 --------
 
 Sophie - Cleaning the monitors in plsm branch and analyzing the dynamic grid results.
+
+20200608
+--------
+
+Sophie - Adding network specific tests.
