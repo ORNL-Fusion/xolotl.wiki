@@ -24,3 +24,8 @@ Sophie - Cleaning the monitors in plsm branch and analyzing the dynamic grid res
 --------
 
 Sophie - Adding network specific tests.
+
+2020060
+--------
+
+Sophie - Continuing on the network test and subcycling study for NE coupling code.
