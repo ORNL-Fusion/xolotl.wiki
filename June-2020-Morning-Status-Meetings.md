@@ -29,3 +29,8 @@ Sophie - Adding network specific tests.
 --------
 
 Sophie - Continuing on the network test and subcycling study for NE coupling code.
+
+20200610
+--------
+
+Sophie - Re-running the re-solution simulations and continuing the subcycling study.
