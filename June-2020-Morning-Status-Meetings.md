@@ -34,3 +34,8 @@ Sophie - Continuing on the network test and subcycling study for NE coupling cod
 --------
 
 Sophie - Re-running the re-solution simulations and continuing the subcycling study.
+
+20200615 
+--------
+
+Sophie - Looking at MMS for Xolotl NE standalone. Moving nucleation to the plsm network.
