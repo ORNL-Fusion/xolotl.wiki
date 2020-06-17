@@ -44,3 +44,8 @@ Sophie - Looking at MMS for Xolotl NE standalone. Moving nucleation to the plsm 
 --------
 
 Sophie - Merging master in the MOOSE branch.
+
+20200617
+--------
+
+Sophie - Merging MOOSE branch in master and gathering all the subcycling data for NE.
