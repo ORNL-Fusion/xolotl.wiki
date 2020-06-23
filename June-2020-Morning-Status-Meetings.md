@@ -59,3 +59,8 @@ Sophie - Merging master into plsm branch.
 --------
 
 Sophie - Continuing to test plsm branch.
+
+20200623
+--------
+
+Sophie - Using refinement to group clusters properly in plsm branch. Looking at PISCES BPO simulations.
