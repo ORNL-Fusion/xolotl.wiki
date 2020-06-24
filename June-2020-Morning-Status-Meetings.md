@@ -64,3 +64,8 @@ Sophie - Continuing to test plsm branch.
 --------
 
 Sophie - Using refinement to group clusters properly in plsm branch. Looking at PISCES BPO simulations.
+
+20200624
+--------
+
+Sophie - Continuing to group clusters properly in plsm branch (Alloy). Working on convergence study in NE coupling.
