@@ -70,7 +70,12 @@ Sophie - Using refinement to group clusters properly in plsm branch. Looking at 
 
 Sophie - Continuing to group clusters properly in plsm branch (Alloy). Working on convergence study in NE coupling.
 
-20200624
+20200626
 --------
 
 Sophie - Continuing to group clusters properly in plsm branch (Alloy). Checking the sweeping of Xe by GB in NE code coupling.
+
+20200629
+--------
+
+Sophie - Continuing to group clusters properly in plsm branch (PSI). Looking at the subcycling in coupled NE simulations.
