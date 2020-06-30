@@ -79,3 +79,8 @@ Sophie - Continuing to group clusters properly in plsm branch (Alloy). Checking 
 --------
 
 Sophie - Continuing to group clusters properly in plsm branch (PSI). Looking at the subcycling in coupled NE simulations.
+
+20200630
+--------
+
+Sophie - Analyzing the dynamic grid data. Continuing on the Alloy grouping in plsm branch.
