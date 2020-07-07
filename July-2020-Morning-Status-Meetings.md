@@ -9,3 +9,8 @@ Sophie - Continuing to update the coefs computation in plsm branch the take I in
 --------
 
 Sophie - Continuing to update the coefs computation in plsm branch the take I into account correctly and testing it.
+
+20200707
+--------
+
+Sophie - Working on Alloy grouping in plsm branch. Starting to implement HeV diffusivities.
