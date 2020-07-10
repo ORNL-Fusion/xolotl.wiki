@@ -19,3 +19,8 @@ Sophie - Working on Alloy grouping in plsm branch. Starting to implement HeV dif
 --------
 
 Sophie - Fixing the illegal memory access from cuda in plsm branch. Continuing on the HeV diffusivities.
+
+20200710
+--------
+
+Sophie - Running tests with the HeV diffusivities. 
