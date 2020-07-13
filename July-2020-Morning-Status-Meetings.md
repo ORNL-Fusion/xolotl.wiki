@@ -24,3 +24,8 @@ Sophie - Fixing the illegal memory access from cuda in plsm branch. Continuing o
 --------
 
 Sophie - Running tests with the HeV diffusivities. 
+
+20200713
+--------
+
+Sophie - Analyze data for dynamic grid, HeV diffusivities, NE coupling and alloy.
