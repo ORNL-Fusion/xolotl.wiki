@@ -28,4 +28,9 @@ Sophie - Running tests with the HeV diffusivities.
 20200713
 --------
 
-Sophie - Analyze data for dynamic grid, HeV diffusivities, NE coupling and alloy.
+Sophie - Analyzing data for dynamic grid, HeV diffusivities, NE coupling and alloy.
+
+20200714
+--------
+
+Sophie - Improving script for size VS depth plotting. Gathering data from Cori.
