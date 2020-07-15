@@ -34,3 +34,8 @@ Sophie - Analyzing data for dynamic grid, HeV diffusivities, NE coupling and all
 --------
 
 Sophie - Improving script for size VS depth plotting. Gathering data from Cori.
+
+20200715
+--------
+
+Sophie - Continuing to improve script for size VS depth plotting. Using HDF5 parallel to write bursting information.
