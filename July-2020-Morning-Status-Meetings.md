@@ -39,3 +39,8 @@ Sophie - Improving script for size VS depth plotting. Gathering data from Cori.
 --------
 
 Sophie - Continuing to improve script for size VS depth plotting. Using HDF5 parallel to write bursting information.
+
+20200717
+--------
+
+Sophie - Looking at PETSc matrix free method, profiling Xolotl with HeV diffusivities. 
