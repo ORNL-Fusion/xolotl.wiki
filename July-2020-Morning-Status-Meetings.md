@@ -44,3 +44,8 @@ Sophie - Continuing to improve script for size VS depth plotting. Using HDF5 par
 --------
 
 Sophie - Looking at PETSc matrix free method, profiling Xolotl with HeV diffusivities. 
+
+20200720
+--------
+
+Sophie - Working on the Fe grouping in plsm. Continue to profile Xolotl with HeV diffusivities.
