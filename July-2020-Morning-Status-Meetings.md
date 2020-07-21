@@ -49,3 +49,8 @@ Sophie - Looking at PETSc matrix free method, profiling Xolotl with HeV diffusiv
 --------
 
 Sophie - Working on the Fe grouping in plsm. Continue to profile Xolotl with HeV diffusivities.
+
+20200721
+--------
+
+Sophie - Working on the Fe grouping in plsm and tests for NE coupling.
