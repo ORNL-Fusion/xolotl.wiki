@@ -54,3 +54,8 @@ Sophie - Working on the Fe grouping in plsm. Continue to profile Xolotl with HeV
 --------
 
 Sophie - Working on the Fe grouping in plsm and tests for NE coupling.
+
+20200722
+--------
+
+Sophie - Working on the super + super grouping with PSI.
