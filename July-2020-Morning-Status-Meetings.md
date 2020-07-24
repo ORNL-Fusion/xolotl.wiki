@@ -59,3 +59,8 @@ Sophie - Working on the Fe grouping in plsm and tests for NE coupling.
 --------
 
 Sophie - Working on the super + super grouping with PSI.
+
+20200724
+--------
+
+Sophie - Running simulations with HeV diffusivities and bursting. Analyzing the dynamic grid results.
