@@ -64,3 +64,8 @@ Sophie - Working on the super + super grouping with PSI.
 --------
 
 Sophie - Running simulations with HeV diffusivities and bursting. Analyzing the dynamic grid results.
+
+20200727
+--------
+
+Sophie - Checking the use of dispersion in the plsm grouping.
