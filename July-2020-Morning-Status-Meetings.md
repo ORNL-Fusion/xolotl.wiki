@@ -69,3 +69,8 @@ Sophie - Running simulations with HeV diffusivities and bursting. Analyzing the 
 --------
 
 Sophie - Checking the use of dispersion in the plsm grouping.
+
+20200728
+--------
+
+Sophie - Working on the bursting probability in the min size bursting branch. Starting more NE subcycling simulations.
