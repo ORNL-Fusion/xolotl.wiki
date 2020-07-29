@@ -74,3 +74,8 @@ Sophie - Checking the use of dispersion in the plsm grouping.
 --------
 
 Sophie - Working on the bursting probability in the min size bursting branch. Starting more NE subcycling simulations.
+
+20200729
+--------
+
+Sophie - SciDAC meeting, adding tests to plsm branch.
