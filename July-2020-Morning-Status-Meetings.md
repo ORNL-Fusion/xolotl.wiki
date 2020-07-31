@@ -79,3 +79,8 @@ Sophie - Working on the bursting probability in the min size bursting branch. St
 --------
 
 Sophie - SciDAC meeting, adding tests to plsm branch.
+
+20200731
+--------
+
+Sophie - Generating TRIDYN files from He+BPO simulations. Working on the HeV diffusion.
