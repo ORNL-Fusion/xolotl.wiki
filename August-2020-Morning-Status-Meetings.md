@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Measuring the memory in plsm branch with different phase space. Working on the NE coupling code.
+
+20200804
+--------
+
+Sophie - Starting more dynamic grid simulations and continuing on the NE coupling code.
