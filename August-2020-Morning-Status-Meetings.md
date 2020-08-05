@@ -9,3 +9,8 @@ Sophie - Measuring the memory in plsm branch with different phase space. Working
 --------
 
 Sophie - Starting more dynamic grid simulations and continuing on the NE coupling code.
+
+20200805
+--------
+
+Sophie - Cleaning up python scripts for analysis and continuing on the NE coupling code.
