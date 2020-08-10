@@ -14,3 +14,8 @@ Sophie - Starting more dynamic grid simulations and continuing on the NE couplin
 --------
 
 Sophie - Cleaning up python scripts for analysis and continuing on the NE coupling code.
+
+20200810
+--------
+
+Sophie - Continuing to update the coupling code with Fande's recent changes. Working on iron grouping in plsm branch.
