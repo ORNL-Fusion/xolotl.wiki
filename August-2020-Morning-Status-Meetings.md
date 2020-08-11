@@ -19,3 +19,8 @@ Sophie - Cleaning up python scripts for analysis and continuing on the NE coupli
 --------
 
 Sophie - Continuing to update the coupling code with Fande's recent changes. Working on iron grouping in plsm branch.
+
+20200811
+--------
+
+Sophie - Continuing to work on iron grouping in plsm branch. Cleaning the helium retention monitor in different branches.
