@@ -24,3 +24,8 @@ Sophie - Continuing to update the coupling code with Fande's recent changes. Wor
 --------
 
 Sophie - Continuing to work on iron grouping in plsm branch. Cleaning the helium retention monitor in different branches.
+
+20200812
+--------
+
+Sophie - Continuing to clean the helium retention monitor in different branches. Starting long HeV diffusivity simulations.
