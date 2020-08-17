@@ -29,3 +29,8 @@ Sophie - Continuing to work on iron grouping in plsm branch. Cleaning the helium
 --------
 
 Sophie - Continuing to clean the helium retention monitor in different branches. Starting long HeV diffusivity simulations.
+
+20200817
+--------
+
+Sophie - Profiling larger simulations with matrix free methods. Continuing on the retention monitor in the plsm branch.
