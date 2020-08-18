@@ -34,3 +34,8 @@ Sophie - Continuing to clean the helium retention monitor in different branches.
 --------
 
 Sophie - Profiling larger simulations with matrix free methods. Continuing on the retention monitor in the plsm branch.
+
+20200818
+--------
+
+Sophie - Working on the monitors in different branches.
