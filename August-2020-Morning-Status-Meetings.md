@@ -39,3 +39,8 @@ Sophie - Profiling larger simulations with matrix free methods. Continuing on th
 --------
 
 Sophie - Working on the monitors in different branches.
+
+20200819
+--------
+
+Sophie - Profiling the time spent in deep_copy as a function of DOF and number of grid points in the NE case.
