@@ -44,3 +44,8 @@ Sophie - Working on the monitors in different branches.
 --------
 
 Sophie - Profiling the time spent in deep_copy as a function of DOF and number of grid points in the NE case.
+
+20200821
+--------
+
+Sophie - Continuing on the plsm network branch monitor and installing on Cori and Summit.
