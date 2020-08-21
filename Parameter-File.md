@@ -7,9 +7,10 @@ This page provides a description of the different key words/lines used in the in
 **voidPortion:** The portion of the grid (in %) that won't be material at the start of the simulation. It is room for the surface to grow.\
 **netParam:** Five integers are needed: the size of the largest He or Xe cluster in the network, largest D cluster, largest T cluster, the size of the largest vacancy, the size of the largest interstitial. Can be followed by "true" if the [phase-cut](http://scitation.aip.org/content/aip/journal/apl/102/1/10.1063/1.4773876) option is wanted.\
 **networkFile:** The name of the HDF5 file containing the network and the grid information. If this is used, "grid" and "netParam" are not needed anymore.\
-**process:** List of physical processes for the simulation (reaction, diff, advec, modifiedTM, movingSurface, bursting, attenuation, resolution).\
+**process:** List of physical processes for the simulation (reaction, diff, advec, modifiedTM, movingSurface, bursting, attenuation, oneResolution, partialResolution, fullResolution, heterogeneous).\
 **burstingDepth:** The depth (in nm) after which there is an exponential decrease in the probability of bursting (10.0 nm if nothing is specified).\
-**material:** The material used. The available options are {W100, W110, W111,  W211, TRIDYN, Fuel}, where W is for tungsten and the numbers correspond to the surface orientation. The five first ones are for the PSI case (irradiated by He ions at 200 eV) and the last one for the NE case (irradiated by Xe). The only way to have incoming hydrogen is to use TRIDYN with an input tridyn.dat file.\
+**burstingFactor:** This option allows the user to set the factor used in computing the likelihood of a bursting event.\
+**material:** The material used. The available options are {W100, W110, W111,  W211, TRIDYN, Fuel, Fe, 800H}, where W is for tungsten and the numbers correspond to the surface orientation. The five first ones are for the PSI case (irradiated by He ions at 200 eV), the next one for the NE case (irradiated by Xe), then iron material, and finally alloy. The only way to have incoming hydrogen in PSI is to use TRIDYN with an input tridyn.dat file.\
 **grouping:** The grouping parameters: the first integer is the size at which the grouping starts (HeV clusters in the PSI case, Xe in the NE case), the second is the first width of the groups (He for PSI, Xe for NE), and the third one in the second width of the groups (V for PSI).\
 **startTemp:** The temperature (in Kelvin) will be the constant. Its default value is 1000. If a second value is given this value will be used for a temperature gradient, interpreting the first value as the surface temperature and the second one as the bulk one.\
 **heat:** To use the heat equation with an incoming heat flux at the surface. The first value should be the heat flux (in W nm-2) at the surface and the second one the temperature in the bulk (Kelvin).\
@@ -33,7 +34,9 @@ This page provides a description of the different key words/lines used in the in
 **biasFactor:** This option allows the user to set the bias factor reflecting the fact that interstitial clusters have a larger surrounding strain field.\
 **hydrogenFactor:** The factor between the size of He and H.\
 **xenonDiffusivity:** The diffusion coefficient for xenon in nm2 s-1.\
-**fissionYield:** The number of xenon created for each fission.
+**fissionYield:** The number of xenon created for each fission.\
+**heVRatio:** The number of He atoms allowed per V in a bubble.\
+**migrationThreshold:** Set a limit on the migration energy above which the diffusion will be ignored.
 
 
 "#" can be used in the parameter text file to comment a line.
