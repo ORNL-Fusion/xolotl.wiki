@@ -49,3 +49,8 @@ Sophie - Profiling the time spent in deep_copy as a function of DOF and number o
 --------
 
 Sophie - Continuing on the plsm network branch monitor and installing on Cori and Summit.
+
+20200824
+--------
+
+Sophie - Continuing on the plsm network branch monitors and NE coupling profiling with CUDA backend.
