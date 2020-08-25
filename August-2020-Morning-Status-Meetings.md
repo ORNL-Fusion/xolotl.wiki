@@ -54,3 +54,8 @@ Sophie - Continuing on the plsm network branch monitor and installing on Cori an
 --------
 
 Sophie - Continuing on the plsm network branch monitors and NE coupling profiling with CUDA backend.
+
+20200825
+--------
+
+Sophie - Continuing on the plsm network branch monitors and matrix free PETSc options.
