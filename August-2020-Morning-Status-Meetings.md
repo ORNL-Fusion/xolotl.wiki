@@ -59,3 +59,8 @@ Sophie - Continuing on the plsm network branch monitors and NE coupling profilin
 --------
 
 Sophie - Continuing on the plsm network branch monitors and matrix free PETSc options.
+
+20200826
+--------
+
+Sophie - Adding a description line in the output files of the plsm branch. Gathering data for CUDA back-end with varying DOF and grid points.
