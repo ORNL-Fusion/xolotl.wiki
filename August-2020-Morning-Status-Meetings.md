@@ -64,3 +64,8 @@ Sophie - Continuing on the plsm network branch monitors and matrix free PETSc op
 --------
 
 Sophie - Adding a description line in the output files of the plsm branch. Gathering data for CUDA back-end with varying DOF and grid points.
+
+20200828
+--------
+
+Sophie - Testing longer bursting simulations with the plsm branch and preparing introduction slides.
