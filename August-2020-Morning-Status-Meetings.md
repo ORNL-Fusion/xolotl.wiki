@@ -69,3 +69,8 @@ Sophie - Adding a description line in the output files of the plsm branch. Gathe
 --------
 
 Sophie - Testing longer bursting simulations with the plsm branch and preparing introduction slides.
+
+20200831
+--------
+
+Sophie - Continuing on the introduction slides.
