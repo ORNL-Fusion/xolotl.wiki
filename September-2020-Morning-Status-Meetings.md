@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Trying PETSc reduced matrix method.
+
+20200902
+--------
+
+Sophie - Continuing on the reduced matrix method and checking analysis scripts in the plsm branch.
