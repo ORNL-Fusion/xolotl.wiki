@@ -9,3 +9,8 @@ Sophie - Trying PETSc reduced matrix method.
 --------
 
 Sophie - Continuing on the reduced matrix method and checking analysis scripts in the plsm branch.
+
+20200904
+--------
+
+Sophie - Updating Cuda and checking Xolotl with C++17.
