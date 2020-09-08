@@ -14,3 +14,8 @@ Sophie - Continuing on the reduced matrix method and checking analysis scripts i
 --------
 
 Sophie - Updating Cuda and checking Xolotl with C++17.
+
+20200908
+--------
+
+Sophie - Looking at what is wrong with the reduced matrix method. Continuing to update Cuda.
