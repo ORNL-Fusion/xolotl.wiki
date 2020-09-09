@@ -19,3 +19,8 @@ Sophie - Updating Cuda and checking Xolotl with C++17.
 --------
 
 Sophie - Looking at what is wrong with the reduced matrix method. Continuing to update Cuda.
+
+20200909
+--------
+
+Sophie - Continuing to look at what is wrong with the reduced matrix method. Comparing Cori and Summit performances.
