@@ -24,3 +24,8 @@ Sophie - Looking at what is wrong with the reduced matrix method. Continuing to 
 --------
 
 Sophie - Continuing to look at what is wrong with the reduced matrix method. Comparing Cori and Summit performances.
+
+20200911
+--------
+
+Sophie - Starting to profile 3D communication for NE coupling code. Gathering dynamic grid data.
