@@ -29,3 +29,13 @@ Sophie - Continuing to look at what is wrong with the reduced matrix method. Com
 --------
 
 Sophie - Starting to profile 3D communication for NE coupling code. Gathering dynamic grid data.
+
+20200914
+--------
+
+Sophie - Continuing on the reduced matrix method.
+
+20200915
+--------
+
+Sophie - Testing Cori affinity and fixing the Fe network in plsm branch.
