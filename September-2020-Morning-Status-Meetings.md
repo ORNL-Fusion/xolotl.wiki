@@ -39,3 +39,8 @@ Sophie - Continuing on the reduced matrix method.
 --------
 
 Sophie - Testing Cori affinity and fixing the Fe network in plsm branch.
+
+20200916
+--------
+
+Sophie - Looking at the number of PETSc vectors in Xolotl and timing the NE case.
