@@ -44,3 +44,8 @@ Sophie - Testing Cori affinity and fixing the Fe network in plsm branch.
 --------
 
 Sophie - Looking at the number of PETSc vectors in Xolotl and timing the NE case.
+
+20200921
+--------
+
+Sophie - Testing CUDA 11 on Iguazu and fixing the use of initGBLocation() in plsm branch.
