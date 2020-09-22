@@ -49,3 +49,8 @@ Sophie - Looking at the number of PETSc vectors in Xolotl and timing the NE case
 --------
 
 Sophie - Testing CUDA 11 on Iguazu and fixing the use of initGBLocation() in plsm branch.
+
+20200922
+--------
+
+Sophie - Profiling the reduce matrix cases and looking at where all the Vec are used.
