@@ -54,3 +54,8 @@ Sophie - Testing CUDA 11 on Iguazu and fixing the use of initGBLocation() in pls
 --------
 
 Sophie - Profiling the reduce matrix cases and looking at where all the Vec are used.
+
+20200923
+--------
+
+Sophie - Continuing on the reduced matrix method and testing different grids for PSI.
