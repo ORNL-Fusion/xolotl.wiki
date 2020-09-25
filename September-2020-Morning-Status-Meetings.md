@@ -59,3 +59,8 @@ Sophie - Profiling the reduce matrix cases and looking at where all the Vec are 
 --------
 
 Sophie - Continuing on the reduced matrix method and testing different grids for PSI.
+
+20200925
+--------
+
+Sophie - Verifying all PSI network build correctly. Changing some of the option names.
