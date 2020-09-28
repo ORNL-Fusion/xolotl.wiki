@@ -64,3 +64,8 @@ Sophie - Continuing on the reduced matrix method and testing different grids for
 --------
 
 Sophie - Verifying all PSI network build correctly. Changing some of the option names.
+
+20200928
+--------
+
+Sophie - Implementing the reduced matrix method permanently.
