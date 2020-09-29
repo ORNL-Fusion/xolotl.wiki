@@ -69,3 +69,8 @@ Sophie - Verifying all PSI network build correctly. Changing some of the option 
 --------
 
 Sophie - Implementing the reduced matrix method permanently.
+
+20200929
+--------
+
+Sophie - Profiling the plsm-network branch with the geometric gradation grid.
