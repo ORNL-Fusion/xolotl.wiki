@@ -74,3 +74,8 @@ Sophie - Implementing the reduced matrix method permanently.
 --------
 
 Sophie - Profiling the plsm-network branch with the geometric gradation grid.
+
+20200930
+--------
+
+Sophie - Continuing to test the geometric gradation grid. Working on grouping for the Fe case.
