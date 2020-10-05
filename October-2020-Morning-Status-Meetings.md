@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Rerunning the HeV diffusivity simulations and testing limited diffusion on it. Continuing on the geometric gradation grid.
+
+20201005
+--------
+
+Sophie - Continuing on the HeV diffusivity simulations and running 3D NE coupling simulations to look at data transfer time.
