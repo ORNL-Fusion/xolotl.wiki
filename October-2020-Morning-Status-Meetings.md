@@ -9,3 +9,8 @@ Sophie - Rerunning the HeV diffusivity simulations and testing limited diffusion
 --------
 
 Sophie - Continuing on the HeV diffusivity simulations and running 3D NE coupling simulations to look at data transfer time.
+
+20201006
+--------
+
+Sophie - Working on HeDTV grouping. Continuing on the geometric gradation grid.
