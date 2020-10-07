@@ -14,3 +14,8 @@ Sophie - Continuing on the HeV diffusivity simulations and running 3D NE couplin
 --------
 
 Sophie - Working on HeDTV grouping. Continuing on the geometric gradation grid.
+
+20201007
+--------
+
+Sophie - Continuing on HeDTV grouping. Adding solver tests in plsm branch.
