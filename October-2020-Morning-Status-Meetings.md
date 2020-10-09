@@ -19,3 +19,8 @@ Sophie - Working on HeDTV grouping. Continuing on the geometric gradation grid.
 --------
 
 Sophie - Continuing on HeDTV grouping. Adding solver tests in plsm branch.
+
+20201009
+--------
+
+Sophie - Trying to run HeDTV simulations on summit. Checking simulations on Cori.
