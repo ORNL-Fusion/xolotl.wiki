@@ -24,3 +24,8 @@ Sophie - Continuing on HeDTV grouping. Adding solver tests in plsm branch.
 --------
 
 Sophie - Trying to run HeDTV simulations on summit. Checking simulations on Cori.
+
+20201013
+--------
+
+Sophie - Starting new dynamic grid simulations on Cori. Working on the grouping for HeV only.
