@@ -29,3 +29,8 @@ Sophie - Trying to run HeDTV simulations on summit. Checking simulations on Cori
 --------
 
 Sophie - Starting new dynamic grid simulations on Cori. Working on the grouping for HeV only.
+
+20201014
+--------
+
+Sophie - Adding printing information in the plsm branch, testing 3D NE coupling with grain tracker.
