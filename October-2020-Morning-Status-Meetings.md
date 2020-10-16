@@ -34,3 +34,8 @@ Sophie - Starting new dynamic grid simulations on Cori. Working on the grouping 
 --------
 
 Sophie - Adding printing information in the plsm branch, testing 3D NE coupling with grain tracker.
+
+20201016
+--------
+
+Sophie - Continuing on the factory printing, preparing slides for Xolotl presentation.
