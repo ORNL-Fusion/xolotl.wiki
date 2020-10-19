@@ -39,3 +39,8 @@ Sophie - Adding printing information in the plsm branch, testing 3D NE coupling 
 --------
 
 Sophie - Continuing on the factory printing, preparing slides for Xolotl presentation.
+
+20201019
+--------
+
+Sophie - Installing plsm branch at ANL and looking at the differences in HeV grouping.
