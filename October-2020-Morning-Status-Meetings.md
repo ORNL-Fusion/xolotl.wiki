@@ -44,3 +44,8 @@ Sophie - Continuing on the factory printing, preparing slides for Xolotl present
 --------
 
 Sophie - Installing plsm branch at ANL and looking at the differences in HeV grouping.
+
+20201020
+--------
+
+Sophie - Continuing to install plsm branch at ANL and analyzing the dynamic grid data.
