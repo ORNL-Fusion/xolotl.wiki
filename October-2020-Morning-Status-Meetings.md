@@ -49,3 +49,8 @@ Sophie - Installing plsm branch at ANL and looking at the differences in HeV gro
 --------
 
 Sophie - Continuing to install plsm branch at ANL and analyzing the dynamic grid data.
+
+20201021
+--------
+
+Sophie - Continuing to test geometric gradation grids.
