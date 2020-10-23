@@ -54,3 +54,8 @@ Sophie - Continuing to install plsm branch at ANL and analyzing the dynamic grid
 --------
 
 Sophie - Continuing to test geometric gradation grids.
+
+20201023
+--------
+
+Sophie - Thinking of non dilute effects on helium and continuing to time geometric gradation grid simulations.
