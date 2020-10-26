@@ -59,3 +59,8 @@ Sophie - Continuing to test geometric gradation grids.
 --------
 
 Sophie - Thinking of non dilute effects on helium and continuing to time geometric gradation grid simulations.
+
+20201026
+--------
+
+Sophie - Installing plsm branch on Cori and starting standard HeV diffusion simulations on Summit.
