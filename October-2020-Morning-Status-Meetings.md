@@ -64,3 +64,8 @@ Sophie - Thinking of non dilute effects on helium and continuing to time geometr
 --------
 
 Sophie - Installing plsm branch on Cori and starting standard HeV diffusion simulations on Summit.
+
+20201027
+--------
+
+Sophie - Trying the vizu at INL and working on TSEventHandler.
