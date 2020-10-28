@@ -69,3 +69,8 @@ Sophie - Installing plsm branch on Cori and starting standard HeV diffusion simu
 --------
 
 Sophie - Trying the vizu at INL and working on TSEventHandler.
+
+20201028
+--------
+
+Sophie - Cleaning up the code coupling builds at INL, continuing on the visualization. Starting HeTVI simulations for ITER.
