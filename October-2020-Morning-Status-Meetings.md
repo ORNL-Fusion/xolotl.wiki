@@ -74,3 +74,8 @@ Sophie - Trying the vizu at INL and working on TSEventHandler.
 --------
 
 Sophie - Cleaning up the code coupling builds at INL, continuing on the visualization. Starting HeTVI simulations for ITER.
+
+20201030
+--------
+
+Sophie - Writing documentation for visu at INL. Running more geometric gradation grid simulations.
