@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continuing on geometric gradation grid and reduced matrix method.
+
+20201103
+--------
+
+Sophie - Same as yesterday.
