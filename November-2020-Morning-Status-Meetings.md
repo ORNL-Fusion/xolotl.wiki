@@ -9,3 +9,8 @@ Sophie - Continuing on geometric gradation grid and reduced matrix method.
 --------
 
 Sophie - Same as yesterday.
+
+20201104
+--------
+
+Sophie - Working on bursting craters and NE coupling with Grain Tracker.
