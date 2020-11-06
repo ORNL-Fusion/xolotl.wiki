@@ -14,3 +14,8 @@ Sophie - Same as yesterday.
 --------
 
 Sophie - Working on bursting craters and NE coupling with Grain Tracker.
+
+20201106
+--------
+
+Sophie - Continuing on craters and reduced matrix method. 
