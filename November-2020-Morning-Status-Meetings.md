@@ -19,3 +19,8 @@ Sophie - Working on bursting craters and NE coupling with Grain Tracker.
 --------
 
 Sophie - Continuing on craters and reduced matrix method. 
+
+20201109
+--------
+
+Sophie - Working on NE transfer timing and remote visualization.
