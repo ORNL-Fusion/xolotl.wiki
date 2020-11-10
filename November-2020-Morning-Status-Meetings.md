@@ -24,3 +24,8 @@ Sophie - Continuing on craters and reduced matrix method.
 --------
 
 Sophie - Working on NE transfer timing and remote visualization.
+
+20201110
+--------
+
+Sophie - Continuing on NE transfer timing and geometric gradation grid.
