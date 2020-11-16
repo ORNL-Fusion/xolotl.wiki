@@ -29,3 +29,8 @@ Sophie - Working on NE transfer timing and remote visualization.
 --------
 
 Sophie - Continuing on NE transfer timing and geometric gradation grid.
+
+20201116
+--------
+
+Sophie - Continuing on the crater bursting and test reduced matrix method on Summit.
