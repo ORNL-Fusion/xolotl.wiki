@@ -34,3 +34,8 @@ Sophie - Continuing on NE transfer timing and geometric gradation grid.
 --------
 
 Sophie - Continuing on the crater bursting and test reduced matrix method on Summit.
+
+20201117
+--------
+
+Sophie - Working on segfault of NE coupling code with many nodes and dynamic grid test cases.
