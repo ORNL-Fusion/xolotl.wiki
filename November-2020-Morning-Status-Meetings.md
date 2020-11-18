@@ -39,3 +39,8 @@ Sophie - Continuing on the crater bursting and test reduced matrix method on Sum
 --------
 
 Sophie - Working on segfault of NE coupling code with many nodes and dynamic grid test cases.
+
+20201118
+--------
+
+Sophie - Updating documentation in the plsm branch and working on bursting craters.
