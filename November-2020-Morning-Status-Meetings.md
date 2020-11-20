@@ -44,3 +44,8 @@ Sophie - Working on segfault of NE coupling code with many nodes and dynamic gri
 --------
 
 Sophie - Updating documentation in the plsm branch and working on bursting craters.
+
+20201120
+--------
+
+Sophie - Continuing to update documentation and studying NE transfer time scaling.
