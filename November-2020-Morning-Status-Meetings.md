@@ -49,3 +49,8 @@ Sophie - Updating documentation in the plsm branch and working on bursting crate
 --------
 
 Sophie - Continuing to update documentation and studying NE transfer time scaling.
+
+20201123
+--------
+
+Sophie - Working on crater bursting and simulations on Summit.
