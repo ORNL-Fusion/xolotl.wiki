@@ -54,3 +54,8 @@ Sophie - Continuing to update documentation and studying NE transfer time scalin
 --------
 
 Sophie - Working on crater bursting and simulations on Summit.
+
+20201124
+--------
+
+Sophie - Continuing to cleanup the plsm branch and running crater simulations.
