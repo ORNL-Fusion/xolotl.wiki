@@ -59,3 +59,8 @@ Sophie - Working on crater bursting and simulations on Summit.
 --------
 
 Sophie - Continuing to cleanup the plsm branch and running crater simulations.
+
+20201125
+--------
+
+Sophie - Checking VTK-m and the plsm-network branch. Continuing to clean the code.
