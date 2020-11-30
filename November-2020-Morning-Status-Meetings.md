@@ -64,3 +64,8 @@ Sophie - Continuing to cleanup the plsm branch and running crater simulations.
 --------
 
 Sophie - Checking VTK-m and the plsm-network branch. Continuing to clean the code.
+
+20201130
+--------
+
+Sophie - Cleaning the visualization and testing the geometric gradation grid on simple cases.
