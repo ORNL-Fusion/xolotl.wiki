@@ -9,3 +9,8 @@ Sophie - Continuing to clean the visu and building the NE coupling code with gpe
 --------
 
 Sophie - Continuing to clean the plsm-network branch and running geometric gradation grid simulations.
+
+20201204
+--------
+
+Sophie - Continuing to clean the plsm-network branch (network) and looking at MMS.
