@@ -14,3 +14,8 @@ Sophie - Continuing to clean the plsm-network branch and running geometric grada
 --------
 
 Sophie - Continuing to clean the plsm-network branch (network) and looking at MMS.
+
+20201207
+--------
+
+Sophie - Running heat and He simulation with various grids to look at the maximum time-step allowed.
