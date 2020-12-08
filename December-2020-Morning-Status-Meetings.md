@@ -19,3 +19,8 @@ Sophie - Continuing to clean the plsm-network branch (network) and looking at MM
 --------
 
 Sophie - Running heat and He simulation with various grids to look at the maximum time-step allowed.
+
+20201208
+--------
+
+Sophie - Continuing the heat simulations and writing a script to get the largest dt.
