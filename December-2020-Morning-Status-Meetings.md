@@ -24,3 +24,8 @@ Sophie - Running heat and He simulation with various grids to look at the maximu
 --------
 
 Sophie - Continuing the heat simulations and writing a script to get the largest dt.
+
+20201209
+--------
+
+Sophie - Continuing to work on the issue on sawtooth with gperftools. Adding geometric gradation grid option.
