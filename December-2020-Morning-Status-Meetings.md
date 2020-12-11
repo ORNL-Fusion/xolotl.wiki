@@ -29,3 +29,8 @@ Sophie - Continuing the heat simulations and writing a script to get the largest
 --------
 
 Sophie - Continuing to work on the issue on sawtooth with gperftools. Adding geometric gradation grid option.
+
+20201211
+--------
+
+Sophie - Working on the Soret effect.
