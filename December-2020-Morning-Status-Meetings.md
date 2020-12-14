@@ -34,3 +34,8 @@ Sophie - Continuing to work on the issue on sawtooth with gperftools. Adding geo
 --------
 
 Sophie - Working on the Soret effect.
+
+20201214
+--------
+
+Sophie - Continuing on the Soret effect and geometric gradation grid.
