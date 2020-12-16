@@ -44,3 +44,8 @@ Sophie - Continuing on the Soret effect and geometric gradation grid.
 --------
 
 Sophie - Working on WEST heat equation with different BC, continuing on the Soret effect.
+
+20201216
+--------
+
+Sophie - Continuing on the Soret effect and crater bursting.
