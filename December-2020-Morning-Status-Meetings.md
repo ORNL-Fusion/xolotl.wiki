@@ -49,3 +49,8 @@ Sophie - Working on WEST heat equation with different BC, continuing on the Sore
 --------
 
 Sophie - Continuing on the Soret effect and crater bursting.
+
+20201218
+--------
+
+Sophie - Checking the modified TM in plsm branch with HeDTV grouping, planning for geometric grid simulations. 
