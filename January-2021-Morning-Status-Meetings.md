@@ -9,3 +9,8 @@ Sophie - Checking on the dynamic grid simulations.
 --------
 
 Sophie - Working on Soret effect and NE coupling paper.
+
+20210106
+--------
+
+Sophie - Continuing on the Soret effect, hpctoolkit with NE transfer simulations.
