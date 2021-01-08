@@ -14,3 +14,8 @@ Sophie - Working on Soret effect and NE coupling paper.
 --------
 
 Sophie - Continuing on the Soret effect, hpctoolkit with NE transfer simulations.
+
+20210108
+--------
+
+Sophie - Continuing on the Soret effect and working on the PSI poster.
