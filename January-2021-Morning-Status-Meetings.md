@@ -19,3 +19,8 @@ Sophie - Continuing on the Soret effect, hpctoolkit with NE transfer simulations
 --------
 
 Sophie - Continuing on the Soret effect and working on the PSI poster.
+
+20210108
+--------
+
+Sophie - Working on the NE paper and PSI poster.
