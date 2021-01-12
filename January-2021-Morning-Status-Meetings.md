@@ -24,3 +24,8 @@ Sophie - Continuing on the Soret effect and working on the PSI poster.
 --------
 
 Sophie - Working on the NE paper and PSI poster.
+
+20210112
+--------
+
+Sophie - Finishing the PSI poster and working on the Soret effect.
