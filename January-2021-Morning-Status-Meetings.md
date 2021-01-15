@@ -34,3 +34,8 @@ Sophie - Finishing the PSI poster and working on the Soret effect.
 --------
 
 Sophie - Continuing on the Soret implementation and recording for PSI poster.
+
+20210114
+--------
+
+Sophie - Continuing on the Soret implementation and checking the UQ installation on Cori.
