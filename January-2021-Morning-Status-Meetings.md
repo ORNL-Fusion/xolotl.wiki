@@ -35,7 +35,12 @@ Sophie - Finishing the PSI poster and working on the Soret effect.
 
 Sophie - Continuing on the Soret implementation and recording for PSI poster.
 
-20210114
+20210115
 --------
 
 Sophie - Continuing on the Soret implementation and checking the UQ installation on Cori.
+
+20210119
+--------
+
+Sophie - Continuing on the Soret implementation (mix material) and transfer time in the NE coupled code.
