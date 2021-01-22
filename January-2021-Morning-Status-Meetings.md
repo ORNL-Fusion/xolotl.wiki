@@ -49,3 +49,8 @@ Sophie - Continuing on the Soret implementation (mix material) and transfer time
 --------
 
 Sophie - Continuing on the Soret implementation (mix material) and mesh PID in NE coupling code.
+
+20210122
+--------
+
+Sophie - Continuing on the Soret implementation of mix material, and profiling of transfer time in NE.
