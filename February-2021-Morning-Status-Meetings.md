@@ -9,3 +9,8 @@ Sophie - Updating the heat equation to account for variable heat conductivity.
 --------
 
 Sophie - Continuing on the mixed material heat equations and modifying the bursting criteria in the bursting branch.
+
+20210203
+--------
+
+Sophie - Continuing to test the new criteria in the bursting branch and working on NE transfer presentation.
