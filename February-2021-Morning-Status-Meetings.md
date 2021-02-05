@@ -14,3 +14,8 @@ Sophie - Continuing on the mixed material heat equations and modifying the burst
 --------
 
 Sophie - Continuing to test the new criteria in the bursting branch and working on NE transfer presentation.
+
+20210205
+--------
+
+Sophie - Working on NE scaling for paper and fixing boost on the ACF.
