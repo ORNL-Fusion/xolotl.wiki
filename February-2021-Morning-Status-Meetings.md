@@ -19,3 +19,8 @@ Sophie - Continuing to test the new criteria in the bursting branch and working 
 --------
 
 Sophie - Working on NE scaling for paper and fixing boost on the ACF.
+
+20210208
+--------
+
+Sophie - Starting on the extension of the NE phase space.
