@@ -24,3 +24,8 @@ Sophie - Working on NE scaling for paper and fixing boost on the ACF.
 --------
 
 Sophie - Starting on the extension of the NE phase space.
+
+20210209
+--------
+
+Sophie - Continuing on the extension of the NE phase space, adding new BC for the Soret effect case.
