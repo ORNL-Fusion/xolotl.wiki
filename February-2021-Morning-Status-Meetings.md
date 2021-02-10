@@ -29,3 +29,8 @@ Sophie - Starting on the extension of the NE phase space.
 --------
 
 Sophie - Continuing on the extension of the NE phase space, adding new BC for the Soret effect case.
+
+20210210
+--------
+
+Sophie - Continuing on the extension of the NE phase space and testing it.
