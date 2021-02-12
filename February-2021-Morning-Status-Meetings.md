@@ -34,3 +34,8 @@ Sophie - Continuing on the extension of the NE phase space, adding new BC for th
 --------
 
 Sophie - Continuing on the extension of the NE phase space and testing it.
+
+20210212
+--------
+
+Sophie - Working on the time dependent heat conductivity and analyzing the dynamic grid data.
