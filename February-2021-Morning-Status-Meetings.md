@@ -44,3 +44,8 @@ Sophie - Working on the time dependent heat conductivity and analyzing the dynam
 --------
 
 Sophie - Continuing on the temperature dependent heat conductivity.
+
+20210216
+--------
+
+Sophie - Check the simulations on Summit. Work on the extended network test cases for NE.
