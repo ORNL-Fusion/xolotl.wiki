@@ -48,4 +48,9 @@ Sophie - Continuing on the temperature dependent heat conductivity.
 20210216
 --------
 
-Sophie - Check the simulations on Summit. Work on the extended network test cases for NE.
+Sophie - Checking the simulations on Summit. Work on the extended network test cases for NE.
+
+20210217
+--------
+
+Sophie - Continuing on the extended NE network test case (cuda and serial don't behave the same).
