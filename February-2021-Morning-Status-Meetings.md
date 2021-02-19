@@ -54,3 +54,8 @@ Sophie - Checking the simulations on Summit. Work on the extended network test c
 --------
 
 Sophie - Continuing on the extended NE network test case (cuda and serial don't behave the same).
+
+20210219
+--------
+
+Sophie - Checking plsm branch can reproduce the MeV results and add grouping for I in PSI.
