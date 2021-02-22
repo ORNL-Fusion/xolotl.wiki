@@ -59,3 +59,8 @@ Sophie - Continuing on the extended NE network test case (cuda and serial don't 
 --------
 
 Sophie - Checking plsm branch can reproduce the MeV results and add grouping for I in PSI.
+
+20210222
+--------
+
+Sophie - Continuing to add grouping for I in PSI.
