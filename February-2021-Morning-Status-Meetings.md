@@ -64,3 +64,8 @@ Sophie - Checking plsm branch can reproduce the MeV results and add grouping for
 --------
 
 Sophie - Continuing to add grouping for I in PSI.
+
+20210223
+--------
+
+Sophie - Finishing the NE presentation. Testing the I grouping in the plsm branch.
