@@ -69,3 +69,8 @@ Sophie - Continuing to add grouping for I in PSI.
 --------
 
 Sophie - Finishing the NE presentation. Testing the I grouping in the plsm branch.
+
+20210224
+--------
+
+Sophie - Updating the benchmark tests for PSI in the plsm branch. NE meeting.
