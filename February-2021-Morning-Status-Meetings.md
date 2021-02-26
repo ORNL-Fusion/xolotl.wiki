@@ -74,3 +74,8 @@ Sophie - Finishing the NE presentation. Testing the I grouping in the plsm branc
 --------
 
 Sophie - Updating the benchmark tests for PSI in the plsm branch. NE meeting.
+
+20210226
+--------
+
+Sophie - NE meeting. Fixing full re-solution in master.
