@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Running NE simulation to compare to engineering scale model. Continuing to test the I grouping in PSI.
+
+20210302
+--------
+
+Sophie - Checking the I reactions in PSI, continuing the NE simulations.
