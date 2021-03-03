@@ -9,3 +9,8 @@ Sophie - Running NE simulation to compare to engineering scale model. Continuing
 --------
 
 Sophie - Checking the I reactions in PSI, continuing the NE simulations.
+
+20210303
+--------
+
+Sophie - Continuing on the I grouping. Gathering He+BPO data.
