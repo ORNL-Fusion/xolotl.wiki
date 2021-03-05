@@ -14,3 +14,8 @@ Sophie - Checking the I reactions in PSI, continuing the NE simulations.
 --------
 
 Sophie - Continuing on the I grouping. Gathering He+BPO data.
+
+20210305
+--------
+
+Sophie - Updating the coupling code on Sawtooth, starting strong scaling studies. Adding a smooth interface in the Soret equations.
