@@ -19,3 +19,8 @@ Sophie - Continuing on the I grouping. Gathering He+BPO data.
 --------
 
 Sophie - Updating the coupling code on Sawtooth, starting strong scaling studies. Adding a smooth interface in the Soret equations.
+
+20210308
+--------
+
+Sophie - Continuing on tests of MeV cases and NE strong scaling studies.
