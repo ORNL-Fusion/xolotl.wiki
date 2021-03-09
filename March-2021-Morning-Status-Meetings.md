@@ -24,3 +24,8 @@ Sophie - Updating the coupling code on Sawtooth, starting strong scaling studies
 --------
 
 Sophie - Continuing on tests of MeV cases and NE strong scaling studies.
+
+20210309
+--------
+
+Sophie - Starting 3D NE strong scaling simulations. Working on the NE extended network.
