@@ -29,3 +29,8 @@ Sophie - Continuing on tests of MeV cases and NE strong scaling studies.
 --------
 
 Sophie - Starting 3D NE strong scaling simulations. Working on the NE extended network.
+
+20210310
+--------
+
+Sophie - Continuing on the NE extension and building PETSc with Kokkos support.
