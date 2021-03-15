@@ -34,3 +34,8 @@ Sophie - Starting 3D NE strong scaling simulations. Working on the NE extended n
 --------
 
 Sophie - Continuing on the NE extension and building PETSc with Kokkos support.
+
+20210315
+--------
+
+Sophie - Working on the Soret effect with K depending on x and T.
