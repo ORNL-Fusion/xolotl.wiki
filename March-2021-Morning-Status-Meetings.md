@@ -39,3 +39,8 @@ Sophie - Continuing on the NE extension and building PETSc with Kokkos support.
 --------
 
 Sophie - Working on the Soret effect with K depending on x and T.
+
+20210316
+--------
+
+Sophie - Working on the Soret effect with K depending on x and T, looking at new BC for NE code coupling.
