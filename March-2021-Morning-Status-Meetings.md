@@ -43,4 +43,9 @@ Sophie - Working on the Soret effect with K depending on x and T.
 20210316
 --------
 
-Sophie - Working on the Soret effect with K depending on x and T, looking at new BC for NE code coupling.
+Sophie - Working on the new sink term for MeV project, looking at new BC for NE code coupling.
+
+20210317
+--------
+
+Sophie - Working on the Soret effect with K depending on x and T, continuing on the sink term.
