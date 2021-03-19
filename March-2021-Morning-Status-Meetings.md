@@ -48,4 +48,9 @@ Sophie - Working on the new sink term for MeV project, looking at new BC for NE 
 20210317
 --------
 
-Sophie - Working on the Soret effect with K depending on x and T, continuing on the sink term.
+Sophie - Working on the Soret effect with K depending on x and T
+
+20210319
+--------
+
+Sophie - Continuing on the Soret effect with K depending on x and T, restarting bursting crater study.
