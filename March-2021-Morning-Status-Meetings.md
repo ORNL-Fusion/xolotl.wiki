@@ -58,4 +58,9 @@ Sophie - Continuing on the Soret effect with K depending on x and T, restarting 
 20210322
 --------
 
-Sophie - Working on the NE phase space extension and running longer simulations for it.
+Sophie - Working on the NE coupling code with plsm branch.
+
+20210323
+--------
+
+Sophie - Working on the NE phase space extension and running longer simulations for it. Installing the I grouping on Cori.
