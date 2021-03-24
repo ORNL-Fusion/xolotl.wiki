@@ -64,3 +64,8 @@ Sophie - Working on the NE coupling code with plsm branch.
 --------
 
 Sophie - Working on the NE phase space extension and running longer simulations for it. Installing the I grouping on Cori.
+
+20210324
+--------
+
+Sophie - Continuing on running longer simulations for NE extended phase space. Working on IdInt for NE coupling code. 
