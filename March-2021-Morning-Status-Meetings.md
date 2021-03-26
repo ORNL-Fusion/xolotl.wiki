@@ -68,4 +68,9 @@ Sophie - Working on the NE phase space extension and running longer simulations 
 20210324
 --------
 
-Sophie - Continuing on running longer simulations for NE extended phase space. Working on IdInt for NE coupling code. 
+Sophie - Continuing on running longer simulations for NE extended phase space. Working on IdType for NE coupling code. 
+
+20210326
+--------
+
+Sophie - Gathering information about coupling with Centipede. Fixing the grouping for HeDTV in plsm branch.
