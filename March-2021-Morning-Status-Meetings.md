@@ -73,4 +73,9 @@ Sophie - Continuing on running longer simulations for NE extended phase space. W
 20210326
 --------
 
-Sophie - Gathering information about coupling with Centipede. Fixing the grouping for HeDTV in plsm branch.
+Sophie - Gathering information about coupling with Centipede. Fixing the grouping for HeDTV in plsm branch. 
+
+20210329
+--------
+
+Sophie - Converting MD script from matlab to python. Creating new network files for Visit to test.
