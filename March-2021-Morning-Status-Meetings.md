@@ -79,3 +79,8 @@ Sophie - Gathering information about coupling with Centipede. Fixing the groupin
 --------
 
 Sophie - Converting MD script from matlab to python. Creating new network files for Visit to test.
+
+20210330
+--------
+
+Sophie - Creating new network files for Visit to test and testing new BC for the Soret effect.
