@@ -84,3 +84,8 @@ Sophie - Converting MD script from matlab to python. Creating new network files 
 --------
 
 Sophie - Creating new network files for Visit to test and testing new BC for the Soret effect.
+
+20210331
+--------
+
+Sophie - Continuing to go through the reactions in plsm to add correct conditions with momentIds. Starting on submodule build for NE code coupling.
