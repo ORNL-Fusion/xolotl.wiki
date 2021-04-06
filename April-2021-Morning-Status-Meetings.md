@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Testing the new PETSc option for TSEvent. Fixing the network in plsm-network branch.
+
+20210406
+--------
+
+Sophie - Testing Kokkos with PETSc again, continuing on the network in plsm-network, reading the IAEA draft.
