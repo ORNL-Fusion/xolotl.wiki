@@ -9,3 +9,8 @@ Sophie - Testing the new PETSc option for TSEvent. Fixing the network in plsm-ne
 --------
 
 Sophie - Testing Kokkos with PETSc again, continuing on the network in plsm-network, reading the IAEA draft.
+
+20210407
+--------
+
+Sophie - Continuing on the Soret effect with free surface and bursting scripts from MATLAB to python.
