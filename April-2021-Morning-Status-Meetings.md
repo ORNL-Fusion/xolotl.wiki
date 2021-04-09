@@ -14,3 +14,8 @@ Sophie - Testing Kokkos with PETSc again, continuing on the network in plsm-netw
 --------
 
 Sophie - Continuing on the Soret effect with free surface and bursting scripts from MATLAB to python.
+
+20210409
+--------
+
+Sophie - Adding the tracking of Xenon to the free surface in NE coupling. Working on the geometric grid.
