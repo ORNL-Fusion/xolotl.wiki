@@ -19,3 +19,8 @@ Sophie - Continuing on the Soret effect with free surface and bursting scripts f
 --------
 
 Sophie - Adding the tracking of Xenon to the free surface in NE coupling. Working on the geometric grid.
+
+20210412
+--------
+
+Sophie - Working on bursting python scripts for Xolotl. Continuing to improve the plsm network branch.
