@@ -24,3 +24,8 @@ Sophie - Adding the tracking of Xenon to the free surface in NE coupling. Workin
 --------
 
 Sophie - Working on bursting python scripts for Xolotl. Continuing to improve the plsm network branch.
+
+20210413
+--------
+
+Sophie - Continuing on the plsm-network branch. Soret effect meeting.
