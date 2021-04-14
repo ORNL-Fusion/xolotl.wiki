@@ -29,3 +29,8 @@ Sophie - Working on bursting python scripts for Xolotl. Continuing to improve th
 --------
 
 Sophie - Continuing on the plsm-network branch. Soret effect meeting.
+
+20210414
+--------
+
+Sophie - Preparing bursting slides, running a few more Soret effect simulations.
