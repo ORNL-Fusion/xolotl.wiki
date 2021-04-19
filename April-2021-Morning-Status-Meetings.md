@@ -34,3 +34,8 @@ Sophie - Continuing on the plsm-network branch. Soret effect meeting.
 --------
 
 Sophie - Preparing bursting slides, running a few more Soret effect simulations.
+
+20210419
+--------
+
+Sophie - Fission gas evolution meeting. Analyzing bursting data.
