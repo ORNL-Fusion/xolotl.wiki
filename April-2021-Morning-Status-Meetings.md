@@ -39,3 +39,8 @@ Sophie - Preparing bursting slides, running a few more Soret effect simulations.
 --------
 
 Sophie - Fission gas evolution meeting. Analyzing bursting data.
+
+20210420
+--------
+
+Sophie - Continuing on the bursting data. Getting the flux out of the Soret simulations.
