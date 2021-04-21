@@ -44,3 +44,8 @@ Sophie - Fission gas evolution meeting. Analyzing bursting data.
 --------
 
 Sophie - Continuing on the bursting data. Getting the flux out of the Soret simulations.
+
+20210421
+--------
+
+Sophie - Continuing on the bursting data. Starting crater simulation on the ACF.
