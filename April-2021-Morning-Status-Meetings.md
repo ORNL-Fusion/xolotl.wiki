@@ -49,3 +49,8 @@ Sophie - Continuing on the bursting data. Getting the flux out of the Soret simu
 --------
 
 Sophie - Continuing on the bursting data. Starting crater simulation on the ACF.
+
+20210423
+--------
+
+Sophie - Working on the bursting poster. Trying to read in free energy for NE extension.
