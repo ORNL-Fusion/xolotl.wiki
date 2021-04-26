@@ -54,3 +54,8 @@ Sophie - Continuing on the bursting data. Starting crater simulation on the ACF.
 --------
 
 Sophie - Working on the bursting poster. Trying to read in free energy for NE extension.
+
+20210426
+--------
+
+Sophie - Continuing on reading in free energy for NE extension. Trying to run 2 Xolotl wrappers together.
