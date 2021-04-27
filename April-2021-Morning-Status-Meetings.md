@@ -59,3 +59,8 @@ Sophie - Working on the bursting poster. Trying to read in free energy for NE ex
 --------
 
 Sophie - Continuing on reading in free energy for NE extension. Trying to run 2 Xolotl wrappers together.
+
+20210427
+--------
+
+Sophie - Fixing network tests in plsm-network branch. Working on I grouping.
