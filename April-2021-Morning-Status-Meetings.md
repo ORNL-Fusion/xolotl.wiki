@@ -64,3 +64,8 @@ Sophie - Continuing on reading in free energy for NE extension. Trying to run 2 
 --------
 
 Sophie - Fixing network tests in plsm-network branch. Working on I grouping.
+
+20210428
+--------
+
+Sophie - Working on options and wiki for plsm-network branch.
