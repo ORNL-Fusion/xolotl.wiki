@@ -1,0 +1,11 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of May 2021.
+
+20210503
+--------
+
+Sophie - Testing improvements for the bursting model.
+
+20210504
+--------
+
+Sophie - Checking the MD bursting analysis. Continuing on the heat equations and geometric grid.
