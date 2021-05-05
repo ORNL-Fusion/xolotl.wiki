@@ -9,3 +9,8 @@ Sophie - Testing improvements for the bursting model.
 --------
 
 Sophie - Checking the MD bursting analysis. Continuing on the heat equations and geometric grid.
+
+20210505
+--------
+
+Sophie - Discussing and starting new git workflow. Testing more bursting improvements.
