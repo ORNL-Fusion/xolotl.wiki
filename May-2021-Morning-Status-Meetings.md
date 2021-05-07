@@ -14,3 +14,8 @@ Sophie - Checking the MD bursting analysis. Continuing on the heat equations and
 --------
 
 Sophie - Discussing and starting new git workflow. Testing more bursting improvements.
+
+20210507
+--------
+
+Sophie - Fixing plsm installation on Cori. Analyzing the dynamic grid data.
