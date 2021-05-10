@@ -19,3 +19,8 @@ Sophie - Discussing and starting new git workflow. Testing more bursting improve
 --------
 
 Sophie - Fixing plsm installation on Cori. Analyzing the dynamic grid data.
+
+20210510
+--------
+
+Sophie - Updating the geometric grid draft with different flux data. Continuing to review the dynamic grid data.
