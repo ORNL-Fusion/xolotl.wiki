@@ -24,3 +24,8 @@ Sophie - Fixing plsm installation on Cori. Analyzing the dynamic grid data.
 --------
 
 Sophie - Updating the geometric grid draft with different flux data. Continuing to review the dynamic grid data.
+
+20210511
+--------
+
+Sophie - Documenting the trap mutation reaction in plsm. Continuing with the geometric grid draft.
