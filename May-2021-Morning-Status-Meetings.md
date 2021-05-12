@@ -29,3 +29,8 @@ Sophie - Updating the geometric grid draft with different flux data. Continuing 
 --------
 
 Sophie - Documenting the trap mutation reaction in plsm. Continuing with the geometric grid draft.
+
+20210512
+--------
+
+Sophie - Working on MD bubble bursting script. Checking plsm branch can reproduce master results in NE coupling.
