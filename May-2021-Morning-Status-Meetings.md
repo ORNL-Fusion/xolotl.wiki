@@ -34,3 +34,8 @@ Sophie - Documenting the trap mutation reaction in plsm. Continuing with the geo
 --------
 
 Sophie - Working on MD bubble bursting script. Checking plsm branch can reproduce master results in NE coupling.
+
+20210517
+--------
+
+Sophie - PFMC conference. Working on MD bubble bursting script to understand what is different from the MATLAB one. 
