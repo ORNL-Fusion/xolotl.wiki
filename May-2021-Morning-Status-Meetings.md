@@ -39,3 +39,8 @@ Sophie - Working on MD bubble bursting script. Checking plsm branch can reproduc
 --------
 
 Sophie - PFMC conference. Working on MD bubble bursting script to understand what is different from the MATLAB one. 
+
+20210518
+--------
+
+Sophie - PFMC conference.
