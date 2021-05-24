@@ -44,3 +44,8 @@ Sophie - PFMC conference. Working on MD bubble bursting script to understand wha
 --------
 
 Sophie - PFMC conference.
+
+20210524
+--------
+
+Sophie - Making Xolotl plsm work with old PETSc and testing He-D-V-I network for MeV project.
