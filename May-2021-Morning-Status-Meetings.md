@@ -49,3 +49,8 @@ Sophie - PFMC conference.
 --------
 
 Sophie - Making Xolotl plsm work with old PETSc and testing He-D-V-I network for MeV project.
+
+20210525
+--------
+
+Sophie - Continuing to test He-D-V-I network for MeV project. Analyzing the dynamic grid data.
