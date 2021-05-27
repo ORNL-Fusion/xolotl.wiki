@@ -41,11 +41,11 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-start_stop:** will create a HDF5 file storing the network and the cluster concentrations at each time step. If a number b is following the option, the concentrations will be written only every b seconds.
 
-**-helium_retention:** will compute and print the helium, deuterium, tritium, vacancy, and interstitial integrated content in the material at each time step. It will also create a file named "retentionOut.txt" containing a new line per time step, where the first column is the fluence in #/nm2, the second the helium content in #/nm2, then the deuterium, tritium, vacancy, and interstitial content, the three last columns correspond to the helium, deuterium, tritium, vacancy, interstitial amount that diffused to the bulk from the deepest grid point when the bulk boundary condition is a free surface. (PSI)
+**-helium_retention:** will compute and print the helium, deuterium, tritium, vacancy, and interstitial integrated content in the material at each time step. It will also create a file named "retentionOut.txt" containing a new line per time step, where the first column is the fluence in #/nm2, the second the helium content in #/nm2, then the deuterium, tritium, vacancy, and interstitial content; the first line will describe the values in each column. (PSI)
 
-**-xenon_retention:** will compute and print the xenon content in the material at each time step. A "retentionOut.txt" file is also created and contains one line per time step, where the first column is the time in s, the second column is the integrated xenon content in #/nm2, the third is the average radius, and the last one the average radius taking into account only the clusters of size larger than the parameter file option "radiusSize". (NE)
+**-xenon_retention:** will compute and print the xenon content in the material at each time step. A "retentionOut.txt" file is also created and contains one line per time step, where the first column is the time in s, the second column is the integrated xenon content in #/nm2, the third is the average radius, and the last one the average radius taking into account only the clusters of size larger than the parameter file option "radiusSize"; the first line will describe the values in each column. (NE)
 
-**-alloy:** will compute and write in a file at each time step: the time step number, the current time, the interstitial average density and average diameter, the vacancy average density and diameter, same with void, faulted and perfect loops, frank, followed by partial densities and diameter for void, faulted, perfect, frank, partial meaning that the average is computed starting with a minimum size defined by the parameter file option "radiusSize". (Alloy)
+**-alloy:** will compute and write in a file at each time step: the time step number, the current time, the interstitial average density and average diameter, the vacancy average density and diameter, same with void, faulted and perfect loops, frank, followed by partial densities and diameter for void, faulted, perfect, frank, partial meaning that the average is computed starting with a minimum size defined by the parameter file option "radiusSize"; the first line will describe the values in each column. (Alloy)
 
 **-plot_1d:** will represent at each timestep the size distribution of xenon clusters on the middle of the grid. (NE)
     
@@ -53,7 +53,7 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-plot_2d:** will represent the concentration of all the He and HeV cluster in the network, at each depth and each timestep. One has to be careful when using this option because it can quickly create a huge number of files. (PSI)
 
-**-plot_perf:** will represent the time given by the solver timer for each core. For this to work, one needs to run in parallel and have the performance handler set to std (see [Preprocessor]).
+**-plot_perf:** will represent the time given by the solver timer for each core. For this to work, one needs to run in parallel and have the performance handler set to `os` (see [Parameter-File]).
 
 **-check_negative:** will check if there is a concentration which absolute value is smaller than a threshold (by default 1.0e-30) and will set it to the threshold if it is. If a number b is following the option, the threshold will be b.
 
@@ -62,6 +62,8 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 **-tridyn:** will create an HDF5 file containing the total concentration of He, D, T, V, I, and temperature at each depth, at each time step.  (PSI)
 
 **-temp_profile:** will create the tempProf.txt file which first line corresponds to the grid points location, and each following line is the temperature at each grid point for this timestep.
+
+**-largest_conc:** will monitor the concentration of the largest cluster in the network at each time step; if its value gets larger than 1.0e-12 , or a given value, the simulation will be interrupted.
 
 2D case
 -------
@@ -72,11 +74,11 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-xenon_retention:** same as in 1D.
 
-**-tridyn:** same as in 1D.
-
 **-plot_perf:** same as in 1D.
 
 **-check_collapse:** same as in 1D.
+
+**-largest_conc:** same as in 1D.
 
 **-plot_2d:** will represent the concentration of a specific cluster at each time step as a function of the depth and y direction.
 
@@ -89,11 +91,11 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-xenon_retention:** same as in 1D.
 
-**-tridyn:** same as in 1D.
-
 **-plot_perf:** same as in 1D.
 
 **-check_collapse:** same as in 1D.
+
+**-largest_conc:** same as in 1D.
 
 **-plot_2d_xy:** will represent the concentration of a specific cluster at each time step as a function of the depth and y direction, integrated over the z direction.
 
@@ -104,13 +106,13 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 
 **-start_stop:** same as in 1D.
 
-**-plot_perf:** same as in 1D.
-
 **-check_collapse:** same as in 1D.
 
 **-xenon_retention:** same as in 1D.
 
 **-alloy:** same as in 1D.
+
+**-largest_conc:** same as in 1D.
 
 **-plot_1d:** will represent at each timestep the size distribution of xenon clusters. (NE)
  

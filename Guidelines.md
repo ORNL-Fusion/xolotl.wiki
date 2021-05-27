@@ -1,12 +1,24 @@
 This page presents different guidelines that Xolotl developers should follow. This is still under development.
 
+* [Git](#git)
 * [Contributing](#contributing)
 * [Deployment and Testing](#deployment-and-testing)
 * [Code Style](#code-style)
 * [Pointers](#pointers)
 * [Documentation](#documentation)
-* [Git](#git)
 * [Problem or Question](#problem-or-question)
+
+Git
+-----
+
+[Git](https://git-scm.com/) is used to track changes and have different copies of the code at the same time. When committing to the repository, always write a clear comment message. For instance "Writing an example of comment.".
+
+We are using a relaxed [GitFlow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) workflow:
+
+* `stable` branch is the default branch storing the official release history, each commit to this branch should be tagged with a version number.
+* `develop` branch storing the complete history of the project.
+* Feature branches should use the `develop` branch as their parent branch. When the feature is complete, it should be merged back into `develop` using a pull request.
+* For major changes, a `release` branch should be used as a buffer between `develop` and `stable`. Once ready, `release` should be merged with both `stable` and `develop`.
 
 Contributing
 -----
@@ -25,7 +37,10 @@ Xolotl development is done through [Continuous Integration](http://en.wikipedia.
 Code Style
 -----
 
-K&R is the preferred style of development on Xolotl. The code can be auto-formatted into K&R by hitting ctrl+shift+f when using the Eclipse editor. 
+The code can be auto-formatted with [ClangFormat](https://clang.llvm.org/docs/ClangFormat.html) by running the following command from the Xolotl source directory:
+```
+find . -iname *.h -o -iname *.tpp -o -iname *.cpp | xargs clang-format -i
+```
 
 About the naming convention, the names should be as descriptive as possible. Depending on what is being named there are some rules to follow:
 
@@ -45,16 +60,18 @@ The strategy in Xolotl is to use both shared pointers and raw pointers for optim
 Documentation
 -----
 
-In the code itself, every class, method, attribute should be documented using JavaDoc style. For methods, every parameter and/or return value has to be described using @param and @result. Almost every line of the code should be documented, even when an obvious operation is performed. This will not only help a new developper to understand the code, but also the one that is writting the code check that the code is actually doing what he/she wants it to do.
+We use JavaDoc style. Anything in the code that is not explicit should be documented.
+
+[Doxygen](https://www.doxygen.nl/index.html) html documentation can be generated from the `$HOME/xolotl-build/doc` folder by running:
+```
+doxygen Doxyfile.xolotlDocs
+```
+
+Then the `$HOME/xolotl-build/doc/html/index.html` file can be openned with your favorite web browser.
 
 This wiki must be well documented too, sometimes it only means copying and pasting the documentation from the code to here, so it is not such a humongous task. Redundant documentation is better than no documentation.
-
-Git
------
-
-[Git](https://git-scm.com/) is used to track changes and have different copies of the code at the same time. When committing to the repository, always write a clear comment message and end it with you initials and date. For instance "Writing an example of comment. SB 20170101".
 
 Problem or Question
 -----
 
-To be updated.
+You can either create an issue on the [website](https://github.com/ORNL-Fusion/xolotl/issues) or send an email to our mailing list: xolotl-psi-development@lists.sourceforge.net.

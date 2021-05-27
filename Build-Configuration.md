@@ -1,11 +1,15 @@
-This page provides instructions on how to build Xolotl and its dependencies. All the commands were written for a bash shell, if you are using another type of shell you will have to modify the commands accordingly. CMake is required to build Xolotl, although instructions for it are not included below. We recommend that you download CMake using the package manager on your system. On Red Hat-based systems, this is as simple as running "yum install cmake" or "dnf install cmake" as root.
-Xolotl also requires GCC 4.7.2 or greater (if you prefer to use other compilers, Xolotl has been tested with Clang,  Intel compilers higher than 14, and PGI linking to a GCC with a version higher than 4.7.2).
-Java is needed for the Preprocessor, on Red Hat-based systems its installation is similar to the CMake one (using "yum install java" or "dnf install java" as root). CMake version higher than 3.4 is required.
+This page provides instructions on how to build Xolotl and its dependencies. All the commands were written for a bash shell, if you are using another type of shell you will have to modify the commands accordingly. 
+
+CMake is required to build Xolotl, although instructions for it are not included below. We recommend that you download CMake using the package manager on your system. On Red Hat-based systems, this is as simple as running `yum install cmake` or `dnf install cmake` as root. 
+CMake version higher than 3.13 is required.
+
+Xolotl also requires (partial) C++17 support, which is available since GCC 7.1 (if you prefer to use other compilers, Xolotl has been tested with Clang, and Intel compilers), as well as a MPI compiler ([MPICH](https://www.mpich.org/), [Open MPI](https://www.open-mpi.org/), etc.).
 
 * [Building Xolotl](#building-xolotl)
 * [Building Xolotl's Dependencies](#building-xolotls-dependencies)
-    * [BOOST](#boost)
-    * [MPICH 3](#mpich-3)
+    * [Boost](#boost)
+    * [Kokkos](#Kokkos)
+    * [plsm](#plsm)
     * [PETSc](#petsc)
     * [HDF5](#hdf5)
     * [Performance Libraries](#performance-libraries)
@@ -16,39 +20,44 @@ Java is needed for the Preprocessor, on Red Hat-based systems its installation i
 
 * [Running Xolotl](#running-xolotl)
 
-All of the commands are executed in bash unless stated otherwise. You should replace any reference to /home/user to the appropriate prefix for your system. All of the packages are also installed to /opt by preference, but you may adjust that prefix as you see fit too.
+You should replace any reference to `$HOME` to the appropriate prefix for your system. All of the packages are also installed to /opt by preference, but you may adjust that prefix as you see fit too.
 
 Building Xolotl
 =====
 
-First things first, let's clone the git repository with 
+First things first, let's clone the git repository with:
 
-> git clone https://github.com/ORNL-Fusion/xolotl /home/user/xolotl-source
+```
+git clone https://github.com/ORNL-Fusion/xolotl $HOME/xolotl-source
+```
 
-Now, assuming you have all of the dependencies for Xolotl built and a good C++11 compiler (GCC 4.7.2 or greater), Xolotl itself is quite easy to build. If you do not have all of the dependencies, check out the next section.
+Now, assuming you have all of the dependencies for Xolotl built and a good C++17 compiler, Xolotl itself is quite easy to build. If you do not have all of the dependencies, check out the next section.
 
-Create a directory in which you want to build Xolotl (for instance /home/user/xolotl-build) and change into it. It can be any directory except for the source directory (which is /home/user/xolotl-source/). From inside the build directory run the following commands:
+Create a directory in which you want to build Xolotl (for instance `$HOME/xolotl-build`) and change into it. It can be any directory except for the source directory (which is `$HOME/xolotl-source/`). From inside the build directory run the following commands:
 
->CXX=/opt/mpich/bin/mpicxx PETSC_DIR=/opt/petsc-install cmake -DCMAKE_BUILD_TYPE=Release ../xolotl-source/xolotl \
+```
+cmake -DCMAKE_BUILD_TYPE=Release -DKokkos_DIR=/opt/kokkos-install -DPETSC_DIR=/opt/petsc-install -DCMAKE_INSTALL_PREFIX=$HOME/xolotl-build/install $HOME/xolotl-source/
 make
-
-with the path to your MPI compiler (here mpicxx) in CXX and the path to an installed PETSc version in PETSC_DIR (multiple PETSc versions can coexist on the same file-system).
+```
 
 You can also run make in parallel (make -jN, where N is the number of processes) to build Xolotl faster. This is recommended if you have a big machine.
 
-**NOTE:** If CMake fails to find HDF5, add the path to your HDF5 installation directory in the CMake command:
+**NOTE:** If CMake fails to find HDF5, either define the `HDF5_ROOT` environement variable or add the path to your HDF5 installation directory in the CMake command:
 
->CXX=/opt/mpich/bin/mpicxx PETSC_DIR=/opt/petsc-install HDF5_ROOT=/opt/hdf5 cmake -DCMAKE_BUILD_TYPE=Release ../xolotl-source/xolotl
+```
+cmake -DCMAKE_BUILD_TYPE=Release -DKokkos_DIR=/opt/kokkos-install -DHDF5_ROOT=/opt/hdf5 -DPETSC_DIR=/opt/petsc-install  -DCMAKE_INSTALL_PREFIX=$HOME/xolotl-build/install $HOME/xolotl-source/
+```
 
-**NOTE (bis):** If CMake fails to find PETSc, try adding the path to mpicc in the CMake command:
+**NOTE (bis):** If CMake fails to find BOOST, either define the `BOOST_ROOT` environement variable or add the path to your Boost installation folder in the CMake command:
 
->CXX=/opt/mpich/bin/mpicxx CC=/opt/mpich/bin/mpicc PETSC_DIR=/opt/petsc-install cmake -DCMAKE_BUILD_TYPE=Release ../xolotl-source/xolotl
+```
+cmake -DCMAKE_BUILD_TYPE=Release -DKokkos_DIR=/opt/kokkos-install -DBOOST_ROOT=/opt/boost -DPETSC_DIR=/opt/petsc-install -DCMAKE_INSTALL_PREFIX=$HOME/xolotl-build/install $HOME/xolotl-source/
+```
 
-**NOTE (ter):** If you have Boost and you want to build the tests but CMake fails to find BOOST, add the path to your Boost installation folder in the CMake command:
-
->CXX=/opt/mpich/bin/mpicxx BOOST_ROOT=/opt/boost PETSC_DIR=/opt/petsc-install cmake -DCMAKE_BUILD_TYPE=Release ../xolotl-source/xolotl
-
-**NOTE (4):** Never use the -DCMAKE_CXX_COMPILER=<C++ compiler> option instead of CXX=<C++ compiler> environment variable. It causes CMake to ignore all of your other options (such as -DBoost_ROOT if you have a special build of Boost).
+**NOTE (ter):** If you want to use the CUDA back-end from Kokkos the CXX compiler should point to the nvcc_wrapper:
+```
+cmake -DCMAKE_BUILD_TYPE=Release -DKokkos_DIR=/opt/kokkos-install -DCMAKE_CXX_COMPILER=/opt/kokkos-install/bin/nvcc_wrapper -DPETSC_DIR=/opt/petsc-install -DCMAKE_INSTALL_PREFIX=$HOME/xolotl-build/install $HOME/xolotl-source/
+```
 
 Building Xolotl's Dependencies
 =====
@@ -60,101 +69,113 @@ Boost
 
 Xolotl uses [Boost](http://www.boost.org). You can get Boost from your package manager or build it from scratch by downloading the latest. Use the following commands in the Boost directory:
 
->./bootstrap.sh --show-libraries \
-./b2 install --prefix=/opt/boost --with-test --with-filesystem --with-program_options --with-timer
+```
+./bootstrap.sh --show-libraries 
+./b2 install --prefix=/opt/boost --with-test --with-filesystem --with-program_options
+```
 
 This will only install the parts of Boost required for Xolotl.
 
-If Boost is installed to a non-standard prefix such as the above, you can point CMake to it by using the -DBOOST_ROOT option.
+If Boost is installed to a non-standard prefix such as the above, you can point CMake to it by using the `-DBOOST_ROOT` option.
 
-You can run Xolotl tests with
+You can run Xolotl tests with:
+```
+make test
+```
 
->make test
+If you want to only run a specific one, run the corresponding executable that is created in your build folder. For instance (from your build directory):
+```
+./test/core/PSINetworkTester
+```
 
-If you want to only run a specific one, run the corresponding executable that is created in your build folder. For instance (from your build directory)
-
->./tests/reactants/PSIClusterTester
-
-MPICH 3
+Kokkos
 -----
 
-[MPICH 3.0](http://www.mpich.org) or higher is required for Xolotl and its dependencies. Use the following commands:
+[Kokkos](https://github.com/kokkos/kokkos/wiki) is a C++ programming model for performance portability. Here is how to obtain it (use version 3.3):
+```
+git clone https://github.com/kokkos/kokkos kokkos
+cd kokkos
+git checkout 3.3.00
+mkdir build
+```
 
->./configure --prefix=/opt/mpich --enable-shared=yes \
-make \
-make install 
+For the serial back-end:
+```
+cmake -DCMAKE_INSTALL_PREFIX=/opt/kokkos-install -DKokkos_ENABLE_SERIAL=ON -DBUILD_TESTING=OFF -DBUILD_SHARED_LIBS=ON -DKokkos_ENABLE_TESTS=OFF -DKokkos_CXX_STANDARD=17 ..
+```
 
-Your path needs to be updated to point to the new MPICH3 install, which can be done by adding the following lines in either ~/.bashrc or ~/.bash_profile:
+For openMP back-end:
+```
+cmake -DCMAKE_INSTALL_PREFIX=/opt/kokkos-install -DKokkos_ENABLE_OPENMP=ON -DBUILD_TESTING=OFF -DBUILD_SHARED_LIBS=ON -DKokkos_ENABLE_TESTS=OFF -DKokkos_CXX_STANDARD=17 ..
+```
 
->PATH=/opt/mpich/bin:$PATH \
-export PATH
+If CUDA is available on your machine:
+```
+cmake -DCMAKE_CXX_COMPILER=/opt/kokkos/bin/nvcc_wrapper -DCMAKE_INSTALL_PREFIX=/opt/kokkos-install -DKokkos_ENABLE_CUDA=ON -DKokkos_ENABLE_CUDA_LAMBDA=ON -DBUILD_TESTING=OFF -DBUILD_SHARED_LIBS=ON -DKokkos_ENABLE_TESTS=OFF -DKokkos_CXX_STANDARD=17 ..
+```
 
-Your library path also needs to be updated in the same file:
+For any back-end the next step is:
+```
+make install
+```
 
->LD_LIBRARY_PATH=/opt/mpich/lib:$LD_LIBRARY_PATH \
-export LD_LIBRARY_PATH
+plsm
+-----
+
+[plsm](https://github.com/ORNL-Fusion/plsm) is a generic library for spatial subdivision within an N-dimensional lattice. The reaction network in Xolotl is built on top of this library. By default (nothing to be done) Xolotl builds this dependency automatically, using a known working release. For developpers wanting to use the latest develop version, `-DXolotl_USE_PLSM_DEVELOP=ON` can be added to the Xolotl CMake line.
 
 PETSc
 -----
 
-[PETSc](http://www.mcs.anl.gov/petsc/) is used to solve the ADR equation in Xolotl. We build PETSc without debugging enabled. Xolotl now uses the "master" version of PETSc. You can download it (for instance in /opt/) using git with the following command:
-
+[PETSc](http://www.mcs.anl.gov/petsc/) is used to solve the ADR equations in Xolotl. We build PETSc without debugging enabled. You can download it (for instance in /opt/) using git with the following command:
+```
 git clone https://gitlab.com/petsc/petsc.git petsc
+```
 
-Enter the petsc directory and build it using the following commands (hint: after the configure step, PETSc will print you what to execute):
-
->./configure PETSC_DIR=$PWD --prefix=/opt/petsc-install --with-cc=mpicc --with-cxx=mpicxx --with-fc=mpif77 --with-debugging=no  --with-shared-libraries \
-make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt all \
-make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt install \
-make PETSC_DIR=/opt/petsc-install test \
+Enter the `petsc` directory and build it using the following commands (hint: after the configure step, PETSc will print you what to execute):
+```
+./configure PETSC_DIR=$PWD --prefix=/opt/petsc-install --with-cc=mpicc --with-cxx=mpicxx --with-fc=mpif77 --with-debugging=no  --with-shared-libraries 
+make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt all 
+make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt install 
+make PETSC_DIR=/opt/petsc-install test 
 make PETSC_DIR=/opt/petsc-install PETSC_ARCH=arch-linux2-c-opt streams NPMAX=<number of MPI processes you intend to use\>
+```
 
 If you don't have Fortran compilers, you can use --with-fc=0 during the configure.
 
-**Note:** If PETSc complains because it is not finding Blas/Lapack, you have different options: you can install Blas/Lapack yourself (with yum, dnf, or apt-get for instance; you can also download them from [netlib/blas](http://www.netlib.org/blas/) and [netlib/lapack](http://www.netlib.org/lapack/)) and configure PETSc again, or you can tell PETSc to download it with --download-fblaslapack (if Fortran compilers are availalble) or --download-f2cblaslapack (without Fortran compilers).
+**Note:** If PETSc complains because it is not finding Blas/Lapack, you have different options: you can install Blas/Lapack yourself (with yum, dnf, or apt-get for instance; you can also download them from [netlib/blas](http://www.netlib.org/blas/) and [netlib/lapack](http://www.netlib.org/lapack/)) and configure PETSc again, or you can tell PETSc to download it with `--download-fblaslapack` (if Fortran compilers are availalble) or `--download-f2cblaslapack` (without Fortran compilers).
 
 **Built in place for developers**
 
-When PETSc versions are changing often, it is faster to build PETSc in place instead of installing it. To do so, simply remove the --prefix option from the ./configure command line, and follow PETSc instructions as before:
+When PETSc versions are changing often, it is faster to build PETSc in place instead of installing it. To do so, simply remove the `--prefix` option from the `./configure` command line, and follow PETSc instructions as before:
+```
+make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt all
+```
 
->make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt all
+To update PETSc, go to your PETSc directory, do:
+```
+git pull
+```
 
-To update PETSc, go to your PETSc directory, do
+to get the latest version, and rebuild it with:
+```
+make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt all
+```
 
->git pull
-
-to get the latest version, and rebuild it with
-
->make PETSC_DIR=/opt/petsc PETSC_ARCH=arch-linux2-c-opt all
-
-To build Xolotl you now need to specify the PETSC_ARCH variable when running cmake additionally to PETSC_DIR.
-
-**Note:** The trunk of Xolotl requires a recent version of PETSc, if you get errors related to PetscOptions* while compiling Xolotl you'll have to update your PETSc.
+If the `PETSC_DIR` provided to the Xolotl configuration is the PETSc source directory (rather than the installation prefix), then you must specify the `PETSC_ARCH` variable as well.
 
 HDF5
 -----
 
 [HDF5](https://portal.hdfgroup.org/display/support/Downloads) is required for I/O in Xolotl and its dependencies. Use the following commands:
-
->./configure --prefix=/opt/hdf5 --enable-parallel \
-make \
-make check \
-make install \
-make check-install 
-
-Your path needs to be updated to point to the new HDF5 install, which can be done by adding the following lines in either ~/.bashrc or ~/.bash_profile:
-
->PATH=/opt/hdf5/bin:$PATH \
-export PATH
-
-Your library path also needs to be updated in the same file:
-
->LD_LIBRARY_PATH=/opt/hdf5/lib:$LD_LIBRARY_PATH \
-export LD_LIBRARY_PATH
+```
+./configure --prefix=/opt/hdf5 --enable-parallel
+make install
+```
 
 Performance Libraries
 ---------------------
-The following are the libraries required IF AND ONLY IF you wish to monitor Xolotl's performance through them. Else Xolotl uses in situ tools.  
+The following are the libraries required IF AND ONLY IF you wish to monitor Xolotl's performance through them. Else Xolotl uses in situ tools.
 
 PAPI
 ----
@@ -164,19 +185,15 @@ PAPI
 **FIRST:**  Please refer to the INSTALL.txt file in the root directory to find the installation instructions for your specific operating system. 
 
 The general installation instructions are as follows (configure and make files are in the src directory):
+```
+./configure
+make
+make test 
+make fulltest (optional step to run all tests)
+make install-all
+```
 
-> ./configure \
-  make \
-  make test \ 
-  make fulltest (optional step to run all tests) \
-  make install-all
-
-Your path may need to be updated to set the variable PAPI_PREFIX to point to the root installation of the PAPI library and include files, which can be done by adding the following lines in either ~/.bashrc or ~/.bash_profile:
-
-> PAPI_PREFIX=/usr/local \
-export PAPI_PREFIX
-
-Note that versions other than PAPI 5.3.0 have been known to cause problems, so it is advised to use this version.
+You can set the `PAPI_PREFIX` variable to point to the root installation of the PAPI library and include files.
 
 Visualization Library
 ---------------------
@@ -185,20 +202,21 @@ VTK-m is needed in order to plot Xolotl's output.
 VTK-m
 -----
 
-VTK-m is a toolkit of scientific visualization algorithms for emerging processor architectures. VTK-m supports the fine-grained concurrency for data analysis and visualization algorithms required to drive extreme scale computing by providing abstract models for data and execution that can be applied to a variety of algorithms across many different processor architectures. Here is how to get and install it.
- 
-> mkdir vtkm \
-cd vtkm \
-git clone https://gitlab.kitware.com/vtk/vtk-m.git \
-mkdir build \
-cd build \
-cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/VTKM -DBUILD_SHARED_LIBS=OFF ../vtk-m \
-make -j 4 install 
+VTK-m is a toolkit of scientific visualization algorithms for emerging processor architectures. VTK-m supports the fine-grained concurrency for data analysis and visualization algorithms required to drive extreme scale computing by providing abstract models for data and execution that can be applied to a variety of algorithms across many different processor architectures. Here is how to get and install it:
+```
+mkdir vtkm
+cd vtkm
+git clone https://gitlab.kitware.com/vtk/vtk-m.git
+mkdir build
+cd build
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/VTKM -DBUILD_SHARED_LIBS=OFF ../vtk-m
+make -j 4 install
+```
  
 Once installed, all that is needed to enable the compilation of the visualization routines in Xolotl is to add the following flag to your cmake (using the absolute path):
--DVTKM_DIR=/opt/VTKM
+`-DVTKM_DIR=/opt/VTKM`
 
 Running Xolotl
 =====
 
-You should now be able to run Xolotl and its preprocessor. Check out our page on [Running Xolotl](https://github.com/ORNL-Fusion/xolotl/wiki/Running-Xolotl).
+You should now be able to run Xolotl. Check out our page on [Running Xolotl](https://github.com/ORNL-Fusion/xolotl/wiki/Running-Xolotl).

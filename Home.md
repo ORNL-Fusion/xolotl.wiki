@@ -1,7 +1,7 @@
 Welcome to our wiki!
 --------
 
-Xolotl is an open-source, high performance plasma-surface interactions simulator that is under development within the DOE's SciDAC program.
+Xolotl is an open-source, high performance plasma-surface interactions simulator that is under development within the DOE's SciDAC program. It can also model other irradiated material like nuclear fuel in fission reactors.
 
 Here are some of the pages that may be of interest to you:
 
