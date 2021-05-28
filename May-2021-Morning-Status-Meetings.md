@@ -59,3 +59,8 @@ Sophie - Continuing to test He-D-V-I network for MeV project. Analyzing the dyna
 --------
 
 Sophie - Continuing to test He-D-V-I network for MeV project. Writing Xolotl contribution to the NE progress report.
+
+20210528
+--------
+
+Sophie - Finishing the Xolotl contribution to the NE progress report. Working on the geometric gradation grid study.
