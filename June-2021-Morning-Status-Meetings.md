@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on bursting analysis and geometric grid.
+
+20210602
+--------
+
+Sophie - Continuing of the bursting as reaction branch. Looking at ITER runs.
