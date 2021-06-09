@@ -9,3 +9,8 @@ Sophie - Working on bursting analysis and geometric grid.
 --------
 
 Sophie - Continuing of the bursting as reaction branch. Looking at ITER runs.
+
+20210609
+--------
+
+Sophie - Fixing the bursting in the release branch. Looking at ITER runs.
