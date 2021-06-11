@@ -19,3 +19,8 @@ Sophie - Fixing the bursting in the release branch. Looking at ITER runs.
 --------
 
 Sophie - Working on the Turnbull re-solution. Reproducing high flux bursting results.
+
+20210611
+--------
+
+Sophie - Merging the heterogeneous nucleation and Turnbull re-solution processes. Reproducing high flux bursting results.
