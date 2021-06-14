@@ -24,3 +24,8 @@ Sophie - Working on the Turnbull re-solution. Reproducing high flux bursting res
 --------
 
 Sophie - Merging the heterogeneous nucleation and Turnbull re-solution processes. Reproducing high flux bursting results.
+
+20210614
+--------
+
+Sophie - Working on the stable branch with moving surface and bursting process.
