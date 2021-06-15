@@ -29,3 +29,8 @@ Sophie - Merging the heterogeneous nucleation and Turnbull re-solution processes
 --------
 
 Sophie - Working on the stable branch with moving surface and bursting process.
+
+20210615
+--------
+
+Sophie - Finishing the implementation of bursting reactions.
