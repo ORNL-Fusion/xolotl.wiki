@@ -34,3 +34,8 @@ Sophie - Working on the stable branch with moving surface and bursting process.
 --------
 
 Sophie - Finishing the implementation of bursting reactions.
+
+20210616
+--------
+
+Sophie - Analyzing ITER_He data and continuing to test bursting reactions.
