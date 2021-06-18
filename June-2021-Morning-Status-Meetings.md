@@ -39,3 +39,8 @@ Sophie - Finishing the implementation of bursting reactions.
 --------
 
 Sophie - Analyzing ITER_He data and continuing to test bursting reactions.
+
+20210618
+--------
+
+Sophie - Cleaning up the implementation of bursting reactions. Trying the analysis of ITER BPO tests.
