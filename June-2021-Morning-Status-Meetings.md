@@ -49,3 +49,8 @@ Sophie - Cleaning up the implementation of bursting reactions. Trying the analys
 --------
 
 Sophie - Testing the running of ITER BPO cases. Continuing to clean up the bursting as reaction.
+
+202106122
+--------
+
+Sophie - Finishing on the current bursting as reaction. Making slides for bursting and Xolotl-Xolotl coupling. 
