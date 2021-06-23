@@ -54,3 +54,8 @@ Sophie - Testing the running of ITER BPO cases. Continuing to clean up the burst
 --------
 
 Sophie - Finishing on the current bursting as reaction. Making slides for bursting and Xolotl-Xolotl coupling. 
+
+202106123
+--------
+
+Sophie - Working on OMP scaling and hybrid geometric grid.
