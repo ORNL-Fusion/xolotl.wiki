@@ -58,4 +58,9 @@ Sophie - Finishing on the current bursting as reaction. Making slides for bursti
 202106123
 --------
 
-Sophie - Working on OMP scaling and hybrid geometric grid.
+Sophie - Working on OMP scaling and hybrid geometric grid. 
+
+202106125
+--------
+
+Sophie - Looking at ITER He data do compare to GITR. Making xolotl plsm build all at once in the NE coupling code.
