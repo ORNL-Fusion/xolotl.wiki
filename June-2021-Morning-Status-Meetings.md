@@ -64,3 +64,8 @@ Sophie - Working on OMP scaling and hybrid geometric grid.
 --------
 
 Sophie - Looking at ITER He data do compare to GITR. Making xolotl plsm build all at once in the NE coupling code.
+
+202106128
+--------
+
+Sophie - Building Xolotl on ACF with intel compilers. Working on the OMP scaling.
