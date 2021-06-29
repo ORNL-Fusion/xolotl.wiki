@@ -69,3 +69,8 @@ Sophie - Looking at ITER He data do compare to GITR. Making xolotl plsm build al
 --------
 
 Sophie - Building Xolotl on ACF with intel compilers. Working on the OMP scaling.
+
+202106129
+--------
+
+Sophie - Working on bursting as reaction grouping and bursting scripts.
