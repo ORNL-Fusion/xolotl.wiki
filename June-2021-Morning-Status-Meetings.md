@@ -74,3 +74,8 @@ Sophie - Building Xolotl on ACF with intel compilers. Working on the OMP scaling
 --------
 
 Sophie - Working on bursting as reaction grouping and bursting scripts.
+
+202106130
+--------
+
+Sophie - Continuing on bursting as reaction grouping and building MOOSE on Cori.
