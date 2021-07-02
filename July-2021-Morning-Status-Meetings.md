@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of July 2021.
+
+20210702
+--------
+
+Sophie - Working on the hybrid geometric grid and fixing the segfault in the bursting reaction branch.
