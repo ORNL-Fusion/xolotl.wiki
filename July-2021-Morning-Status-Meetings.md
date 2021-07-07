@@ -9,3 +9,8 @@ Sophie - Working on the hybrid geometric grid and fixing the segfault in the bur
 --------
 
 Sophie - Adding tests for bursting reaction.
+
+20210707
+--------
+
+Sophie - Continuing on bursting tests and analyzing ITER He data.
