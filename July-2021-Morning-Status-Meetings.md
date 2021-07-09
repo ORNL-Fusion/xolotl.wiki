@@ -14,3 +14,8 @@ Sophie - Adding tests for bursting reaction.
 --------
 
 Sophie - Continuing on bursting tests and analyzing ITER He data.
+
+20210709
+--------
+
+Sophie - Looking at bursting reaction performances. Changing the tests in the NE coupling code.
