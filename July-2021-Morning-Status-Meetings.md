@@ -24,3 +24,8 @@ Sophie - Looking at bursting reaction performances. Changing the tests in the NE
 --------
 
 Sophie - Hot fix for bursting and grouping. Continuing on NE coupling code tests.
+
+20210713
+--------
+
+Sophie - Writing an abstract for APS-DPP. Homogenizing the HDF5 methods.
