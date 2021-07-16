@@ -34,3 +34,8 @@ Sophie - Writing an abstract for APS-DPP. Homogenizing the HDF5 methods.
 --------
 
 Sophie - Continuing on the HDF5 methods. Starting performance comparisons of bursting at experimental flux.
+
+20210716
+--------
+
+Sophie - Launching initial ITER BPO to get F-Tridyn information. Continuing testing bursting as reaction.
