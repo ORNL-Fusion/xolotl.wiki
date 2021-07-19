@@ -39,3 +39,8 @@ Sophie - Continuing on the HDF5 methods. Starting performance comparisons of bur
 --------
 
 Sophie - Launching initial ITER BPO to get F-Tridyn information. Continuing testing bursting as reaction.
+
+20210719
+--------
+
+Sophie - Improving the MD bursting analysis scripts. Continuing on the HDF5 methods. 
