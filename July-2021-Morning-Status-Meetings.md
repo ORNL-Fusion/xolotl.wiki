@@ -44,3 +44,8 @@ Sophie - Launching initial ITER BPO to get F-Tridyn information. Continuing test
 --------
 
 Sophie - Improving the MD bursting analysis scripts. Continuing on the HDF5 methods. 
+
+20210720
+--------
+
+Sophie - Getting the erosion information from BPO runs. Continuing on the HDF5 methods. 
