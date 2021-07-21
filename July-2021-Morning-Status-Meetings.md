@@ -49,3 +49,8 @@ Sophie - Improving the MD bursting analysis scripts. Continuing on the HDF5 meth
 --------
 
 Sophie - Getting the erosion information from BPO runs. Continuing on the HDF5 methods. 
+
+20210721
+--------
+
+Sophie - Working on UC runs with high diffusivity. Continuing on the HDF5 methods. 
