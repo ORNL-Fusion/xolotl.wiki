@@ -54,3 +54,8 @@ Sophie - Getting the erosion information from BPO runs. Continuing on the HDF5 m
 --------
 
 Sophie - Working on UC runs with high diffusivity. Continuing on the HDF5 methods. 
+
+20210726
+--------
+
+Sophie - Running crater bursting simulations and working on MD data analysis.
