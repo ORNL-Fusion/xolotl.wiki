@@ -59,3 +59,8 @@ Sophie - Working on UC runs with high diffusivity. Continuing on the HDF5 method
 --------
 
 Sophie - Running crater bursting simulations and working on MD data analysis.
+
+20210727
+--------
+
+Sophie - Working on MD data analysis and testing clang compilers.
