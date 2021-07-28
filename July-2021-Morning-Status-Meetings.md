@@ -64,3 +64,8 @@ Sophie - Running crater bursting simulations and working on MD data analysis.
 --------
 
 Sophie - Working on MD data analysis and testing clang compilers.
+
+20210728
+--------
+
+Sophie - Working on MD data analysis, SciDAC PI meeting.
