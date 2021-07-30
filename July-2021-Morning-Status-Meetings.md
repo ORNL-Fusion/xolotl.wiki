@@ -69,3 +69,8 @@ Sophie - Working on MD data analysis and testing clang compilers.
 --------
 
 Sophie - Working on MD data analysis, SciDAC PI meeting.
+
+20210730
+--------
+
+Sophie - Profiling with and without clusterDataRef. Finishing slides on the MeV cases.
