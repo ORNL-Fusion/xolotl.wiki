@@ -9,3 +9,8 @@ Sophie - Working on bursting craters and using clang compilers.
 --------
 
 Sophie - Looking at strange bubbles in MD dataset. Starting on different grid for temperature.
+
+20210804
+--------
+
+Sophie - Continuing on different grid for temperature. Creating a new branch for Zr alloy.
