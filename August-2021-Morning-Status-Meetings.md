@@ -14,3 +14,8 @@ Sophie - Looking at strange bubbles in MD dataset. Starting on different grid fo
 --------
 
 Sophie - Continuing on different grid for temperature. Creating a new branch for Zr alloy.
+
+20210806
+--------
+
+Sophie - Continuing on MD bubble bursting and alpha Zr implementation.
