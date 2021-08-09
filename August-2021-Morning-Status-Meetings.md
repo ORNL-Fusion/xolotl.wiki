@@ -19,3 +19,8 @@ Sophie - Continuing on different grid for temperature. Creating a new branch for
 --------
 
 Sophie - Continuing on MD bubble bursting and alpha Zr implementation.
+
+20210809
+--------
+
+Sophie - Summing up alpha Zr implementation and working on pinhole bursting algorithm for MD.
