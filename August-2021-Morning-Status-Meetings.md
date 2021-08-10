@@ -24,3 +24,8 @@ Sophie - Continuing on MD bubble bursting and alpha Zr implementation.
 --------
 
 Sophie - Summing up alpha Zr implementation and working on pinhole bursting algorithm for MD.
+
+20210810
+--------
+
+Sophie - Improving the tracking bubble algorithm for MD. Starting on separate grid for temperature.
