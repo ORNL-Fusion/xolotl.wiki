@@ -34,3 +34,8 @@ Sophie - Improving the tracking bubble algorithm for MD. Starting on separate gr
 --------
 
 Sophie - Continuing on separate grid for temperature. Improving anisotropy ratio implementation in alpha Zr.
+
+20210813
+--------
+
+Sophie - Working on NE coupling 3D simulations. HPCtoolkit interview.
