@@ -39,3 +39,8 @@ Sophie - Continuing on separate grid for temperature. Improving anisotropy ratio
 --------
 
 Sophie - Working on NE coupling 3D simulations. HPCtoolkit interview.
+
+20210816
+--------
+
+Sophie - Working on NE coupling 2D simulations. Checking on MeV data.
