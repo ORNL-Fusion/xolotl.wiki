@@ -44,3 +44,8 @@ Sophie - Working on NE coupling 3D simulations. HPCtoolkit interview.
 --------
 
 Sophie - Working on NE coupling 2D simulations. Checking on MeV data.
+
+20210817
+--------
+
+Sophie - Working on NE coupling 2D simulations and bubble bursting.
