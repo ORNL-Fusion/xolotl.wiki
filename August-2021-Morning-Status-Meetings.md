@@ -49,3 +49,8 @@ Sophie - Working on NE coupling 2D simulations. Checking on MeV data.
 --------
 
 Sophie - Working on NE coupling 2D simulations and bubble bursting.
+
+20210818
+--------
+
+Sophie - Continuing on NE coupling 2D simulations and profiling bursting runs with latest changes.
