@@ -54,3 +54,8 @@ Sophie - Working on NE coupling 2D simulations and bubble bursting.
 --------
 
 Sophie - Continuing on NE coupling 2D simulations and profiling bursting runs with latest changes.
+
+20210820
+--------
+
+Sophie - Running NE coupling 3D simulations and working on coupling multiple Xolotl instances.
