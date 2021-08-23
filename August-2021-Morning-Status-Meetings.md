@@ -59,3 +59,8 @@ Sophie - Continuing on NE coupling 2D simulations and profiling bursting runs wi
 --------
 
 Sophie - Running NE coupling 3D simulations and working on coupling multiple Xolotl instances.
+
+20210823
+--------
+
+Sophie - Looking at alphaZr divergence issue, improving tracking of bubbles in MD.
