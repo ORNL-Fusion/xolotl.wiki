@@ -64,3 +64,8 @@ Sophie - Running NE coupling 3D simulations and working on coupling multiple Xol
 --------
 
 Sophie - Looking at alphaZr divergence issue, improving tracking of bubbles in MD.
+
+20210824
+--------
+
+Sophie - Building Xolotl with intel compilers on Cori. Working on NE implementation with 3 clusters.
