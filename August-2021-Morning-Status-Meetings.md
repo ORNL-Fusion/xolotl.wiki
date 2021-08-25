@@ -69,3 +69,8 @@ Sophie - Looking at alphaZr divergence issue, improving tracking of bubbles in M
 --------
 
 Sophie - Building Xolotl with intel compilers on Cori. Working on NE implementation with 3 clusters.
+
+20210825
+--------
+
+Sophie - Working on coupling multiple Xolotl instances and NE implementation with 3 clusters.
