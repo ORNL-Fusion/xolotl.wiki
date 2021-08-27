@@ -74,3 +74,8 @@ Sophie - Building Xolotl with intel compilers on Cori. Working on NE implementat
 --------
 
 Sophie - Working on coupling multiple Xolotl instances and NE implementation with 3 clusters.
+
+20210827
+--------
+
+Sophie - Continuing on NE implementation with 3 clusters and coupling multiple Xolotl instances.
