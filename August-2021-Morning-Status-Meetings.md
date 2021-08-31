@@ -84,3 +84,8 @@ Sophie - Continuing on NE implementation with 3 clusters and coupling multiple X
 --------
 
 Sophie - Continuing on coupling multiple Xolotl instances and adding bubbles to 3D NE coupling simulations through the "bubble creater".
+
+20210831
+--------
+
+Sophie - Adding bubbles to 3D NE coupling simulations through the "bubble creater", continuing on NE toy problem with 3 clusters.
