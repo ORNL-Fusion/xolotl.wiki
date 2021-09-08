@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on 3D NE coupling and communication between multiple instances of Xolotl.
+
+20210908
+--------
+
+Sophie - Updating license, working on coupling multiple instances of Xolotl.
