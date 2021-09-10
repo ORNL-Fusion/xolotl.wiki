@@ -9,3 +9,8 @@ Sophie - Working on 3D NE coupling and communication between multiple instances 
 --------
 
 Sophie - Updating license, working on coupling multiple instances of Xolotl.
+
+20210910
+--------
+
+Sophie - Working on coupling multiple instances of Xolotl and parallel NE coupling in one simulation.
