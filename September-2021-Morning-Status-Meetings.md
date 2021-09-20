@@ -14,3 +14,8 @@ Sophie - Updating license, working on coupling multiple instances of Xolotl.
 --------
 
 Sophie - Working on coupling multiple instances of Xolotl and parallel NE coupling in one simulation.
+
+20210920
+--------
+
+Sophie - Continuing on parallel NE coupling simulations. Preparing presentation on bubble bursting.
