@@ -19,3 +19,8 @@ Sophie - Working on coupling multiple instances of Xolotl and parallel NE coupli
 --------
 
 Sophie - Continuing on parallel NE coupling simulations. Preparing presentation on bubble bursting.
+
+20210921
+--------
+
+Sophie - Working on passing vectors between MOOSE apps and NE extension.
