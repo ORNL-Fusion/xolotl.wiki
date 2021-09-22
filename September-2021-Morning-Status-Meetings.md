@@ -24,3 +24,8 @@ Sophie - Continuing on parallel NE coupling simulations. Preparing presentation 
 --------
 
 Sophie - Working on passing vectors between MOOSE apps and NE extension.
+
+20210922
+--------
+
+Sophie - Working on NE extension.
