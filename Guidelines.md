@@ -1,6 +1,7 @@
 This page presents different guidelines that Xolotl developers should follow. This is still under development.
 
 * [Git](#git)
+* [Versioning](#versioning)
 * [Contributing](#contributing)
 * [Deployment and Testing](#deployment-and-testing)
 * [Code Style](#code-style)
@@ -19,6 +20,13 @@ We are using a relaxed [GitFlow](https://www.atlassian.com/git/tutorials/compari
 * `develop` branch storing the complete history of the project.
 * Feature branches should use the `develop` branch as their parent branch. When the feature is complete, it should be merged back into `develop` using a pull request.
 * For major changes, a `release` branch should be used as a buffer between `develop` and `stable`. Once ready, `release` should be merged with both `stable` and `develop`.
+
+Versioning
+-----
+
+We use the [Apache](http://apr.apache.org/versioning.html) definition: Versions are denoted using a standard triplet of integers: `vMAJOR.MINOR.PATCH`. The basic intent is that `MAJOR` versions are incompatible, large-scale upgrades of the API. `MINOR` versions retain source and binary compatibility with older minor versions, and changes in the `PATCH` level are perfectly compatible, forwards and backwards.
+
+`MINOR` versions are released on a ~6 months basis, associated to a `milestone`. `MAJOR` versions are on a case by case basis.
 
 Contributing
 -----
