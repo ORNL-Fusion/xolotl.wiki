@@ -39,3 +39,8 @@ Sophie - Working on NE extension and passing vector between MOOSE apps.
 --------
 
 Sophie - Working on passing vector between MOOSE apps.
+
+20210928
+--------
+
+Sophie - Plotting HeV binding energies and getting more familiar with MooseVariables.
