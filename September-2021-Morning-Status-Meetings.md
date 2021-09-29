@@ -44,3 +44,8 @@ Sophie - Working on passing vector between MOOSE apps.
 --------
 
 Sophie - Plotting HeV binding energies and getting more familiar with MooseVariables.
+
+20210929
+--------
+
+Sophie - Improving NE coupling code input files in 2D parallel. Updating reactions in NE extension (focus on sinks first).
