@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of October 2021.
+
+20211001
+--------
+
+Sophie - Smoothing the V binding energies and re-running MeV case. Creating multiple Xolotl interfaces in the coupling code.
