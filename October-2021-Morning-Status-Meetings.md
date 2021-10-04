@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Smoothing the V binding energies and re-running MeV case. Creating multiple Xolotl interfaces in the coupling code.
+
+20211004
+--------
+
+Sophie - Preparing introduction to Xolotl slides. Fixing segfault related to surface overgrowth.
