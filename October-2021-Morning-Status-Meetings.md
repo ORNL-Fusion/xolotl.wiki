@@ -9,3 +9,8 @@ Sophie - Smoothing the V binding energies and re-running MeV case. Creating mult
 --------
 
 Sophie - Preparing introduction to Xolotl slides. Fixing segfault related to surface overgrowth.
+
+20211005
+--------
+
+Sophie - Working on NE extension.
