@@ -14,3 +14,8 @@ Sophie - Preparing introduction to Xolotl slides. Fixing segfault related to sur
 --------
 
 Sophie - Working on NE extension.
+
+20211006
+--------
+
+Sophie - Adding the bubble creator to the NE coupling app. Continuing on the Xolotl multiple instances.
