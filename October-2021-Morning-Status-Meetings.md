@@ -19,3 +19,8 @@ Sophie - Working on NE extension.
 --------
 
 Sophie - Adding the bubble creator to the NE coupling app. Continuing on the Xolotl multiple instances.
+
+20211008
+--------
+
+Sophie - Figuring out what is wrong with the Xolotl multiple instances. Finishing slides on NE toy problem.
