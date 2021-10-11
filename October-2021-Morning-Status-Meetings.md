@@ -24,3 +24,8 @@ Sophie - Adding the bubble creator to the NE coupling app. Continuing on the Xol
 --------
 
 Sophie - Figuring out what is wrong with the Xolotl multiple instances. Finishing slides on NE toy problem.
+
+20211011
+--------
+
+Sophie - Working on bursting as reactions and binding energies.
