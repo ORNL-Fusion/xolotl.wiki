@@ -29,3 +29,8 @@ Sophie - Figuring out what is wrong with the Xolotl multiple instances. Finishin
 --------
 
 Sophie - Working on bursting as reactions and binding energies.
+
+20211012
+--------
+
+Sophie - Fixing the binding energies with CUDA backend and working on separate grid for temperature.
