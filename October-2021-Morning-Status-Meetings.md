@@ -34,3 +34,8 @@ Sophie - Working on bursting as reactions and binding energies.
 --------
 
 Sophie - Fixing the binding energies with CUDA backend and working on separate grid for temperature.
+
+20211013
+--------
+
+Sophie - Stepping through the multiple instances of Xolotl and continuing on the NE toy problem.
