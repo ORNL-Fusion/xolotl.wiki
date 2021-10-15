@@ -39,3 +39,8 @@ Sophie - Fixing the binding energies with CUDA backend and working on separate g
 --------
 
 Sophie - Stepping through the multiple instances of Xolotl and continuing on the NE toy problem.
+
+20211015
+--------
+
+Sophie - Starting on moving bubble creator to initial conditions in MOOSE coupling app. Continuing on NE toy problem.
