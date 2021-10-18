@@ -44,3 +44,8 @@ Sophie - Stepping through the multiple instances of Xolotl and continuing on the
 --------
 
 Sophie - Starting on moving bubble creator to initial conditions in MOOSE coupling app. Continuing on NE toy problem.
+
+20211018
+--------
+
+Sophie - Looking at WEST simulations and adding linkage to NE toy problem.
