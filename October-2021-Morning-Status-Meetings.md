@@ -49,3 +49,8 @@ Sophie - Starting on moving bubble creator to initial conditions in MOOSE coupli
 --------
 
 Sophie - Looking at WEST simulations and adding linkage to NE toy problem.
+
+20211019
+--------
+
+Sophie - Moving bubble creator to a user objects in MOOSE. Running Tibo tendril case.
