@@ -54,3 +54,8 @@ Sophie - Looking at WEST simulations and adding linkage to NE toy problem.
 --------
 
 Sophie - Moving bubble creator to a user objects in MOOSE. Running Tibo tendril case.
+
+20211020
+--------
+
+Sophie - Working on WEST simulations with separate temperature grid. Continuing on Tibo tendril case.
