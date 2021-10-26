@@ -64,3 +64,8 @@ Sophie - Working on WEST simulations with separate temperature grid. Continuing 
 --------
 
 Sophie - Working on multiple Xolotl instances.
+
+20211026
+--------
+
+Sophie - Working on multiple Xolotl instances and NE coupling.
