@@ -74,3 +74,8 @@ Sophie - Working on multiple Xolotl instances and NE coupling.
 --------
 
 Sophie - Working on the multiple Xolotl instances PR and making bursting presentation.
+
+20211029
+--------
+
+Sophie - Working on the multiple Xolotl instances PR and WEST simulations.
