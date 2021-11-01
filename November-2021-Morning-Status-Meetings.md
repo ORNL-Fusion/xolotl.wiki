@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of November 2021.
+
+20211101
+--------
+
+Sophie - Working on PETSc options for the multiple instances code and Tibo simulations without dissociation.
