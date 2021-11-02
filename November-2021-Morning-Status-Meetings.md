@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on PETSc options for the multiple instances code and Tibo simulations without dissociation.
+
+20211102
+--------
+
+Sophie - Changing the HeV grouping in PSI to get to millions of V. Continuing on multiple instances.
