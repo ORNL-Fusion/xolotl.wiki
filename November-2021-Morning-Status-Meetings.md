@@ -9,3 +9,8 @@ Sophie - Working on PETSc options for the multiple instances code and Tibo simul
 --------
 
 Sophie - Changing the HeV grouping in PSI to get to millions of V. Continuing on multiple instances.
+
+20211103
+--------
+
+Sophie - Fixing the interpolation in separate temperature grid, continuing on HeV grouping.
