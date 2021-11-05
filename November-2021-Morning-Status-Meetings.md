@@ -14,3 +14,8 @@ Sophie - Changing the HeV grouping in PSI to get to millions of V. Continuing on
 --------
 
 Sophie - Fixing the interpolation in separate temperature grid, continuing on HeV grouping.
+
+20211105
+--------
+
+Sophie - Analyzing MeV data, running Tibo simulations without dissociation.
