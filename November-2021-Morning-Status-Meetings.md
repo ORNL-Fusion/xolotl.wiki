@@ -24,3 +24,8 @@ Sophie - Analyzing MeV data, running Tibo simulations without dissociation.
 --------
 
 Sophie - Working on large HeV cluster branch.
+
+20211109
+--------
+
+Sophie - Continuing on large HeV cluster branch: adding tests.
