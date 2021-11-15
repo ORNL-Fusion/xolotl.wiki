@@ -29,3 +29,8 @@ Sophie - Working on large HeV cluster branch.
 --------
 
 Sophie - Continuing on large HeV cluster branch: adding tests.
+
+20211115
+--------
+
+Sophie - Finishing to add tests to the large HeV cluster branch; analyzing MeV data.
