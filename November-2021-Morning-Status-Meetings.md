@@ -34,3 +34,8 @@ Sophie - Continuing on large HeV cluster branch: adding tests.
 --------
 
 Sophie - Finishing to add tests to the large HeV cluster branch; analyzing MeV data.
+
+20211116
+--------
+
+Sophie - Fixing the benchmark tests in the large HeV cluster branch. Changing the HeV ratio in the bursting as reaction branch.
