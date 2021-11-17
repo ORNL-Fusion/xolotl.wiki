@@ -39,3 +39,8 @@ Sophie - Finishing to add tests to the large HeV cluster branch; analyzing MeV d
 --------
 
 Sophie - Fixing the benchmark tests in the large HeV cluster branch. Changing the HeV ratio in the bursting as reaction branch.
+
+20211117
+--------
+
+Sophie - Looking at the sinks in AlphaZr. Continuing in the bursting as reaction branch.
