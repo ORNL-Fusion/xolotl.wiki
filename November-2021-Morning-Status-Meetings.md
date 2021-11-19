@@ -44,3 +44,8 @@ Sophie - Fixing the benchmark tests in the large HeV cluster branch. Changing th
 --------
 
 Sophie - Looking at the sinks in AlphaZr. Continuing in the bursting as reaction branch.
+
+20211119
+--------
+
+Sophie - Working on Basal clusters in AlphaZr. Testing Tibo cases with only He dissociation.
