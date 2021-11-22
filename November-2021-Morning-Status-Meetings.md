@@ -49,3 +49,8 @@ Sophie - Looking at the sinks in AlphaZr. Continuing in the bursting as reaction
 --------
 
 Sophie - Working on Basal clusters in AlphaZr. Testing Tibo cases with only He dissociation.
+
+20211122
+--------
+
+Sophie - Adding per species influx in retention out file.
