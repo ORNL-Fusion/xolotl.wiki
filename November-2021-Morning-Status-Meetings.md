@@ -54,3 +54,8 @@ Sophie - Working on Basal clusters in AlphaZr. Testing Tibo cases with only He d
 --------
 
 Sophie - Adding per species influx in retention out file.
+
+20211123
+--------
+
+Sophie - Finishing to add the instant flux, fixing bursting with large networks.
