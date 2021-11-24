@@ -59,3 +59,8 @@ Sophie - Adding per species influx in retention out file.
 --------
 
 Sophie - Finishing to add the instant flux, fixing bursting with large networks.
+
+20211124
+--------
+
+Sophie - Testing single bubble simulations. Gathering data for bubble density on GB in NE.
