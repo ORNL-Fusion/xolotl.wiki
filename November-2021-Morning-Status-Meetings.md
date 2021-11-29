@@ -64,3 +64,8 @@ Sophie - Finishing to add the instant flux, fixing bursting with large networks.
 --------
 
 Sophie - Testing single bubble simulations. Gathering data for bubble density on GB in NE.
+
+20211129
+--------
+
+Sophie - Updating benchmarks in develop.
