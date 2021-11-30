@@ -69,3 +69,8 @@ Sophie - Testing single bubble simulations. Gathering data for bubble density on
 --------
 
 Sophie - Updating benchmarks in develop.
+
+20211130
+--------
+
+Sophie - Continuing on the benchmarks in develop. Testing method to get grain area in MOOSE.
