@@ -15,7 +15,7 @@ This page provides a description of the different key words/lines used in the in
 **grouping:** The grouping parameters: the first integer is the size at which the grouping starts (HeV clusters in the PSI case, Xe in the NE case), the second is the first width of the groups (He for PSI, Xe for NE), and the third one in the second width of the groups (V for PSI).\
 **tempHandler:** Temperature handler to use. (default = constant; available constant,gradient,heat,profile.\
 **tempParam:** At most two parameters for temperature handler. Alternatives: constant -> temp; gradient -> surfaceTemp bulkTemp; heat -> heatFlux bulkTemp.\
-**tempProfileFilename:** A temperature profile is given by the specified file, then linear interpolation is used to fit the data. NOTE: no need for tempParam here.\
+**tempFile:** A temperature profile is given by the specified file, then linear interpolation is used to fit the data. NOTE: no need for tempParam here.\
 **flux:** The value of the incoming flux in #/nm2/s. If the Fuel case is used it actually corresponds to the fission rate in #/nm3/s.\
 **fluxFile:** A time profile for the flux is given by the specified file, then linear interpolation is used to fit the data. (NOTE: If a flux profile file is given, a constant helium flux should NOT be given).\
 **fluxDepthProfileFilePath:** The path to the custom flux profile file; the default is an empty string that will use the default material associated flux handler.\
