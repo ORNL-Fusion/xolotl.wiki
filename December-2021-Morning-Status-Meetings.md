@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Testing the benchmarks on larger machine. Creating a folder for HDF5 scripts.
+
+20211203
+--------
+
+Sophie - Testing the benchmarks on larger machine with GPU. PSI conference abstract. 
