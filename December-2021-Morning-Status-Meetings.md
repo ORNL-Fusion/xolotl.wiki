@@ -9,3 +9,8 @@ Sophie - Testing the benchmarks on larger machine. Creating a folder for HDF5 sc
 --------
 
 Sophie - Testing the benchmarks on larger machine with GPU. PSI conference abstract. 
+
+20211206
+--------
+
+Sophie - Fixing eroding surface. Preparing slides on single bubble bursting.
