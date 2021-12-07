@@ -14,3 +14,8 @@ Sophie - Testing the benchmarks on larger machine with GPU. PSI conference abstr
 --------
 
 Sophie - Fixing eroding surface. Preparing slides on single bubble bursting.
+
+20211207
+--------
+
+Sophie - Testing benchmarks of OLCF machines. Running 3D NE simulations.
