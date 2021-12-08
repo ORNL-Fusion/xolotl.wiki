@@ -19,3 +19,8 @@ Sophie - Fixing eroding surface. Preparing slides on single bubble bursting.
 --------
 
 Sophie - Testing benchmarks of OLCF machines. Running 3D NE simulations.
+
+20211208
+--------
+
+Sophie - Computing integrated concentration in flux and partial derivative for AlphaZr. Checking the state of 800H.
