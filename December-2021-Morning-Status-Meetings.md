@@ -24,3 +24,8 @@ Sophie - Testing benchmarks of OLCF machines. Running 3D NE simulations.
 --------
 
 Sophie - Computing integrated concentration in flux and partial derivative for AlphaZr. Checking the state of 800H.
+
+20211210
+--------
+
+Sophie - Launching NE 3D scaling simulations. Installing new code on Cori.
