@@ -29,3 +29,8 @@ Sophie - Computing integrated concentration in flux and partial derivative for A
 --------
 
 Sophie - Launching NE 3D scaling simulations. Installing new code on Cori.
+
+20211213
+--------
+
+Sophie - Updating the wiki to prepare for release. Analyzing single bubble simulations.
