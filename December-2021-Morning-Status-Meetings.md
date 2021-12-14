@@ -34,3 +34,8 @@ Sophie - Launching NE 3D scaling simulations. Installing new code on Cori.
 --------
 
 Sophie - Updating the wiki to prepare for release. Analyzing single bubble simulations.
+
+20211214
+--------
+
+Sophie - Working on 3D NE coupling simulations. Making bubble bursting slides.
