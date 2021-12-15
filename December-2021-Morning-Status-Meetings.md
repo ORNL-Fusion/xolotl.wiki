@@ -39,3 +39,8 @@ Sophie - Updating the wiki to prepare for release. Analyzing single bubble simul
 --------
 
 Sophie - Working on 3D NE coupling simulations. Making bubble bursting slides.
+
+20211215
+--------
+
+Sophie - Finalizing the benchmarks for release. 
