@@ -3,6 +3,7 @@ This page provides a description of the different key words/lines used in the in
 **dimensions:** The number of dimensions for the simulation. Can be 0 (no dimension), 1, 2, 3. Note: 0 dimension cannot be run in parallel.\
 **gridType:** Grid type to use along X. (default = uniform; available uniform,nonuniform,geometric,cheby,read.\
 **gridParam:** At most six parameters for the grid. Alternatives: uniform -> nX hX; nonuniform -> nX; geometric -> nX ratio; cheby -> nX width. The four additional parameters are for a uniform grid in Y and Z -> nY hY nZ hZ.\
+**gridFile:** A grid spacing is given by the specified file. NOTE: you need gridParam here only if in 2D/3D.\
 **boundary:** This option allows the user to choose the boundary conditions. The first one correspond to the left side (surface) and second one to the right (bulk), then two for Y and two for Z. 0 means mirror or periodic, 1 means free surface.\
 **xBCType:** The boundary conditions to use in the X direction, mirror (default) or periodic.\
 **voidPortion:** The value (in %) of the void portion at the start of the simulation.\
