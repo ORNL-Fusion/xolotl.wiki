@@ -59,7 +59,7 @@ cmake -DCMAKE_BUILD_TYPE=Release -DKokkos_DIR=/opt/kokkos-install -DBOOST_ROOT=/
 cmake -DCMAKE_BUILD_TYPE=Release -DKokkos_DIR=/opt/kokkos-install -DCMAKE_CXX_COMPILER=/opt/kokkos-install/bin/nvcc_wrapper -DPETSC_DIR=/opt/petsc-install -DCMAKE_INSTALL_PREFIX=$HOME/xolotl-build/install $HOME/xolotl-source/
 ```
 
-**NOTE (4):** If you get an error while linking some of the tests referring to 'vtable' (which can happen with a macOS) try using the '-DXolotl_INCLUDE_RN_TPP_FILES=ON​' option:
+**NOTE (4):** If you get an error while linking some of the tests referring to `vtable` (which can happen with a macOS) try using the `-DXolotl_INCLUDE_RN_TPP_FILES=ON​` option:
 ```
 cmake -DCMAKE_BUILD_TYPE=Release -DKokkos_DIR=/opt/kokkos-install -DPETSC_DIR=/opt/petsc-install -DXolotl_INCLUDE_RN_TPP_FILES=ON​-DCMAKE_INSTALL_PREFIX=$HOME/xolotl-build/install $HOME/xolotl-source/
 ```
