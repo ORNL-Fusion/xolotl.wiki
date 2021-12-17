@@ -44,3 +44,8 @@ Sophie - Working on 3D NE coupling simulations. Making bubble bursting slides.
 --------
 
 Sophie - Finalizing the benchmarks for release. 
+
+20211217
+--------
+
+Sophie - Updating the coupling code on Sawtooth.
