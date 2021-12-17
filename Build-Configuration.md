@@ -42,7 +42,7 @@ make
 
 You can also run make in parallel (make -jN, where N is the number of processes) to build Xolotl faster. This is recommended if you have a big machine.
 
-**NOTE:** If CMake fails to find HDF5, either define the `HDF5_ROOT` environement variable or add the path to your HDF5 installation directory in the CMake command:
+**NOTE:** If CMake fails to find HDF5, either define the `HDF5_ROOT` environment variable or add the path to your HDF5 installation directory in the CMake command:
 
 ```
 cmake -DCMAKE_BUILD_TYPE=Release -DKokkos_DIR=/opt/kokkos-install -DHDF5_ROOT=/opt/hdf5 -DPETSC_DIR=/opt/petsc-install  -DCMAKE_INSTALL_PREFIX=$HOME/xolotl-build/install $HOME/xolotl-source/
@@ -57,6 +57,11 @@ cmake -DCMAKE_BUILD_TYPE=Release -DKokkos_DIR=/opt/kokkos-install -DBOOST_ROOT=/
 **NOTE (ter):** If you want to use the CUDA back-end from Kokkos the CXX compiler should point to the nvcc_wrapper:
 ```
 cmake -DCMAKE_BUILD_TYPE=Release -DKokkos_DIR=/opt/kokkos-install -DCMAKE_CXX_COMPILER=/opt/kokkos-install/bin/nvcc_wrapper -DPETSC_DIR=/opt/petsc-install -DCMAKE_INSTALL_PREFIX=$HOME/xolotl-build/install $HOME/xolotl-source/
+```
+
+**NOTE (4):** If you get an error while linking some of the tests referring to 'vtable' (which can happen with a macOS) try using the '-DXolotl_INCLUDE_RN_TPP_FILES=ON​' option:
+```
+cmake -DCMAKE_BUILD_TYPE=Release -DKokkos_DIR=/opt/kokkos-install -DPETSC_DIR=/opt/petsc-install -DXolotl_INCLUDE_RN_TPP_FILES=ON​-DCMAKE_INSTALL_PREFIX=$HOME/xolotl-build/install $HOME/xolotl-source/
 ```
 
 Building Xolotl's Dependencies
@@ -91,11 +96,10 @@ If you want to only run a specific one, run the corresponding executable that is
 Kokkos
 -----
 
-[Kokkos](https://github.com/kokkos/kokkos/wiki) is a C++ programming model for performance portability. Here is how to obtain it (use version 3.3):
+[Kokkos](https://github.com/kokkos/kokkos/wiki) is a C++ programming model for performance portability. Here is how to obtain it (use a version higher than 3.2):
 ```
 git clone https://github.com/kokkos/kokkos kokkos
 cd kokkos
-git checkout 3.3.00
 mkdir build
 ```
 
@@ -127,7 +131,7 @@ plsm
 PETSc
 -----
 
-[PETSc](http://www.mcs.anl.gov/petsc/) is used to solve the ADR equations in Xolotl. We build PETSc without debugging enabled. You can download it (for instance in /opt/) using git with the following command:
+[PETSc](http://www.mcs.anl.gov/petsc/) is used to solve the ADR equations in Xolotl. We build PETSc without debugging enabled. You can download it (for instance in /opt/) using git with the following command (a version higher than 3.14 is needed):
 ```
 git clone https://gitlab.com/petsc/petsc.git petsc
 ```
