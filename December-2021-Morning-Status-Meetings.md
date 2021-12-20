@@ -49,3 +49,8 @@ Sophie - Finalizing the benchmarks for release.
 --------
 
 Sophie - Updating the coupling code on Sawtooth.
+
+20211220
+--------
+
+Sophie - Running 2D coupling code to verify plsm code. Removing unused branches.
