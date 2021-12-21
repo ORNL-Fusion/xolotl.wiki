@@ -54,3 +54,8 @@ Sophie - Updating the coupling code on Sawtooth.
 --------
 
 Sophie - Running 2D coupling code to verify plsm code. Removing unused branches.
+
+20211221
+--------
+
+Sophie - Finishing V grouping. Creating a script for burn-up initial conditions in coupling code.
