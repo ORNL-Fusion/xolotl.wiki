@@ -9,6 +9,8 @@ Native PETSc Options
 
 **-ts_adapt_dt_max:** sets the maximum value for the time step in second. The default value is 10 s.
 
+**-ts_adapt_clip:** sets the admissible decrease/increase factor in step size (`-ts_adapt_clip 0.1,1.1`). The default values are 0.1 and 10.
+
 **-ts_adapt_wnormtype INFINITY:** switches the type of norm used to determine the size of the adaptive time step to infinite instead of the default norm two.
 
 **-ts_max_steps:** sets the maximum number of time step that PETSc can use. The solving of the ADR equations is stopped when PETSc reaches first either the final time or the maximum number of time steps.
