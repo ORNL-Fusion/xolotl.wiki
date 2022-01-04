@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Creating a python script to generate initial conditions in 2D and 3D for the NE coupling code. Comparing alpha Zr results coupled and standalone.
+
+20220104
+--------
+
+Sophie - Fixing the passing of rates in multi-instances Xolotl. Look at how many interstitials the new loop punching reactions would release per reaction.
