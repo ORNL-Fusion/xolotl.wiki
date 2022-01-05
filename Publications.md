@@ -8,3 +8,6 @@ This is a list of publications using Xolotl:
 - Cekmer et al., **Uncertainty quantification for incident helium flux in plasma-exposed tungsten,** [International Journal for Uncertainty Quantification 8, 2018](https://www.dl.begellhouse.com/journals/52034eb04b657aea,5c1dbad0790f1b32,227a4b7c295474b3.html)
 - Hammond et al., **Large-scale atomistic simulations of low-energy helium implantation into tungsten single crystals,** [Acta Materiala 144, 2018](https://doi.org/10.1016/j.actamat.2017.09.061)
 - Blondel et al., **Continuum-scale modeling of helium bubble bursting under plasma-exposed tungsten surfaces,** [Nuclear Fusion 58, 2018](https://iopscience.iop.org/article/10.1088/1741-4326/aae8ef)
+- Lasa et al., **Multi-physics modeling of the long-term evolution of helium plasma exposed surfaces,** [Physica Scripta T171, 2020](https://iopscience.iop.org/article/10.1088/1402-4896/ab4c29)
+- Lasa et al., **Integrated model predictions on the impact of substrate damage on gas dynamics during ITER burning-plasma operations,** [Nuclear Fusion 61, 2021](https://doi.org/10.1088/1741-4326/ac2875)
+- Martinez et al., **Thermal gradient effect on helium and self-interstitial transport in tungsten,** [Journal of Applied Physics 130, 2021](https://doi.org/10.1063/5.0071935)
