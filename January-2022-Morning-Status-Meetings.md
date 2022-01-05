@@ -9,3 +9,8 @@ Sophie - Creating a python script to generate initial conditions in 2D and 3D fo
 --------
 
 Sophie - Fixing the passing of rates in multi-instances Xolotl. Look at how many interstitials the new loop punching reactions would release per reaction.
+
+20220105
+--------
+
+Sophie - Continuing on the loop punching reactions and 3D NE coupled simulations.
