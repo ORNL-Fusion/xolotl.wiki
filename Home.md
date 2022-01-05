@@ -1,7 +1,7 @@
 Welcome to our wiki!
 --------
 
-Xolotl is an open-source, high performance plasma-surface interactions simulator that is under development within the DOE's SciDAC program. It can also model other irradiated material like nuclear fuel in fission reactors.
+Xolotl is an open-source, high performance plasma-surface interactions simulator that is under development within the DOE's SciDAC program ([DOE CODE page](https://www.osti.gov/doecode/biblio/63304)). It can also model other irradiated material like nuclear fuel in fission reactors.
 
 Here are some of the pages that may be of interest to you:
 
@@ -11,7 +11,8 @@ Here are some of the pages that may be of interest to you:
 [PETSc Options](https://github.com/ORNL-Fusion/xolotl/wiki/PETSc-Options)\
 [Benchmark Problems](https://github.com/ORNL-Fusion/xolotl/wiki/Benchmark-Problems)\
 [Data Analysis](https://github.com/ORNL-Fusion/xolotl/wiki/Data-Analysis)\
-[Guidelines](https://github.com/ORNL-Fusion/xolotl/wiki/Guidelines)
+[Guidelines](https://github.com/ORNL-Fusion/xolotl/wiki/Guidelines)\
+[Publications](https://github.com/ORNL-Fusion/xolotl/wiki/Publications)
 
 The wiki uses Markdown syntax.
 
