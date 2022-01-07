@@ -14,3 +14,8 @@ Sophie - Fixing the passing of rates in multi-instances Xolotl. Look at how many
 --------
 
 Sophie - Continuing on the loop punching reactions and 3D NE coupled simulations.
+
+20220107
+--------
+
+Sophie - Starting 3D NE coupling scaling simulations. Looking at why large networks are slow to be created.
