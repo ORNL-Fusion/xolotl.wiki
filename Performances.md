@@ -31,3 +31,29 @@ benchmark_PSI_3: 176.356s\
 benchmark_PSI_4: 14.5344s\
 benchmark_PSI_5: 1460.94s\
 benchmark_PSI_6: 922.155s
+
+**1 MPI task (`OMP_NUM_THREADS=48`):**\
+benchmark_NE_1: 4.74335s\
+benchmark_NE_2: 1.62829s\
+benchmark_NE_3: 119.906s\
+benchmark_NE_5: 3.84555s\
+benchmark_PSI_1: 329.444s\
+benchmark_PSI_2: 704.83s\
+benchmark_PSI_8: 14.2629s\
+benchmark_PSI_9: 20.8359s\
+benchmark_PSI_10: 270.26s\
+**4 MPI tasks (`OMP_NUM_THREADS=24`):**\
+benchmark_NE_3: 20.0956s\
+benchmark_PSI_1: 168.699s\
+benchmark_PSI_7: 116.909s\
+benchmark_PSI_8: 3.10345s\
+benchmark_PSI_9: 4.82322s\
+benchmark_PSI_10: 33.6607s\
+**32 MPI tasks (`OMP_NUM_THREADS=2`):**\
+benchmark_NE_3: 5.64602s\
+benchmark_NE_4: 154.724s\
+benchmark_PSI_1: 35.7453s\
+benchmark_PSI_3: 174.279s\
+benchmark_PSI_4: 13.1064s\
+benchmark_PSI_5: 1199.72s\
+benchmark_PSI_6: 879.221s
