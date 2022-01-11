@@ -24,3 +24,8 @@ Sophie - Starting 3D NE coupling scaling simulations. Looking at why large netwo
 --------
 
 Sophie - Updating how to build NE coupling code with PETSc boost. Continuing on large networks creation.
+
+202201011
+--------
+
+Sophie - Implementing loop punching reactions.
