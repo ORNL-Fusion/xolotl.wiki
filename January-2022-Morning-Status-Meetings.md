@@ -20,12 +20,17 @@ Sophie - Continuing on the loop punching reactions and 3D NE coupled simulations
 
 Sophie - Starting 3D NE coupling scaling simulations. Looking at why large networks are slow to be created.
 
-202201010
+20220110
 --------
 
 Sophie - Updating how to build NE coupling code with PETSc boost. Continuing on large networks creation.
 
-202201011
+20220111
 --------
 
 Sophie - Implementing loop punching reactions.
+
+20220112
+--------
+
+Sophie - Restarting on NE extension. Looking at bursting as reaction with large networks.
