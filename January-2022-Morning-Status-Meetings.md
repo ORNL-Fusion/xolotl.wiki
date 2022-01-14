@@ -34,3 +34,8 @@ Sophie - Implementing loop punching reactions.
 --------
 
 Sophie - Restarting on NE extension. Looking at bursting as reaction with large networks.
+
+20220114
+--------
+
+Sophie - Working on Fe-Cr network.
