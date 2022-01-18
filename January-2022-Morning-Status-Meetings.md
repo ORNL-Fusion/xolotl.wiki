@@ -39,3 +39,8 @@ Sophie - Restarting on NE extension. Looking at bursting as reaction with large 
 --------
 
 Sophie - Working on Fe-Cr network.
+
+20220118
+--------
+
+Sophie - Continuing on Fe-Cr network. Checking driving force for NE extension.
