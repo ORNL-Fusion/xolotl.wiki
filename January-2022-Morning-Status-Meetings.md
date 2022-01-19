@@ -44,3 +44,8 @@ Sophie - Working on Fe-Cr network.
 --------
 
 Sophie - Continuing on Fe-Cr network. Checking driving force for NE extension.
+
+20220119
+--------
+
+Sophie - Continuing on Fe-Cr network. Checking linkage for NE extension.
