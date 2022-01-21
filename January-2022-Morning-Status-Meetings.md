@@ -49,3 +49,8 @@ Sophie - Continuing on Fe-Cr network. Checking driving force for NE extension.
 --------
 
 Sophie - Continuing on Fe-Cr network. Checking linkage for NE extension.
+
+20220121
+--------
+
+Sophie - Preparing slides for the NE all hands meeting.
