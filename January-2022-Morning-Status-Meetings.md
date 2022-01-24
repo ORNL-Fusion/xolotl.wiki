@@ -54,3 +54,8 @@ Sophie - Continuing on Fe-Cr network. Checking linkage for NE extension.
 --------
 
 Sophie - Preparing slides for the NE all hands meeting.
+
+20220124
+--------
+
+Sophie - NE all hands meeting.
