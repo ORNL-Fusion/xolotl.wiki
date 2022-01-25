@@ -59,3 +59,8 @@ Sophie - Preparing slides for the NE all hands meeting.
 --------
 
 Sophie - NE all hands meeting.
+
+20220125
+--------
+
+Sophie - Continuing on Fe-Cr network. 
