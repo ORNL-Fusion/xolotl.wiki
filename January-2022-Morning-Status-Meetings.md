@@ -64,3 +64,8 @@ Sophie - NE all hands meeting.
 --------
 
 Sophie - Continuing on Fe-Cr network. 
+
+20220126
+--------
+
+Sophie - Continuing on Fe-Cr network and cleaning up NE extension branch. 
