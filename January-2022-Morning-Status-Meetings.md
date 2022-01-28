@@ -68,4 +68,9 @@ Sophie - Continuing on Fe-Cr network.
 20220126
 --------
 
-Sophie - Continuing on Fe-Cr network and cleaning up NE extension branch. 
+Sophie - Continuing on Fe-Cr network and cleaning up NE extension branch.  
+
+20220128
+--------
+
+Sophie - Starting to compare SPICES and Xolotl for Fe-Cr. Updating the NE extension branch.
