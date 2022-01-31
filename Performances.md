@@ -57,3 +57,22 @@ benchmark_PSI_3: 174.279s\
 benchmark_PSI_4: 13.1064s\
 benchmark_PSI_5: 1199.72s\
 benchmark_PSI_6: 879.221s
+
+GPU: NVIDIA TITAN V (5120 CUDA cores, 640 tensor cores, 1455 MHz, 12 GB HBM2), CUDA Version: 11.5, Kokkos_ARCH_VOLTA70.\
+**1 MPI task (CUDA):**\
+benchmark_NE_1: 2.90882s\
+benchmark_NE_2: 1.08391s\
+benchmark_NE_3: 137.718s\
+benchmark_NE_5: 2.40302s\
+benchmark_PSI_1: 293.999s\
+benchmark_PSI_2: 410.681s\
+benchmark_PSI_8: 16.2475s\
+benchmark_PSI_9: 23.9108s\
+benchmark_PSI_10: 132.685s\
+**4 MPI tasks (CUDA):**\
+benchmark_NE_3: 285.823s\
+benchmark_PSI_1: 171.391s\
+benchmark_PSI_7: 110.069s\
+benchmark_PSI_8: 20.2436s\
+benchmark_PSI_9: 29.4551s\
+benchmark_PSI_10: 298.828s
