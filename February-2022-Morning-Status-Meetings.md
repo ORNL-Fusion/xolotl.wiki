@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of February 2022.
+
+20220201
+--------
+
+Sophie - Cleaning up the NE extension branch. Looking at WEST runs.
