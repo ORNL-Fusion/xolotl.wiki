@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Cleaning up the NE extension branch. Looking at WEST runs.
+
+20220202
+--------
+
+Sophie - Fixing the trap-mutation with grouping. Cleaning up the NE extension branch.
