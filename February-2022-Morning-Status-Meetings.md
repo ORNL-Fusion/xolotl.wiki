@@ -9,3 +9,8 @@ Sophie - Cleaning up the NE extension branch. Looking at WEST runs.
 --------
 
 Sophie - Fixing the trap-mutation with grouping. Cleaning up the NE extension branch.
+
+20220204
+--------
+
+Sophie - Cleaning up the NE extension branch. Preparing file for coupling with SOLPS simulation.
