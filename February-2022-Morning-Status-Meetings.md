@@ -14,3 +14,8 @@ Sophie - Fixing the trap-mutation with grouping. Cleaning up the NE extension br
 --------
 
 Sophie - Cleaning up the NE extension branch. Preparing file for coupling with SOLPS simulation.
+
+20220207
+--------
+
+Sophie - Working on the reflected mesh for the NE coupling code.
