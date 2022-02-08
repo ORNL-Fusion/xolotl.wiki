@@ -19,3 +19,8 @@ Sophie - Cleaning up the NE extension branch. Preparing file for coupling with S
 --------
 
 Sophie - Working on the reflected mesh for the NE coupling code.
+
+20220208
+--------
+
+Sophie - Restarting scaling simulations for NE. Updating the Soret branch.
