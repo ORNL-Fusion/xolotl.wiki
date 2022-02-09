@@ -24,3 +24,8 @@ Sophie - Working on the reflected mesh for the NE coupling code.
 --------
 
 Sophie - Restarting scaling simulations for NE. Updating the Soret branch.
+
+20220209
+--------
+
+Sophie - Making TMS presentation.
