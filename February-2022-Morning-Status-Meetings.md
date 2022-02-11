@@ -29,3 +29,8 @@ Sophie - Restarting scaling simulations for NE. Updating the Soret branch.
 --------
 
 Sophie - Making TMS presentation.
+
+20220211
+--------
+
+Sophie - Working on trap-mutation rate with grouped clusters. Continuing to update the Soret branch.
