@@ -34,3 +34,8 @@ Sophie - Making TMS presentation.
 --------
 
 Sophie - Working on trap-mutation rate with grouped clusters. Continuing to update the Soret branch.
+
+20220214
+--------
+
+Sophie - Working on trap-mutation rate with grouped clusters. Looking at grouping for multi-instances.
