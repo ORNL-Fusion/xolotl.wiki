@@ -39,3 +39,8 @@ Sophie - Working on trap-mutation rate with grouped clusters. Continuing to upda
 --------
 
 Sophie - Working on trap-mutation rate with grouped clusters. Looking at grouping for multi-instances.
+
+20220215
+--------
+
+Sophie - Working on Soret branch with separate temperature grid. Continuing on grouping for multi-instances.
