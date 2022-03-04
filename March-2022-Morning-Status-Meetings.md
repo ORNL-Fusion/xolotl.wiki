@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of March 2022.
+
+20220304
+--------
+
+Sophie - Working on the grouping in multiple instances.
