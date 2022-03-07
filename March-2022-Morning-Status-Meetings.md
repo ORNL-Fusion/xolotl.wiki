@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on the grouping in multiple instances.
+
+20220307
+--------
+
+Sophie - Continuing on the grouping in multiple instances.
