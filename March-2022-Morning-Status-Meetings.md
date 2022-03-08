@@ -9,3 +9,8 @@ Sophie - Working on the grouping in multiple instances.
 --------
 
 Sophie - Continuing on the grouping in multiple instances.
+
+20220308
+--------
+
+Sophie - Reproducing alphaZr basal results with multiple instances.
