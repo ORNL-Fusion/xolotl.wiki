@@ -14,3 +14,8 @@ Sophie - Continuing on the grouping in multiple instances.
 --------
 
 Sophie - Reproducing alphaZr basal results with multiple instances.
+
+20220309
+--------
+
+Sophie - Recording TMS presentation. Continuing on multiple instances.
