@@ -24,3 +24,8 @@ Sophie - Recording TMS presentation. Continuing on multiple instances.
 --------
 
 Sophie - Continuing on multiple instances.
+
+20220314
+--------
+
+Sophie - Trying varying radius in Tibo's simulations. Working on multiple instances with CUDA back-end.
