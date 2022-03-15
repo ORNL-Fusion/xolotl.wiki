@@ -29,3 +29,8 @@ Sophie - Continuing on multiple instances.
 --------
 
 Sophie - Trying varying radius in Tibo's simulations. Working on multiple instances with CUDA back-end.
+
+20220315
+--------
+
+Sophie - Testing heat equation with ELM-like conditions. Testing PETSc-Kokkos on Summit.
