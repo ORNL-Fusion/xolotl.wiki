@@ -34,3 +34,8 @@ Sophie - Trying varying radius in Tibo's simulations. Working on multiple instan
 --------
 
 Sophie - Testing heat equation with ELM-like conditions. Testing PETSc-Kokkos on Summit.
+
+20220316
+--------
+
+Sophie - Continuing on the heat equation with ELM-like conditions. Working on passing grouping between instances.
