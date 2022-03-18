@@ -39,3 +39,8 @@ Sophie - Testing heat equation with ELM-like conditions. Testing PETSc-Kokkos on
 --------
 
 Sophie - Continuing on the heat equation with ELM-like conditions. Working on passing grouping between instances.
+
+20220318
+--------
+
+Sophie - Continuing on passing grouping between instances.
