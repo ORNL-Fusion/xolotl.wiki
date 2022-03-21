@@ -44,3 +44,8 @@ Sophie - Continuing on the heat equation with ELM-like conditions. Working on pa
 --------
 
 Sophie - Continuing on passing grouping between instances.
+
+20220321
+--------
+
+Sophie - Continuing on grouping between instances and adding two correction factors for large network grouping in PSI.
