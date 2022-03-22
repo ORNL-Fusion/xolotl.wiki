@@ -49,3 +49,8 @@ Sophie - Continuing on passing grouping between instances.
 --------
 
 Sophie - Continuing on grouping between instances and adding two correction factors for large network grouping in PSI.
+
+20220322
+--------
+
+Sophie - Trying to build coupling code with new MOOSE and updating code on Cori.
