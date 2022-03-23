@@ -54,3 +54,8 @@ Sophie - Continuing on grouping between instances and adding two correction fact
 --------
 
 Sophie - Trying to build coupling code with new MOOSE and updating code on Cori.
+
+20220323
+--------
+
+Sophie - Adding free surface to the NE coupling code and working on correction factors for grouping in PSI.
