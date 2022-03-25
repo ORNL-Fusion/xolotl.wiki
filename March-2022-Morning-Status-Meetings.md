@@ -59,3 +59,8 @@ Sophie - Trying to build coupling code with new MOOSE and updating code on Cori.
 --------
 
 Sophie - Adding free surface to the NE coupling code and working on correction factors for grouping in PSI.
+
+20220325
+--------
+
+Sophie - Trying backward scheme for Soret effect.
