@@ -64,3 +64,8 @@ Sophie - Adding free surface to the NE coupling code and working on correction f
 --------
 
 Sophie - Trying backward scheme for Soret effect.
+
+20220328
+--------
+
+Sophie - Working on single bubble bursting.
