@@ -69,3 +69,8 @@ Sophie - Trying backward scheme for Soret effect.
 --------
 
 Sophie - Working on single bubble bursting.
+
+20220329
+--------
+
+Sophie - Continuing on single bubble bursting and using opaque data for multi-instances.
