@@ -74,3 +74,8 @@ Sophie - Working on single bubble bursting.
 --------
 
 Sophie - Continuing on single bubble bursting and using opaque data for multi-instances.
+
+20220330
+--------
+
+Sophie - Working on seminar slides.
