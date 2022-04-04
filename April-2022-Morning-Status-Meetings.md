@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on Xe toy problem for NE.
+
+20220404
+--------
+
+Sophie - Continuing on the Xe toy problem and seminar slides. 
