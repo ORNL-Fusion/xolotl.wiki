@@ -9,3 +9,8 @@ Sophie - Working on Xe toy problem for NE.
 --------
 
 Sophie - Continuing on the Xe toy problem and seminar slides. 
+
+20220405
+--------
+
+Sophie - Working on single bubble bursting and Xe toy problem.
