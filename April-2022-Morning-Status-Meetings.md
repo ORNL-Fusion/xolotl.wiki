@@ -20,3 +20,9 @@ Sophie - Working on single bubble bursting and Xe toy problem.
 --------
 
 Sophie - Testing branch with PETSc Kokkos functions.
+
+
+20220411
+--------
+
+Sophie - Continuing on the Xe toy problem and seminar slides.
