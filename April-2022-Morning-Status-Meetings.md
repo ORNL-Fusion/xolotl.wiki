@@ -26,3 +26,9 @@ Sophie - Testing branch with PETSc Kokkos functions.
 --------
 
 Sophie - Continuing on the Xe toy problem and seminar slides.
+
+
+20220412
+--------
+
+Sophie - Improving data exchange between multiple Xolotl instances.
