@@ -33,8 +33,12 @@ Sophie - Continuing on the Xe toy problem and seminar slides.
 
 Sophie - Improving data exchange between multiple Xolotl instances.
 
-
 20220413
 --------
 
 Sophie - Working on large bubble model in PSI.
+
+20220419
+--------
+
+Sophie - Continuing on large bubble model in PSI.
