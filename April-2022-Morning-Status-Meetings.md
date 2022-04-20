@@ -42,3 +42,8 @@ Sophie - Working on large bubble model in PSI.
 --------
 
 Sophie - Continuing on large bubble model in PSI.
+
+20220420
+--------
+
+Sophie - Continuing on large bubble model in PSI and adding bursting.
