@@ -52,3 +52,8 @@ Sophie - Continuing on large bubble model in PSI and adding bursting.
 --------
 
 Sophie - Reproducing tendril cases with large bubble model and working on Xe toy problem.
+
+20220425
+--------
+
+Sophie - Testing bursting model with large bubble model and working on Xe toy problem.
