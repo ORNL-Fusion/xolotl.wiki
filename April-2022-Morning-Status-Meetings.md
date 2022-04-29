@@ -62,3 +62,8 @@ Sophie - Testing bursting model with large bubble model and working on Xe toy pr
 --------
 
 Sophie - Continuing on the Xe toy problem. Checking status of MeV simulations. 
+
+20220429
+--------
+
+Sophie - Installing PETSc Kokkos on Swing. Reading on FeCrAl.
