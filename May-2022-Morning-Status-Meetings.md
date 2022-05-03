@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Making slides on Tibo cases with and without bursting. Gathering information on simplified FeCrAl case.
+
+20220503
+--------
+
+Sophie - Testing the FeCrAl case. Making a script to transfer the concentrations with He to a HeD simulation.
