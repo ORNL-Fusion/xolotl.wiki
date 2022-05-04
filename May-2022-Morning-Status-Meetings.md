@@ -9,3 +9,8 @@ Sophie - Making slides on Tibo cases with and without bursting. Gathering inform
 --------
 
 Sophie - Testing the FeCrAl case. Making a script to transfer the concentrations with He to a HeD simulation.
+
+20220504
+--------
+
+Sophie - Working on the large bubble model. Planning the passing of sparse rates in multi-instances.
