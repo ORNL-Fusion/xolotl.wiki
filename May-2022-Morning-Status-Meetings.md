@@ -14,3 +14,8 @@ Sophie - Testing the FeCrAl case. Making a script to transfer the concentrations
 --------
 
 Sophie - Working on the large bubble model. Planning the passing of sparse rates in multi-instances.
+
+20220506
+--------
+
+Sophie - Continuing on sparse multi-instances and large bubble tendril results.
