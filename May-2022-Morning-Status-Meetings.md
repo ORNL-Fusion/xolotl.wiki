@@ -19,3 +19,8 @@ Sophie - Working on the large bubble model. Planning the passing of sparse rates
 --------
 
 Sophie - Continuing on sparse multi-instances and large bubble tendril results.
+
+20220509
+--------
+
+Sophie - Continuing on sparse multi-instances and NE toy problem.
