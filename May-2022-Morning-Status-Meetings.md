@@ -24,3 +24,8 @@ Sophie - Continuing on sparse multi-instances and large bubble tendril results.
 --------
 
 Sophie - Continuing on sparse multi-instances and NE toy problem.
+
+20220510
+--------
+
+Sophie - Continuing on NE toy problem. Trying Kokkos-kernel on Swing.
