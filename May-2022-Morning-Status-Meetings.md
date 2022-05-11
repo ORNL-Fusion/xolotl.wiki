@@ -29,3 +29,8 @@ Sophie - Continuing on sparse multi-instances and NE toy problem.
 --------
 
 Sophie - Continuing on NE toy problem. Trying Kokkos-kernel on Swing.
+
+20220511
+--------
+
+Sophie - Running single bubble bursting simulations.
