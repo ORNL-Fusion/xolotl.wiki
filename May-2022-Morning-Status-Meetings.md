@@ -34,3 +34,8 @@ Sophie - Continuing on NE toy problem. Trying Kokkos-kernel on Swing.
 --------
 
 Sophie - Running single bubble bursting simulations.
+
+20220513
+--------
+
+Sophie - Working on Soret effect. 
