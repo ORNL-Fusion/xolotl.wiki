@@ -39,3 +39,8 @@ Sophie - Running single bubble bursting simulations.
 --------
 
 Sophie - Working on Soret effect. 
+
+20220516
+--------
+
+Sophie - Working on single bubble bursting and Soret effect. 
