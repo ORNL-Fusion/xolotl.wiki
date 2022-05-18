@@ -48,4 +48,9 @@ Sophie - Working on single bubble bursting and Soret effect.
 20220517
 --------
 
-Sophie - Merging the separate temperature grid branch.
+Sophie - Merging the separate temperature grid branch. 
+
+20220518
+--------
+
+Sophie - Continuing on merging separate temperature grid.
