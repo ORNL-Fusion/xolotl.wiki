@@ -64,3 +64,8 @@ Sophie - Running single bubble bursting cases at constant rate.
 --------
 
 Sophie - Fixing issues related to milestone 2.2.
+
+20220524
+--------
+
+Sophie - Testing different parameters in large bubble simulation.
