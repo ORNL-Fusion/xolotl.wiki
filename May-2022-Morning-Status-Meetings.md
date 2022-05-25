@@ -69,3 +69,8 @@ Sophie - Fixing issues related to milestone 2.2.
 --------
 
 Sophie - Testing different parameters in large bubble simulation.
+
+20220525
+--------
+
+Sophie - Working on IPS framework simulation with V2 and why average V keeps decreasing with large bubble.
