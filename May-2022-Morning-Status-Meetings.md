@@ -74,3 +74,8 @@ Sophie - Testing different parameters in large bubble simulation.
 --------
 
 Sophie - Working on IPS framework simulation with V2 and why average V keeps decreasing with large bubble.
+
+20220527
+--------
+
+Sophie - Implementing new bursting rate and working on Soret effect.
