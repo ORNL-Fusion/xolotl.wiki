@@ -79,3 +79,8 @@ Sophie - Working on IPS framework simulation with V2 and why average V keeps dec
 --------
 
 Sophie - Implementing new bursting rate and working on Soret effect.
+
+20220531
+--------
+
+Sophie - Working on Soret effect with ELM conditions.
