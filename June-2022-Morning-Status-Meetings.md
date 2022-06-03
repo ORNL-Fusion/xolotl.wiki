@@ -3,4 +3,9 @@ This page contains a brief summary of the status of the Xolotl development team 
 20220601
 --------
 
-Sophie - Gathering data from the update bursting rate. Working on alpha-Zr.
+Sophie - Gathering data from the updated bursting rate. Working on alpha-Zr.
+
+20220603
+--------
+
+Sophie - Looking at the convergence at low temperature of NE Xe toy problem, and why PSI with loop punching is slow.
