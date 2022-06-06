@@ -9,3 +9,8 @@ Sophie - Gathering data from the updated bursting rate. Working on alpha-Zr.
 --------
 
 Sophie - Looking at the convergence at low temperature of NE Xe toy problem, and why PSI with loop punching is slow.
+
+20220606
+--------
+
+Sophie - Working of sparse vector for multi-instances. Testing NE Xe toy problem with Xenon irradiation.
