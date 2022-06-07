@@ -14,3 +14,8 @@ Sophie - Looking at the convergence at low temperature of NE Xe toy problem, and
 --------
 
 Sophie - Working of sparse vector for multi-instances. Testing NE Xe toy problem with Xenon irradiation.
+
+20220607
+--------
+
+Sophie - Generalizing the initialV option, making loop punching slides.
