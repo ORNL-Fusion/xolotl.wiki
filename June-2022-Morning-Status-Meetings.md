@@ -19,3 +19,8 @@ Sophie - Working of sparse vector for multi-instances. Testing NE Xe toy problem
 --------
 
 Sophie - Generalizing the initialV option, making loop punching slides.
+
+20220608
+--------
+
+Sophie - Continuing on sparse vector in alpha-Zr.
