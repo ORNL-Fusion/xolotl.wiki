@@ -24,3 +24,8 @@ Sophie - Generalizing the initialV option, making loop punching slides.
 --------
 
 Sophie - Continuing on sparse vector in alpha-Zr.
+
+20220610
+--------
+
+Sophie - Working on NE case with Xe irradiation.
