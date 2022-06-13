@@ -29,3 +29,8 @@ Sophie - Continuing on sparse vector in alpha-Zr.
 --------
 
 Sophie - Working on NE case with Xe irradiation.
+
+20220613
+--------
+
+Sophie - Testing loop punching with nI instead of I_n.
