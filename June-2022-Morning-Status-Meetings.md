@@ -39,3 +39,8 @@ Sophie - Testing loop punching with nI instead of I_n.
 --------
 
 Sophie - Continuing on sparse vector in alpha-Zr.
+
+20220615
+--------
+
+Sophie - Profiling alpha-Zr with sparse vector. Looking at Soret with composite material.
