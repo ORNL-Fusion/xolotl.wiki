@@ -44,3 +44,8 @@ Sophie - Continuing on sparse vector in alpha-Zr.
 --------
 
 Sophie - Profiling alpha-Zr with sparse vector. Looking at Soret with composite material.
+
+20220617
+--------
+
+Sophie - Working on temperature dependent bursting for TDS and large helium bubble simulation up to He_6.
