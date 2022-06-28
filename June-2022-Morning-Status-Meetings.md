@@ -54,3 +54,8 @@ Sophie - Working on temperature dependent bursting for TDS and large helium bubb
 --------
 
 Sophie - Changing the temperature grid for the Soret effect.
+
+20220628
+--------
+
+Sophie - Continuing on the Soret effect with surface growth.
