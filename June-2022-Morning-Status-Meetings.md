@@ -59,3 +59,8 @@ Sophie - Changing the temperature grid for the Soret effect.
 --------
 
 Sophie - Continuing on the Soret effect with surface growth.
+
+20220629
+--------
+
+Sophie - Getting the 2.2 release ready.
