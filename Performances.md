@@ -76,3 +76,34 @@ benchmark_PSI_7: 110.069s\
 benchmark_PSI_8: 20.2436s\
 benchmark_PSI_9: 29.4551s\
 benchmark_PSI_10: 298.828s
+
+Ascent/Summit
+------
+
+CPU: 2 IBM POWER9. GPU: 6 [NVIDIA Tesla V100](https://docs.olcf.ornl.gov/systems/summit_user_guide.html#nvidia-tesla-v100), CUDA Version: 11.0.3, Kokkos_ARCH_VOLTA70.\
+**1 MPI task (CUDA):**\
+benchmark_NE_1: 7.29145s\
+benchmark_NE_2: 1.87785s\
+benchmark_NE_3: 276.962s\
+benchmark_NE_5: 4.89861s\
+benchmark_PSI_1: 1202.79s\
+benchmark_PSI_2: 1327.91s\
+benchmark_PSI_8: 40.311s\
+benchmark_PSI_9: 64.3427s\
+benchmark_PSI_10: 198.552s\
+**4 MPI tasks (CUDA):**\
+benchmark_NE_3: 62.8108s\
+benchmark_PSI_1: 411.963s\
+benchmark_PSI_7: 261.677s\
+benchmark_PSI_8: 9.50936s\
+benchmark_PSI_9: 15.2026s\
+benchmark_PSI_10: 48.4837s\
+**32 MPI tasks (CUDA):**\
+benchmark_NE_3: 12.9853s\
+benchmark_NE_4: 63.6345s\
+benchmark_PSI_1: 57.1283s\
+benchmark_PSI_3: 438.623s\
+benchmark_PSI_4: 12.4112s\
+benchmark_PSI_5: 531.49s
+
+
