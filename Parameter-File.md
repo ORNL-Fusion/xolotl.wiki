@@ -20,7 +20,7 @@ This page provides a description of the different key words/lines used in the in
 **flux:** The value of the incoming flux in #/nm2/s. If the Fuel case is used it actually corresponds to the fission rate in #/nm3/s.\
 **fluxFile:** A time profile for the flux is given by the specified file, then linear interpolation is used to fit the data. (NOTE: If a flux profile file is given, a constant helium flux should NOT be given).\
 **fluxDepthProfileFilePath:** The path to the custom flux profile file; the default is an empty string that will use the default material associated flux handler.\
-**initialV:** The initial concentration of vacancies in the material (in #/nm3).\
+**initialConc:** The name, size, and value of the initial concentration in the material (in #/nm3).\
 **sputtering:** The sputtering yield (in atoms/ion) that will be used.\
 **grain:** This option allows the user to add GB in the X, Y, or Z directions. To do so, simply write the direction followed by the distance in nm, for instance: X 3.0 Z 2.5 Z 10.0 .\
 **zeta:** The value of the electronic stopping power in the material (0.73 by default).\
