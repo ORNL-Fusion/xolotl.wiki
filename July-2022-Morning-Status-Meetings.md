@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of July 2022.
+
+20220701
+--------
+
+Sophie - Looking at non-constant binding energy implementation and W-Be model.
