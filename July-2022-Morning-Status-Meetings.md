@@ -9,3 +9,8 @@ Sophie - Looking at non-constant binding energy implementation and W-Be model.
 --------
 
 Sophie - Continuing on Soret effect with composite material.
+
+20220706
+--------
+
+Sophie - Working on the large bubble simulations with finer grid.
