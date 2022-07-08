@@ -14,3 +14,8 @@ Sophie - Continuing on Soret effect with composite material.
 --------
 
 Sophie - Working on the large bubble simulations with finer grid.
+
+20220708
+--------
+
+Sophie - Testing new bursting model.
