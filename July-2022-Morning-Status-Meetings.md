@@ -19,3 +19,8 @@ Sophie - Working on the large bubble simulations with finer grid.
 --------
 
 Sophie - Testing new bursting model.
+
+20220711
+--------
+
+Sophie - Making slides for face-to-face PSI meeting.
