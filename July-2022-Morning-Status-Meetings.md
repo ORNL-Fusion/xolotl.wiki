@@ -24,3 +24,8 @@ Sophie - Testing new bursting model.
 --------
 
 Sophie - Making slides for face-to-face PSI meeting.
+
+20220712
+--------
+
+Sophie - Testing the bursting model on single bubble simulations.
