@@ -29,3 +29,8 @@ Sophie - Making slides for face-to-face PSI meeting.
 --------
 
 Sophie - Testing the bursting model on single bubble simulations.
+
+20220713
+--------
+
+Sophie - Updating the sink term for NE extension.
