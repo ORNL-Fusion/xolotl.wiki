@@ -34,3 +34,8 @@ Sophie - Testing the bursting model on single bubble simulations.
 --------
 
 Sophie - Updating the sink term for NE extension.
+
+20220715
+--------
+
+Sophie - Looking at the phasespace edge formulation for NE.
