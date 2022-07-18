@@ -39,3 +39,8 @@ Sophie - Updating the sink term for NE extension.
 --------
 
 Sophie - Looking at the phasespace edge formulation for NE.
+
+20220716
+--------
+
+Sophie - Testing the temperature effect on the phasespace in NE.
