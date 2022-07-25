@@ -44,3 +44,8 @@ Sophie - Looking at the phasespace edge formulation for NE.
 --------
 
 Sophie - Testing the temperature effect on the phasespace in NE.
+
+20220725
+--------
+
+Sophie - Continuing on the phasespace in NE.
