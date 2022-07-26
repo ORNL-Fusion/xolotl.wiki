@@ -49,3 +49,8 @@ Sophie - Testing the temperature effect on the phasespace in NE.
 --------
 
 Sophie - Continuing on the phasespace in NE.
+
+20220726
+--------
+
+Sophie - Working on large bubble simulations with HeV clusters.
