@@ -9,3 +9,8 @@ Sophie - Working on BC for ELM-like conditions.
 --------
 
 Sophie - Continuing to work on the Soret branch with varying heat flux in the bulk.
+
+20220803
+--------
+
+Sophie - Looking at the temperature effect on Xe/SD ratio.
