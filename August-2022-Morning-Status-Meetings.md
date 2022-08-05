@@ -14,3 +14,8 @@ Sophie - Continuing to work on the Soret branch with varying heat flux in the bu
 --------
 
 Sophie - Looking at the temperature effect on Xe/SD ratio.
+
+20220805
+--------
+
+Sophie - Continuing to implement temperature dependent capacity in heat equations. Starting on grouping in NE extension.
