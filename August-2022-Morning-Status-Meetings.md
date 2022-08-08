@@ -19,3 +19,8 @@ Sophie - Looking at the temperature effect on Xe/SD ratio.
 --------
 
 Sophie - Continuing to implement temperature dependent capacity in heat equations. Starting on grouping in NE extension.
+
+20220808
+--------
+
+Sophie - Continuing of grouping in NE extension.
