@@ -24,3 +24,8 @@ Sophie - Continuing to implement temperature dependent capacity in heat equation
 --------
 
 Sophie - Continuing of grouping in NE extension.
+
+20220809
+--------
+
+Sophie - Making the NE extension work with CUDA back-end.
