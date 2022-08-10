@@ -29,3 +29,8 @@ Sophie - Continuing of grouping in NE extension.
 --------
 
 Sophie - Making the NE extension work with CUDA back-end.
+
+20220810
+--------
+
+Sophie - Continuing on the NE extension with CUDA back-end.
