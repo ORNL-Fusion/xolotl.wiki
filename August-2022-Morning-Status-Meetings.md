@@ -34,3 +34,8 @@ Sophie - Making the NE extension work with CUDA back-end.
 --------
 
 Sophie - Continuing on the NE extension with CUDA back-end.
+
+20220812
+--------
+
+Sophie - Adding tests to AlphaZr.
