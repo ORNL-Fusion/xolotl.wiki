@@ -39,3 +39,8 @@ Sophie - Continuing on the NE extension with CUDA back-end.
 --------
 
 Sophie - Adding tests to AlphaZr.
+
+20220815
+--------
+
+Sophie - Testing grouping on NE extension.
