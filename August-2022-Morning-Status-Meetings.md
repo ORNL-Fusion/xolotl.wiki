@@ -44,3 +44,8 @@ Sophie - Adding tests to AlphaZr.
 --------
 
 Sophie - Testing grouping on NE extension.
+
+20220816
+--------
+
+Sophie - Working on multi-instances in 1D.
