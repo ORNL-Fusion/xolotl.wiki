@@ -49,3 +49,8 @@ Sophie - Testing grouping on NE extension.
 --------
 
 Sophie - Working on multi-instances in 1D.
+
+20220817
+--------
+
+Sophie - Working on multi-instances for MeV. Testing new BC for Soret effect.
