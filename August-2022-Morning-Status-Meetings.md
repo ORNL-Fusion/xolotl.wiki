@@ -54,3 +54,8 @@ Sophie - Working on multi-instances in 1D.
 --------
 
 Sophie - Working on multi-instances for MeV. Testing new BC for Soret effect.
+
+20220819
+--------
+
+Sophie - Working on 1D multi-instances for alphaZr.
