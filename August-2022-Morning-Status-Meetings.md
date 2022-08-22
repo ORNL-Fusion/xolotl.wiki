@@ -59,3 +59,8 @@ Sophie - Working on multi-instances for MeV. Testing new BC for Soret effect.
 --------
 
 Sophie - Working on 1D multi-instances for alphaZr.
+
+20220822
+--------
+
+Sophie - Comparing diffusivities between Centipede and Xolotl.
