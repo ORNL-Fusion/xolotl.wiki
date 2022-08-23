@@ -64,3 +64,8 @@ Sophie - Working on 1D multi-instances for alphaZr.
 --------
 
 Sophie - Comparing diffusivities between Centipede and Xolotl.
+
+20220823
+--------
+
+Sophie - Analyzing MD single bubble data and large scale MD. Testing new temperature BC for Soret.
