@@ -69,3 +69,8 @@ Sophie - Comparing diffusivities between Centipede and Xolotl.
 --------
 
 Sophie - Analyzing MD single bubble data and large scale MD. Testing new temperature BC for Soret.
+
+20220824
+--------
+
+Sophie - Make slides on single bubble bursting.
