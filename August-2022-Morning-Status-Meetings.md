@@ -74,3 +74,8 @@ Sophie - Analyzing MD single bubble data and large scale MD. Testing new tempera
 --------
 
 Sophie - Make slides on single bubble bursting.
+
+20220826
+--------
+
+Sophie - Gathering performances on multi-instances in 1D.
