@@ -79,3 +79,8 @@ Sophie - Make slides on single bubble bursting.
 --------
 
 Sophie - Gathering performances on multi-instances in 1D.
+
+20220830
+--------
+
+Sophie - Testing composite material with heat flux.
