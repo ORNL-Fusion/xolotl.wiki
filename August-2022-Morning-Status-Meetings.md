@@ -84,3 +84,8 @@ Sophie - Gathering performances on multi-instances in 1D.
 --------
 
 Sophie - Testing composite material with heat flux.
+
+20220831
+--------
+
+Sophie - Looking at UQ case with new bursting. Working on memory usage in multi-instances.
