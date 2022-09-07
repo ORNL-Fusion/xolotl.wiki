@@ -9,3 +9,8 @@ Sophie - Making the multi-instances work with smaller constant rate objects.
 --------
 
 Sophie - Looking at temperature dependence in the MD single bubble data.
+
+20220907
+--------
+
+Sophie - Working on CUDA back-end for multi-instances.
