@@ -14,3 +14,8 @@ Sophie - Looking at temperature dependence in the MD single bubble data.
 --------
 
 Sophie - Working on CUDA back-end for multi-instances.
+
+20220909
+--------
+
+Sophie - Testing multi-instances on Iguazu. Continuing on updating dynamic grid.
