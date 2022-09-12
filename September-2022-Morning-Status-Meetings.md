@@ -19,3 +19,8 @@ Sophie - Working on CUDA back-end for multi-instances.
 --------
 
 Sophie - Testing multi-instances on Iguazu. Continuing on updating dynamic grid.
+
+20220912
+--------
+
+Sophie - Installing MOOSE on Iguazu. Analyzing the MeV simulations.
