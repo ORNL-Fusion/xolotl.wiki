@@ -24,3 +24,8 @@ Sophie - Testing multi-instances on Iguazu. Continuing on updating dynamic grid.
 --------
 
 Sophie - Installing MOOSE on Iguazu. Analyzing the MeV simulations.
+
+20220913
+--------
+
+Sophie - Profiling memory usage of multi-instances on Iguazu. Testing the dynamic grid patch.
