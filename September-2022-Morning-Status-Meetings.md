@@ -29,3 +29,8 @@ Sophie - Installing MOOSE on Iguazu. Analyzing the MeV simulations.
 --------
 
 Sophie - Profiling memory usage of multi-instances on Iguazu. Testing the dynamic grid patch.
+
+20220914
+--------
+
+Sophie - Updating the Frenkel pair creation rate in NE to take into account available sites.
