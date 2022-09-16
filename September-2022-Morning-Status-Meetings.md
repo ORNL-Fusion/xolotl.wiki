@@ -34,3 +34,8 @@ Sophie - Profiling memory usage of multi-instances on Iguazu. Testing the dynami
 --------
 
 Sophie - Updating the Frenkel pair creation rate in NE to take into account available sites.
+
+20220916
+--------
+
+Sophie - Installing Xolotl on the ACF, checking reaction rates in the Xe_8 toy problem.
