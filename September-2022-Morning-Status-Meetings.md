@@ -44,3 +44,8 @@ Sophie - Installing Xolotl on the ACF, checking reaction rates in the Xe_8 toy p
 --------
 
 Sophie - Analyzing bursting data. Looking at the linkage for NE toy problem.
+
+20220920
+--------
+
+Sophie - Continuing on NE toy problem and bursting.
