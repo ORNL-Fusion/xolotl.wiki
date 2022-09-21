@@ -49,3 +49,8 @@ Sophie - Analyzing bursting data. Looking at the linkage for NE toy problem.
 --------
 
 Sophie - Continuing on NE toy problem and bursting.
+
+20220921
+--------
+
+Sophie - Continuing on NE toy problem and bursting.
