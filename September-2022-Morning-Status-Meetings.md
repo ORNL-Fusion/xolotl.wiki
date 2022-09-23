@@ -54,3 +54,8 @@ Sophie - Continuing on NE toy problem and bursting.
 --------
 
 Sophie - Continuing on NE toy problem and bursting.
+
+20220923
+--------
+
+Sophie - Finishing bursting presentation and continuing on the linked clusters for NE toy problem.
