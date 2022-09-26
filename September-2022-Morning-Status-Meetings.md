@@ -59,3 +59,8 @@ Sophie - Continuing on NE toy problem and bursting.
 --------
 
 Sophie - Finishing bursting presentation and continuing on the linked clusters for NE toy problem.
+
+20220926
+--------
+
+Sophie - Writing about Centipede and Xolotl coupling.
