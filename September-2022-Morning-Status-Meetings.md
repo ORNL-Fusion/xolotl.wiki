@@ -64,3 +64,8 @@ Sophie - Finishing bursting presentation and continuing on the linked clusters f
 --------
 
 Sophie - Writing about Centipede and Xolotl coupling.
+
+20220927
+--------
+
+Sophie - Writing about Centipede and Xolotl coupling with full phasespace. Getting time data from bursting simulations.
