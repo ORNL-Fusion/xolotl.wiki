@@ -69,3 +69,8 @@ Sophie - Writing about Centipede and Xolotl coupling.
 --------
 
 Sophie - Writing about Centipede and Xolotl coupling with full phasespace. Getting time data from bursting simulations.
+
+20220928
+--------
+
+Sophie - Looking at Xe/SD ration as a function of temperature.
