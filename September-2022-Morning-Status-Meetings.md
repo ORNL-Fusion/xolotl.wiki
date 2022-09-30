@@ -73,4 +73,9 @@ Sophie - Writing about Centipede and Xolotl coupling with full phasespace. Getti
 20220928
 --------
 
-Sophie - Looking at Xe/SD ration as a function of temperature.
+Sophie - Looking at Xe/SD ratio as a function of temperature.
+
+20220930
+--------
+
+Sophie - Checking on dynamic grid results and trying to understand MeV behavior.
