@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on NE extension. 
+
+20221011
+--------
+
+Sophie - Making NuMat presentation. Looking at CRS Kokkos matrix.
