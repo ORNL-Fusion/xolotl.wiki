@@ -9,3 +9,8 @@ Sophie - Working on NE extension.
 --------
 
 Sophie - Making NuMat presentation. Looking at CRS Kokkos matrix.
+
+20221012
+--------
+
+Sophie - Implement additional physics to FeCrAl case, transform reaction and sinks.
