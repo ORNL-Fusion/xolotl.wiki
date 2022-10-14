@@ -14,3 +14,8 @@ Sophie - Making NuMat presentation. Looking at CRS Kokkos matrix.
 --------
 
 Sophie - Implement additional physics to FeCrAl case, transform reaction and sinks.
+
+20221014
+--------
+
+Sophie - Continuing on testing FeCrAl case.
