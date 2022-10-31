@@ -19,3 +19,8 @@ Sophie - Implement additional physics to FeCrAl case, transform reaction and sin
 --------
 
 Sophie - Continuing on testing FeCrAl case.
+
+20221031
+--------
+
+Sophie - Making figures for the Soret paper. Running MD bursting simulations tracking bubble density.
