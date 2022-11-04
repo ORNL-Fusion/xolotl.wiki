@@ -9,3 +9,8 @@ Sophie - Continuing with Xolotl on ISAAC, looking at memory leak with dynamic gr
 --------
 
 Sophie - Continuing with Xolotl on ISAAC, looking at rates for the MeV cases.
+
+20221104
+--------
+
+Sophie - Looking at size VS depth distributions for MeV. Figuring out why FeCrAl CUDA doesn't give the same results as with serial back-end.
