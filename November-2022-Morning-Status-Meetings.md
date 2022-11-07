@@ -14,3 +14,8 @@ Sophie - Continuing with Xolotl on ISAAC, looking at rates for the MeV cases.
 --------
 
 Sophie - Looking at size VS depth distributions for MeV. Figuring out why FeCrAl CUDA doesn't give the same results as with serial back-end.
+
+20221107
+--------
+
+Sophie - Trying to understand the MeV behavior. Starting on grouping in FeCrAl.
