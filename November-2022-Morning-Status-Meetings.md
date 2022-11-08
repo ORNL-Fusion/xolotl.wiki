@@ -19,3 +19,8 @@ Sophie - Looking at size VS depth distributions for MeV. Figuring out why FeCrAl
 --------
 
 Sophie - Trying to understand the MeV behavior. Starting on grouping in FeCrAl.
+
+20221108
+--------
+
+Sophie - Continuing of FeCrAl grouping.
