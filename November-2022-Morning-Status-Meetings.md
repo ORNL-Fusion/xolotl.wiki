@@ -24,3 +24,8 @@ Sophie - Trying to understand the MeV behavior. Starting on grouping in FeCrAl.
 --------
 
 Sophie - Continuing of FeCrAl grouping.
+
+20221109
+--------
+
+Sophie - Continuing on FeCrAl grouping with CUDA back-end. Starting on sparse matrix for multi-instances. 
