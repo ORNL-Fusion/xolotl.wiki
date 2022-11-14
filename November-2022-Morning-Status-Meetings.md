@@ -29,3 +29,8 @@ Sophie - Continuing of FeCrAl grouping.
 --------
 
 Sophie - Continuing on FeCrAl grouping with CUDA back-end. Starting on sparse matrix for multi-instances. 
+
+20221114
+--------
+
+Sophie - Adding computation of V and I fluxes to sink in FeCrAl.
