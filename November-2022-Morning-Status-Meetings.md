@@ -34,3 +34,8 @@ Sophie - Continuing on FeCrAl grouping with CUDA back-end. Starting on sparse ma
 --------
 
 Sophie - Adding computation of V and I fluxes to sink in FeCrAl.
+
+20221115
+--------
+
+Sophie - Testing larger cases of FeCrAl. Running XeV phase space at constant Xe concentration.
