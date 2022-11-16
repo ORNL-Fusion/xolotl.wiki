@@ -39,3 +39,8 @@ Sophie - Adding computation of V and I fluxes to sink in FeCrAl.
 --------
 
 Sophie - Testing larger cases of FeCrAl. Running XeV phase space at constant Xe concentration.
+
+20221116
+--------
+
+Sophie - Working on the visualization. Continuing on XeV phase space.
