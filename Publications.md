@@ -11,3 +11,4 @@ This is a list of publications using Xolotl:
 - Lasa et al., **Multi-physics modeling of the long-term evolution of helium plasma exposed surfaces,** [Physica Scripta T171, 2020](https://iopscience.iop.org/article/10.1088/1402-4896/ab4c29)
 - Lasa et al., **Integrated model predictions on the impact of substrate damage on gas dynamics during ITER burning-plasma operations,** [Nuclear Fusion 61, 2021](https://doi.org/10.1088/1741-4326/ac2875)
 - Martinez et al., **Thermal gradient effect on helium and self-interstitial transport in tungsten,** [Journal of Applied Physics 130, 2021](https://doi.org/10.1063/5.0071935)
+- Kim et al., **Modeling mesoscale fission gas behavior in UO2 by directly coupling the phase field method to spatially resolved cluster dynamics,** [Materials Theory 6, 2022](https://doi.org/10.1186/s41313-021-00030-8)
