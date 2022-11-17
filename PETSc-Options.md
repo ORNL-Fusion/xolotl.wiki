@@ -2,6 +2,7 @@ To solve the ADR equations Xolotl uses [PETSc](http://www.mcs.anl.gov/petsc/) (t
 
 Native PETSc Options
 --------------------
+**-log_view:** prints an ASCII version of performance data at program’s conclusion. **Note:** setting it directly in the `petscArgs` Xolotl option will not work because of how the code deals with the PETSc options. To use this option, set it in the `PETSC_OPTIONS` environment variable.
 
 **-ts_max_time:** sets the final time in second of the simulation. PETSc will stop the simulation once it reaches this value, this means that most of the time the real final time will be bigger than this value.
 
@@ -52,8 +53,6 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 **-plot_1d:** will represent at each timestep the size distribution of xenon clusters on the middle of the grid. (NE)
     
 **-plot_series:** will represent at each time step the concentration of the first 18 clusters in the network, with a different color for each of them.
-
-**-plot_2d:** will represent the concentration of all the He and HeV cluster in the network, at each depth and each timestep. One has to be careful when using this option because it can quickly create a huge number of files. (PSI)
 
 **-plot_perf:** will represent the time given by the solver timer for each core. For this to work, one needs to run in parallel and have the performance handler set to `os` (see [Parameter-File]).
 
@@ -119,3 +118,5 @@ Additionally to the previous options, some are specific to Xolotl use. They will
 **-plot_1d:** will represent at each timestep the size distribution of xenon clusters. (NE)
  
 **-bubble:** will create a file at each time step containing the size or boundaries of each bubble followed by its concentration. (Iron)
+ 
+**-alpha_zr:** will compute and write in a file at each time step: the time step number, the current time; the vacancy density, atomic density, and diameter, the vacancy partial density, atomic density, and diameter; the same quantities for Basal and interstitials; partial meaning that the values are computed starting with a minimum size defined by the parameter file option "radiusSize"; the first line will describe the values in each column. (AlphaZr)
