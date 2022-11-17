@@ -12,6 +12,39 @@ mpiexec -n 4 ./xolotl <input_parameter_file>
 
 This will work from any other directory if Xolotl is on your path. 
 
+How to Submit Parallel Jobs with Slurm
+--------
+
+This is an example of files needed to submit a job with multiple Xolotl simulations, assuming the Xolotl executable is available in `/path_to_xolotl/xolotl`. It has been tested on Cori.
+
+First define where each simulation will be run in `input_xolotl.txt`:
+```
+/path/run_0
+/path/run_1
+/path/run_2
+/path/run_3
+```
+
+Then, how to run each simulation in `run_xolotl.sh`:
+```
+cd $1
+hostname >> nodeid.output
+time srun -N 1 -n 32 /path_to_xolotl/xolotl/xolotl param.txt > log.output
+```
+
+Finally the job script `submit.sbatch`:
+```
+#!/bin/bash
+#SBATCH --qos=debug
+#SBATCH --constraint=haswell
+#SBATCH -N 5
+#SBATCH --ntasks-per-node 32
+#SBATCH -t 00-0:02:00
+
+module load parallel
+parallel --joblog parallel_joblog /path_to_script/run_xolotl.sh {} < input_xolotl.txt
+```
+
 Grid Constraints
 --------
 
