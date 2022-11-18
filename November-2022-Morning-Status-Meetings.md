@@ -44,3 +44,8 @@ Sophie - Testing larger cases of FeCrAl. Running XeV phase space at constant Xe 
 --------
 
 Sophie - Working on the visualization. Continuing on XeV phase space.
+
+20221118
+--------
+
+Sophie - Continuing on XeV phasespace. Trying ISAAC GPU.
