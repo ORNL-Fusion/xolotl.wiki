@@ -49,3 +49,8 @@ Sophie - Working on the visualization. Continuing on XeV phase space.
 --------
 
 Sophie - Continuing on XeV phasespace. Trying ISAAC GPU.
+
+20221121
+--------
+
+Sophie - Looking at diffusion effect for MeV. Making Soret flux figures.
