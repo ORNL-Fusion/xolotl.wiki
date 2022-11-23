@@ -58,4 +58,9 @@ Sophie - Looking at diffusion effect for MeV. Making Soret flux figures.
 20221122
 --------
 
-Sophie - Adding tracking of the Soret flux at free surfaces. Looking at trap mutation rates in NE extension and binding energy maps.  
+Sophie - Adding tracking of the Soret flux at free surfaces. Looking at trap mutation rates in NE extension and binding energy maps.
+
+20221123
+--------
+
+Sophie - Restarting on sparse object for multi-instances.
