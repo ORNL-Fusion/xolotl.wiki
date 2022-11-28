@@ -64,3 +64,8 @@ Sophie - Adding tracking of the Soret flux at free surfaces. Looking at trap mut
 --------
 
 Sophie - Restarting on sparse object for multi-instances.
+
+20221128
+--------
+
+Sophie - Continuing on sparse object. Analyzing MeV data.
