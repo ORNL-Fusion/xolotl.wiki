@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of December 2022.
+
+20221205
+--------
+
+Sophie - Using average constant heat flux for Soret. Continuing on full XeV phasespace.
