@@ -128,4 +128,5 @@ The wiki uses Markdown syntax.
 [August 2022 Morning Status Meetings](https://github.com/ORNL-Fusion/xolotl/wiki/August-2022-Morning-Status-Meetings)\
 [September 2022 Morning Status Meetings](https://github.com/ORNL-Fusion/xolotl/wiki/September-2022-Morning-Status-Meetings)\
 [October 2022 Morning Status Meetings](https://github.com/ORNL-Fusion/xolotl/wiki/October-2022-Morning-Status-Meetings)\
-[November 2022 Morning Status Meetings](https://github.com/ORNL-Fusion/xolotl/wiki/November-2022-Morning-Status-Meetings)
+[November 2022 Morning Status Meetings](https://github.com/ORNL-Fusion/xolotl/wiki/November-2022-Morning-Status-Meetings)\
+[December 2022 Morning Status Meetings](https://github.com/ORNL-Fusion/xolotl/wiki/December-2022-Morning-Status-Meetings)
