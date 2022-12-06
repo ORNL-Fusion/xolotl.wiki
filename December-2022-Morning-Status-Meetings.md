@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Using average constant heat flux for Soret. Continuing on full XeV phasespace.
+
+20221206
+--------
+
+Sophie - Starting on effective radius implementation. Continuing on sparse object between instances.
