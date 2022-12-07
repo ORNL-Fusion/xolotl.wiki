@@ -9,3 +9,8 @@ Sophie - Using average constant heat flux for Soret. Continuing on full XeV phas
 --------
 
 Sophie - Starting on effective radius implementation. Continuing on sparse object between instances.
+
+20221207
+--------
+
+Sophie - Continuing on sparse object between instances. Looking at monitors timing in hybrid code.
