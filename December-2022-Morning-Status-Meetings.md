@@ -14,3 +14,8 @@ Sophie - Starting on effective radius implementation. Continuing on sparse objec
 --------
 
 Sophie - Continuing on sparse object between instances. Looking at monitors timing in hybrid code.
+
+20221209
+--------
+
+Sophie - Trying to get exact temperature profile for Soret.
