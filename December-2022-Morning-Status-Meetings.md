@@ -19,3 +19,8 @@ Sophie - Continuing on sparse object between instances. Looking at monitors timi
 --------
 
 Sophie - Trying to get exact temperature profile for Soret.
+
+20221212
+--------
+
+Sophie - Working of cluster-cluster interactions in MD.
