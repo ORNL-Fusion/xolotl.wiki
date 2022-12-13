@@ -2,7 +2,7 @@ This is a list of publications using Xolotl:
 
 - Maroudas et al., **Helium Segregation on Surfaces of Plasma-Exposed Tungsten,** [Journal of Physics: Condensed Matter, 2015](https://iopscience.iop.org/article/10.1088/0953-8984/28/6/064004)
 - Blondel et al., **Modeling Helium Segregation to the Surfaces of Plasma-Exposed Tungsten as a Function of Temperature and Surface Orientation,** [Fusion Science and Technology 71, 2017](https://doi.org/10.13182/FST16-112)
-- Zhangcan et al., **Kinetic Monte Carlo Simulations of Helium Cluster Nucleation in Tungsten with Preexisting Vacancies,** [Fusion Science and Technology 71, 2017](https://doi.org/10.13182/FST16-111)
+- Yang et al., **Kinetic Monte Carlo Simulations of Helium Cluster Nucleation in Tungsten with Preexisting Vacancies,** [Fusion Science and Technology 71, 2017](https://doi.org/10.13182/FST16-111)
 - Blondel et al., **Benchmarks and Tests of a Multidimensional Cluster Dynamics Model of Helium Implantation in Tungsten,** [Fusion Science and Technology 71, 2017](https://doi.org/10.13182/FST16-109)
 - Perez et al., **The mobility of small vacancy/helium complexes in tungsten and its impact on retention in fusion-relevant conditions,** [Scientific Reports 7, 2017](https://doi.org/10.1038/s41598-017-02428-2)
 - Cekmer et al., **Uncertainty quantification for incident helium flux in plasma-exposed tungsten,** [International Journal for Uncertainty Quantification 8, 2018](https://www.dl.begellhouse.com/journals/52034eb04b657aea,5c1dbad0790f1b32,227a4b7c295474b3.html)
