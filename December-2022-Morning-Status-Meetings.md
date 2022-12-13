@@ -24,3 +24,8 @@ Sophie - Trying to get exact temperature profile for Soret.
 --------
 
 Sophie - Working of cluster-cluster interactions in MD.
+
+20221213
+--------
+
+Sophie - Continuing of cluster-cluster in large scale MD and effective radius implementation.
