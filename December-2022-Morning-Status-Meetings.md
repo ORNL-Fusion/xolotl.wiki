@@ -29,3 +29,8 @@ Sophie - Working of cluster-cluster interactions in MD.
 --------
 
 Sophie - Continuing of cluster-cluster in large scale MD and effective radius implementation.
+
+20221214
+--------
+
+Sophie - Continuing effective radius implementation and sparse object for multi-instances.
