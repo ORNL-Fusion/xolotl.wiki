@@ -34,3 +34,8 @@ Sophie - Continuing of cluster-cluster in large scale MD and effective radius im
 --------
 
 Sophie - Continuing effective radius implementation and sparse object for multi-instances.
+
+20221216
+--------
+
+Sophie - Continuing effective radius implementation and profiling multi-instances.
