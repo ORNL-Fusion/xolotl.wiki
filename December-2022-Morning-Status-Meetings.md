@@ -39,3 +39,8 @@ Sophie - Continuing effective radius implementation and sparse object for multi-
 --------
 
 Sophie - Continuing effective radius implementation and profiling multi-instances.
+
+20221219
+--------
+
+Sophie - Testing effective radius values, looking at Z factor in NE extension.
