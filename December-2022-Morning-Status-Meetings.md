@@ -44,3 +44,8 @@ Sophie - Continuing effective radius implementation and profiling multi-instance
 --------
 
 Sophie - Testing effective radius values, looking at Z factor in NE extension.
+
+20221220
+--------
+
+Sophie - Continuing on Z factor in NE extension. Installing HPCtoolkit on Sawtooth.
