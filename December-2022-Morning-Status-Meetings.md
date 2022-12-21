@@ -49,3 +49,8 @@ Sophie - Testing effective radius values, looking at Z factor in NE extension.
 --------
 
 Sophie - Continuing on Z factor in NE extension. Installing HPCtoolkit on Sawtooth.
+
+20221221
+--------
+
+Sophie - Learning to use the new version on HPCToolkit. Updating Soret paper.
