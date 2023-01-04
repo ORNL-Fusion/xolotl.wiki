@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on the MeV cases and NE extension.
+
+20230104
+--------
+
+Sophie - Working on Soret paper and profiling MOOSE readInput step with gperftools.
