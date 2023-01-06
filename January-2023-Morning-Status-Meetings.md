@@ -9,3 +9,8 @@ Sophie - Working on the MeV cases and NE extension.
 --------
 
 Sophie - Working on Soret paper and profiling MOOSE readInput step with gperftools.
+
+20230106
+--------
+
+Sophie - Checking on MeV data, implementing full re-solution for coupling codes.
