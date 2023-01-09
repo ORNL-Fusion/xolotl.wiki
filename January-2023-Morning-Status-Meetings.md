@@ -14,3 +14,8 @@ Sophie - Working on Soret paper and profiling MOOSE readInput step with gperftoo
 --------
 
 Sophie - Checking on MeV data, implementing full re-solution for coupling codes.
+
+20230109
+--------
+
+Sophie - Working on VTK-m issue and extending the phasespace for MeV.
