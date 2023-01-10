@@ -19,3 +19,8 @@ Sophie - Checking on MeV data, implementing full re-solution for coupling codes.
 --------
 
 Sophie - Working on VTK-m issue and extending the phasespace for MeV.
+
+20230110
+--------
+
+Sophie - Making effective radius presentation and writing Soret effect abstract.
