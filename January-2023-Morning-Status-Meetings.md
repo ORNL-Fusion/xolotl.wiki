@@ -24,3 +24,8 @@ Sophie - Working on VTK-m issue and extending the phasespace for MeV.
 --------
 
 Sophie - Making effective radius presentation and writing Soret effect abstract.
+
+20230111
+--------
+
+Sophie - Working on Soret paper. Continuing to profile code coupling.
