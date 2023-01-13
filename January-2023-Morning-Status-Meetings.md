@@ -29,3 +29,8 @@ Sophie - Making effective radius presentation and writing Soret effect abstract.
 --------
 
 Sophie - Working on Soret paper. Continuing to profile code coupling.
+
+20230113
+--------
+
+Sophie - Figuring out the nan in MeV larger network. Profiling coupling code.
