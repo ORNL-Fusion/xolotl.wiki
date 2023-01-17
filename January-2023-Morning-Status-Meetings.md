@@ -34,3 +34,8 @@ Sophie - Working on Soret paper. Continuing to profile code coupling.
 --------
 
 Sophie - Figuring out the nan in MeV larger network. Profiling coupling code.
+
+20230117
+--------
+
+Sophie - Continuing on nan in MeV, working on Soret paper.
