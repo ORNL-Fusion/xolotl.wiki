@@ -39,3 +39,8 @@ Sophie - Figuring out the nan in MeV larger network. Profiling coupling code.
 --------
 
 Sophie - Continuing on nan in MeV, working on Soret paper.
+
+20230118
+--------
+
+Sophie - Profiling coupling code, making slides on NE extension.
