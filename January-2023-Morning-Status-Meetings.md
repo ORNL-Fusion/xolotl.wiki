@@ -44,3 +44,8 @@ Sophie - Continuing on nan in MeV, working on Soret paper.
 --------
 
 Sophie - Profiling coupling code, making slides on NE extension.
+
+20230120
+--------
+
+Sophie - Working on using both re-solution models together.
