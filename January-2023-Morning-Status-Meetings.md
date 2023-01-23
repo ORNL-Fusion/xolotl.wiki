@@ -49,3 +49,8 @@ Sophie - Profiling coupling code, making slides on NE extension.
 --------
 
 Sophie - Working on using both re-solution models together.
+
+20230123
+--------
+
+Sophie - Submitting abstracts for PFMC and ICFRM. Working on effective radius.
