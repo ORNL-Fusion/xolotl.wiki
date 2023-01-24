@@ -54,3 +54,8 @@ Sophie - Working on using both re-solution models together.
 --------
 
 Sophie - Submitting abstracts for PFMC and ICFRM. Working on effective radius.
+
+20230124
+--------
+
+Sophie - Running tritium simulation with Soret, continuing on re-solution implementation.
