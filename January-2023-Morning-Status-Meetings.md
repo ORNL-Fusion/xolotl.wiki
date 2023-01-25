@@ -59,3 +59,8 @@ Sophie - Submitting abstracts for PFMC and ICFRM. Working on effective radius.
 --------
 
 Sophie - Running tritium simulation with Soret, continuing on re-solution implementation.
+
+20230125
+--------
+
+Sophie - Gathering effective radius data, profiling NE cases.
