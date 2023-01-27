@@ -64,3 +64,8 @@ Sophie - Running tritium simulation with Soret, continuing on re-solution implem
 --------
 
 Sophie - Gathering effective radius data, profiling NE cases.
+
+20230127
+--------
+
+Sophie - Continuing on re-solution implementation.
