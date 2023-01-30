@@ -69,3 +69,8 @@ Sophie - Gathering effective radius data, profiling NE cases.
 --------
 
 Sophie - Continuing on re-solution implementation.
+
+20230130
+--------
+
+Sophie - Working on seminar slides. 
