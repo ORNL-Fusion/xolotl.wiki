@@ -74,3 +74,8 @@ Sophie - Continuing on re-solution implementation.
 --------
 
 Sophie - Working on seminar slides. 
+
+20230131
+--------
+
+Sophie - Computing Xe bubble pressure from steady state results.
