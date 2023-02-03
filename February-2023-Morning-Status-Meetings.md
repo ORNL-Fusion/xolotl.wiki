@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Seminar! Looking at why the MeV case doesn't converge.
+
+20230203
+--------
+
+Sophie - Finishing re-solution implementation.
