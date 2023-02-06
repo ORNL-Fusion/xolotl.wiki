@@ -9,3 +9,8 @@ Sophie - Seminar! Looking at why the MeV case doesn't converge.
 --------
 
 Sophie - Finishing re-solution implementation.
+
+20230206
+--------
+
+Sophie - Looking at why I concentration in MeV case gets crazy. Computing insertion rate in large scale MD.
