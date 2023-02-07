@@ -14,3 +14,8 @@ Sophie - Finishing re-solution implementation.
 --------
 
 Sophie - Looking at why I concentration in MeV case gets crazy. Computing insertion rate in large scale MD.
+
+20230207
+--------
+
+Sophie - Cleaning up the dynamic grid implementation. 
