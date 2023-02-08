@@ -19,3 +19,8 @@ Sophie - Looking at why I concentration in MeV case gets crazy. Computing insert
 --------
 
 Sophie - Cleaning up the dynamic grid implementation. 
+
+20230208
+--------
+
+Sophie - Implementing new sink term in FeCr.
