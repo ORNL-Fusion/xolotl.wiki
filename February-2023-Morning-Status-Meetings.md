@@ -24,3 +24,8 @@ Sophie - Cleaning up the dynamic grid implementation.
 --------
 
 Sophie - Implementing new sink term in FeCr.
+
+20230210
+--------
+
+Sophie - Making NE scaling figures.
