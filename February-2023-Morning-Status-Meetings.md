@@ -29,3 +29,8 @@ Sophie - Implementing new sink term in FeCr.
 --------
 
 Sophie - Making NE scaling figures.
+
+20230213
+--------
+
+Sophie - Continuing on sink term in FeCr and dynamic grid.
