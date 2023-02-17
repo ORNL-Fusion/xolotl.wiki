@@ -44,3 +44,8 @@ Sophie - Testing the new sink term in FeCr.
 --------
 
 Sophie - Making the new sink term work with CUDA. Continuing on dynamic grid.
+
+20230217
+--------
+
+Sophie - Working on dynamic grid in 2D.
