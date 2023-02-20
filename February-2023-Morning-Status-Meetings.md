@@ -49,3 +49,8 @@ Sophie - Making the new sink term work with CUDA. Continuing on dynamic grid.
 --------
 
 Sophie - Working on dynamic grid in 2D.
+
+20230220
+--------
+
+Sophie - Making Soret presentation and working on orientation terms in FeCr.
