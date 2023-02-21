@@ -54,3 +54,8 @@ Sophie - Working on dynamic grid in 2D.
 --------
 
 Sophie - Making Soret presentation and working on orientation terms in FeCr.
+
+20230221
+--------
+
+Sophie - Finishing MeV data analysis. Checking reactions in FeCr.
