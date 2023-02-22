@@ -59,3 +59,8 @@ Sophie - Making Soret presentation and working on orientation terms in FeCr.
 --------
 
 Sophie - Finishing MeV data analysis. Checking reactions in FeCr.
+
+20230222
+--------
+
+Sophie - Continuing on FeCr.
