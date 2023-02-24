@@ -64,3 +64,8 @@ Sophie - Finishing MeV data analysis. Checking reactions in FeCr.
 --------
 
 Sophie - Continuing on FeCr.
+
+20230224
+--------
+
+Sophie - Continuing to try to understand the rates in Spices.
