@@ -69,3 +69,8 @@ Sophie - Continuing on FeCr.
 --------
 
 Sophie - Continuing to try to understand the rates in Spices.
+
+20230227
+--------
+
+Sophie - Working on the netSigma term.
