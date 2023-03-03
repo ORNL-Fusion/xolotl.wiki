@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continuing of FeCr. Starting on MeV with He-H.
+
+20230303
+--------
+
+Sophie - Optimizing FeCr and continuing on MeV.
