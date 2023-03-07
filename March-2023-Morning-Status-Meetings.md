@@ -9,3 +9,8 @@ Sophie - Continuing of FeCr. Starting on MeV with He-H.
 --------
 
 Sophie - Optimizing FeCr and continuing on MeV.
+
+20230307
+--------
+
+Sophie - Working on band reactions in FeCr. Installing Xolotl on the ACF.
