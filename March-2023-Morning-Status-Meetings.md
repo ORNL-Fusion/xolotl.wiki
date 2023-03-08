@@ -14,3 +14,8 @@ Sophie - Optimizing FeCr and continuing on MeV.
 --------
 
 Sophie - Working on band reactions in FeCr. Installing Xolotl on the ACF.
+
+20230308
+--------
+
+Sophie - Working on binding energies in FeCr. Looking at grouping in million branch.
