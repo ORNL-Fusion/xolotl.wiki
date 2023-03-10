@@ -19,3 +19,8 @@ Sophie - Working on band reactions in FeCr. Installing Xolotl on the ACF.
 --------
 
 Sophie - Working on binding energies in FeCr. Looking at grouping in million branch.
+
+20230310
+--------
+
+Sophie - Updating how the flux to the sinks is tracked in FeCr. Cleaning up the code.
