@@ -24,3 +24,8 @@ Sophie - Working on binding energies in FeCr. Looking at grouping in million bra
 --------
 
 Sophie - Updating how the flux to the sinks is tracked in FeCr. Cleaning up the code.
+
+20230313
+--------
+
+Sophie - Checking the HeD grouping for million branch. Working on 2D dynamic grid.
