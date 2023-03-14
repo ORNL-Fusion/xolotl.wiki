@@ -29,3 +29,8 @@ Sophie - Updating how the flux to the sinks is tracked in FeCr. Cleaning up the 
 --------
 
 Sophie - Checking the HeD grouping for million branch. Working on 2D dynamic grid.
+
+20230314
+--------
+
+Sophie - Finishing dynamic grid. Looking at bursting paper. 
