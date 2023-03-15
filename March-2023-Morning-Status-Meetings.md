@@ -34,3 +34,8 @@ Sophie - Checking the HeD grouping for million branch. Working on 2D dynamic gri
 --------
 
 Sophie - Finishing dynamic grid. Looking at bursting paper. 
+
+20230315
+--------
+
+Sophie - Continuing to run MeV simulations. Restarting on large bubble for PSI.
