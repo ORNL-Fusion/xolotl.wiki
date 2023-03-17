@@ -39,3 +39,8 @@ Sophie - Finishing dynamic grid. Looking at bursting paper.
 --------
 
 Sophie - Continuing to run MeV simulations. Restarting on large bubble for PSI.
+
+20230317
+--------
+
+Sophie - Restarting on large bubble for PSI. Looking a negative D outgassing for IPS.
