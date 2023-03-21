@@ -49,3 +49,8 @@ Sophie - Restarting on large bubble for PSI. Looking a negative D outgassing for
 --------
 
 Sophie - Working on large bubble for PSI. Putting MeV data together.
+
+20230321
+--------
+
+Sophie - Continuing on large bubble. Comparing Centipede data to Xolotl.
