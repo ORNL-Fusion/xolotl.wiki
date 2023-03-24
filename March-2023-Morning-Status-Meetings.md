@@ -59,3 +59,8 @@ Sophie - Continuing on large bubble. Comparing Centipede data to Xolotl.
 --------
 
 Sophie - Continuing on large bubble. Working on MeV cases with HeH.
+
+20230324
+--------
+
+Sophie - Continuing on large bubble and updating the NE extension branch.
