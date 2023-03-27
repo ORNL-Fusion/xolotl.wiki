@@ -64,3 +64,8 @@ Sophie - Continuing on large bubble. Working on MeV cases with HeH.
 --------
 
 Sophie - Continuing on large bubble and updating the NE extension branch.
+
+20230327
+--------
+
+Sophie - Working on the attenuation in large bubble and updating MeV data.
