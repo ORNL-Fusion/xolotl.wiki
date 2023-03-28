@@ -69,3 +69,8 @@ Sophie - Continuing on large bubble and updating the NE extension branch.
 --------
 
 Sophie - Working on the attenuation in large bubble and updating MeV data.
+
+20230328
+--------
+
+Sophie - Updating the NE sink to go in both directions.
