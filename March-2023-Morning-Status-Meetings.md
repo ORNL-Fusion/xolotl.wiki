@@ -74,3 +74,8 @@ Sophie - Working on the attenuation in large bubble and updating MeV data.
 --------
 
 Sophie - Updating the NE sink to go in both directions.
+
+20230329
+--------
+
+Sophie - Continuing on the NE sink to go in both directions, large bubble with CUDA back-end.
