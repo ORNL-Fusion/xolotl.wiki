@@ -14,3 +14,8 @@ Sophie - Continuing on the large bubble branch.
 --------
 
 Sophie - Continuing on the large bubble branch and sink in NE extension.
+
+20230407
+--------
+
+Sophie - Analyzing the MeV data.
