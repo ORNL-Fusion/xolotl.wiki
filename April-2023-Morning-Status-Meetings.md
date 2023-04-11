@@ -24,3 +24,8 @@ Sophie - Analyzing the MeV data.
 --------
 
 Sophie - Analyzing the MeV data and continuing on the large bubble branch.
+
+20230411
+--------
+
+Sophie - Continuing on large bubble and NE sink term.
