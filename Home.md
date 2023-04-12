@@ -12,6 +12,7 @@ Here are some of the pages that may be of interest to you:
 [Benchmark Problems](https://github.com/ORNL-Fusion/xolotl/wiki/Benchmark-Problems)\
 [Data Analysis](https://github.com/ORNL-Fusion/xolotl/wiki/Data-Analysis)\
 [Guidelines](https://github.com/ORNL-Fusion/xolotl/wiki/Guidelines)\
+[Code Quirks (for contributors)](https://github.com/ORNL-Fusion/xolotl/wiki/Code-Quirks)\
 [Publications](https://github.com/ORNL-Fusion/xolotl/wiki/Publications)
 
 The wiki uses Markdown syntax.
