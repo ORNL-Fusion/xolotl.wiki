@@ -1,0 +1,1 @@
+Some elements in the code can be difficult to understand. The complications arose from some trade-off, usually for better performance or requiring less GPU memory.
