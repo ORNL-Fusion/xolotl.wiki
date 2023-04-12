@@ -29,3 +29,8 @@ Sophie - Analyzing the MeV data and continuing on the large bubble branch.
 --------
 
 Sophie - Continuing on large bubble and NE sink term.
+
+20230412
+--------
+
+Sophie - Working on NE sink term and Mamba installation.
