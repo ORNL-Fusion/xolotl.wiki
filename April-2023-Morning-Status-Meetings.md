@@ -34,3 +34,8 @@ Sophie - Continuing on large bubble and NE sink term.
 --------
 
 Sophie - Working on NE sink term and Mamba installation.
+
+20230414
+--------
+
+Sophie - Implementing larger pure V grouping in PSI.
