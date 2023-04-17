@@ -39,3 +39,8 @@ Sophie - Working on NE sink term and Mamba installation.
 --------
 
 Sophie - Implementing larger pure V grouping in PSI.
+
+20230417
+--------
+
+Sophie - Working on proposal.
