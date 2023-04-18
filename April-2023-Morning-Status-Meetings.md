@@ -44,3 +44,8 @@ Sophie - Implementing larger pure V grouping in PSI.
 --------
 
 Sophie - Working on proposal.
+
+20230418
+--------
+
+Sophie - Testing NE sink term.
