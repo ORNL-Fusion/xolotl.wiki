@@ -49,3 +49,8 @@ Sophie - Working on proposal.
 --------
 
 Sophie - Testing NE sink term.
+
+20230419
+--------
+
+Sophie - Continuing on NE rates, testing larger pure V grouping in PSI.
