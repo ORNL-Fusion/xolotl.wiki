@@ -76,7 +76,7 @@ Xolotl uses [Boost](http://www.boost.org). You can get Boost from your package m
 
 ```
 ./bootstrap.sh --show-libraries 
-./b2 install --prefix=/opt/boost --with-test --with-filesystem --with-program_options
+./b2 install --prefix=/opt/boost --with-test --with-filesystem --with-program_options --with-log
 ```
 
 This will only install the parts of Boost required for Xolotl.
