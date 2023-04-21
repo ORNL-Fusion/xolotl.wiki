@@ -54,3 +54,8 @@ Sophie - Testing NE sink term.
 --------
 
 Sophie - Continuing on NE rates, testing larger pure V grouping in PSI.
+
+20230421
+--------
+
+Sophie - Preparing NE tutorial. 
