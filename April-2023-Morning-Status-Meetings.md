@@ -59,3 +59,8 @@ Sophie - Continuing on NE rates, testing larger pure V grouping in PSI.
 --------
 
 Sophie - Preparing NE tutorial. 
+
+20230428
+--------
+
+Sophie - Verifying the rates in NE extension and computing r*C for sink strength.
