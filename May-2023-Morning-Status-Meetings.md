@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Computing r*C for sink strength. Working on compiling issues.
+
+20230502
+--------
+
+Sophie - Fixing the HeH grouping with pure V, working on bubble coalescence.
