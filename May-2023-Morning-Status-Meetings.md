@@ -9,3 +9,8 @@ Sophie - Computing r*C for sink strength. Working on compiling issues.
 --------
 
 Sophie - Fixing the HeH grouping with pure V, working on bubble coalescence.
+
+20230503
+--------
+
+Sophie - Continuing on the HeH grouping, continuing on large bubble.
