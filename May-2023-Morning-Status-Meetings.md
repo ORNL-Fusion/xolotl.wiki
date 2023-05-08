@@ -14,3 +14,8 @@ Sophie - Fixing the HeH grouping with pure V, working on bubble coalescence.
 --------
 
 Sophie - Continuing on the HeH grouping, continuing on large bubble.
+
+20230508
+--------
+
+Sophie - Working on rebuttal on Soret paper. Checking Jacobian for NE extension.
