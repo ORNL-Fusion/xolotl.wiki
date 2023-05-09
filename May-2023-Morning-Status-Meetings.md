@@ -19,3 +19,8 @@ Sophie - Continuing on the HeH grouping, continuing on large bubble.
 --------
 
 Sophie - Working on rebuttal on Soret paper. Checking Jacobian for NE extension.
+
+20230509
+--------
+
+Sophie - Testing large bubble implementation on low flux experiments. Working on bubble coalescence.
