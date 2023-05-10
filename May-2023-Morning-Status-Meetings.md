@@ -24,3 +24,8 @@ Sophie - Working on rebuttal on Soret paper. Checking Jacobian for NE extension.
 --------
 
 Sophie - Testing large bubble implementation on low flux experiments. Working on bubble coalescence.
+
+20230510
+--------
+
+Sophie - Installing Xolotl on Sawtooth. Looking at high priority issues.
