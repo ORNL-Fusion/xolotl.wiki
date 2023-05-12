@@ -29,3 +29,8 @@ Sophie - Testing large bubble implementation on low flux experiments. Working on
 --------
 
 Sophie - Installing Xolotl on Sawtooth. Looking at high priority issues.
+
+20230512
+--------
+
+Sophie - Working on low flux poster and fixing simple issues.
