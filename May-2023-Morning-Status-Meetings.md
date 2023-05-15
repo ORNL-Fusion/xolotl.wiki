@@ -34,3 +34,8 @@ Sophie - Installing Xolotl on Sawtooth. Looking at high priority issues.
 --------
 
 Sophie - Working on low flux poster and fixing simple issues.
+
+20230515
+--------
+
+Sophie - Updating Boost, checking thermal equilibrium in NE simulations.
