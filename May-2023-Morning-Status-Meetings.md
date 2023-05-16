@@ -39,3 +39,8 @@ Sophie - Working on low flux poster and fixing simple issues.
 --------
 
 Sophie - Updating Boost, checking thermal equilibrium in NE simulations.
+
+20230516
+--------
+
+Sophie - Working on PMI proposal, analyzing NE data.
