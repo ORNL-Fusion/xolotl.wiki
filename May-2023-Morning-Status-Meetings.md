@@ -44,3 +44,8 @@ Sophie - Updating Boost, checking thermal equilibrium in NE simulations.
 --------
 
 Sophie - Working on PMI proposal, analyzing NE data.
+
+20230517
+--------
+
+Sophie - Working on updating the Soret branch.
