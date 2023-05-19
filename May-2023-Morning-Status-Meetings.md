@@ -49,3 +49,8 @@ Sophie - Working on PMI proposal, analyzing NE data.
 --------
 
 Sophie - Working on updating the Soret branch.
+
+20230519
+--------
+
+Sophie - Adding tests to the Soret branch.
