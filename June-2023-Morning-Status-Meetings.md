@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of June 2023.
+
+20230608
+--------
+
+Sophie - Fixing the network generation with pure V value, running NE extension simulations.
