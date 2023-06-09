@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Fixing the network generation with pure V value, running NE extension simulations.
+
+20230609
+--------
+
+Sophie - Continuing to fix the network generation with pure V value, adding effective fluence column in retentionOut.txt.
