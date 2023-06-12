@@ -9,3 +9,8 @@ Sophie - Fixing the network generation with pure V value, running NE extension s
 --------
 
 Sophie - Continuing to fix the network generation with pure V value, adding effective fluence column in retentionOut.txt.
+
+20230612
+--------
+
+Sophie - Running large bubble on low flux cases. Continuing on pure V network option in PSI.
