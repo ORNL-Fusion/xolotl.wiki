@@ -14,3 +14,8 @@ Sophie - Continuing to fix the network generation with pure V value, adding effe
 --------
 
 Sophie - Running large bubble on low flux cases. Continuing on pure V network option in PSI.
+
+20230613
+--------
+
+Sophie - Working on W re-crystallization and pure V network option.
