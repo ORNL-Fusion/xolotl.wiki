@@ -19,3 +19,8 @@ Sophie - Running large bubble on low flux cases. Continuing on pure V network op
 --------
 
 Sophie - Working on W re-crystallization and pure V network option.
+
+20230614
+--------
+
+Sophie - Working on pure V network option and Xolotl installation on mac OS.
