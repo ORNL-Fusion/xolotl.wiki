@@ -24,3 +24,8 @@ Sophie - Working on W re-crystallization and pure V network option.
 --------
 
 Sophie - Working on pure V network option and Xolotl installation on mac OS.
+
+20230616
+--------
+
+Sophie - Updating Soret branch.
