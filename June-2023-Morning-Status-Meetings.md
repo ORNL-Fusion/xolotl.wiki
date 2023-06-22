@@ -29,3 +29,8 @@ Sophie - Working on pure V network option and Xolotl installation on mac OS.
 --------
 
 Sophie - Updating Soret branch.
+
+20230622
+--------
+
+Sophie - Finishing Soret branch. 
