@@ -12,3 +12,6 @@ This is a list of publications using Xolotl:
 - Lasa et al., **Integrated model predictions on the impact of substrate damage on gas dynamics during ITER burning-plasma operations,** [Nuclear Fusion 61, 2021](https://doi.org/10.1088/1741-4326/ac2875)
 - Martinez et al., **Thermal gradient effect on helium and self-interstitial transport in tungsten,** [Journal of Applied Physics 130, 2021](https://doi.org/10.1063/5.0071935)
 - Kim et al., **Modeling mesoscale fission gas behavior in UO2 by directly coupling the phase field method to spatially resolved cluster dynamics,** [Materials Theory 6, 2022](https://doi.org/10.1186/s41313-021-00030-8)
+- Pastore et al., **Single-size and cluster dynamics modeling of intra-granular fission gas bubbles in UO2,** [Journal of Nuclear Materials 583, 2023](https://doi.org/10.1016/j.jnucmat.2023.154453)
+- Robbe et al., **Global Sensitivity Analysis of a Coupled Multiphysics Model to Predict Surface Evolution in Fusion Plasma-Surface Interactions,** [Computational Materials Science 226, 2023](https://doi.org/10.1016/j.commatsci.2023.112229)
+- Dasgupta et al., **Impact of Soret effect on hydrogen and helium retention in PFC tungsten under ELM-like conditions,** [Nuclear Fusion 63, 2023](https://doi.org/10.1088/1741-4326/acda4a)
