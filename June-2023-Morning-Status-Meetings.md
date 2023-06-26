@@ -39,3 +39,8 @@ Sophie - Finishing Soret branch.
 --------
 
 Sophie - Update the FeCr branch with latest changes from develop. Make a patch for stable for effective fluences.
+
+20230626
+--------
+
+Sophie - Working on the sink term for recrystallization. Writing Mines abstract. 
