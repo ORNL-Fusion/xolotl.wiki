@@ -44,3 +44,8 @@ Sophie - Update the FeCr branch with latest changes from develop. Make a patch f
 --------
 
 Sophie - Working on the sink term for recrystallization. Writing Mines abstract. 
+
+20230627
+--------
+
+Sophie - Continuing on re-crystallization.
