@@ -49,3 +49,8 @@ Sophie - Working on the sink term for recrystallization. Writing Mines abstract.
 --------
 
 Sophie - Continuing on re-crystallization.
+
+20230628
+--------
+
+Sophie - Continuing on re-crystallization and pure V option.
