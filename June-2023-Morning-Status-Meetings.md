@@ -54,3 +54,8 @@ Sophie - Continuing on re-crystallization.
 --------
 
 Sophie - Continuing on re-crystallization and pure V option.
+
+20230630
+--------
+
+Sophie - Finishing Xolotl release and pure V option.
