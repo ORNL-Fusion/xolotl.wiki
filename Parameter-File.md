@@ -6,8 +6,8 @@ This page provides a description of the different key words/lines used in the in
 **gridParam:** At most six parameters for the grid. Alternatives: uniform -> nX hX; nonuniform -> nX; geometric -> nX ratio; cheby -> nX width. The four additional parameters are for a uniform grid in Y and Z -> nY hY nZ hZ.\
 **gridFile:** A grid spacing is given by the specified file. NOTE: you need gridParam here only if in 2D/3D.\
 **boundary:** This option allows the user to choose the boundary conditions. The first one correspond to the left side (surface) and second one to the right (bulk), then two for Y and two for Z. 0 means mirror or periodic, 1 means free surface.\
-**xBCType:** The boundary conditions to use in the X direction, mirror (default) or periodic.\
-**voidPortion:** The value (in %) of the void portion at the start of the simulation.\
+**xBCType:** The boundary conditions to use in the X direction, mirror (default), periodic, or robin (for temperature).\
+**interfaceLoc:** The value (in nm) of the interface location between two materials (-1000.0 nm by default).\
 **netParam:** This option allows the user to define the boundaries of the network. To do so, simply write the values in order maxHe/Xe/Basal maxD maxT maxV maxI.\
 **networkFile:** The HDF5 file to use for restart.\
 **process:** List of all the processes to use in the simulation (reaction, diff, advec, modifiedTM, movingSurface, bursting, attenuation, resolution, heterogeneous, sink, constant, noSolve).\
@@ -17,6 +17,7 @@ This page provides a description of the different key words/lines used in the in
 **grouping:** The grouping parameters: the first integer is the size at which the grouping starts (HeV clusters in the PSI case, Xe in the NE case), the second is the first width of the groups (He for PSI, Xe for NE), and the third one in the second width of the groups (V for PSI).\
 **tempHandler:** Temperature handler to use. (default = constant; available constant,gradient,heat,profile.\
 **tempParam:** At most two parameters for temperature handler. Alternatives: constant -> temp; gradient -> surfaceTemp bulkTemp; heat -> heatFlux bulkTemp.\
+**tempGridPower:** The value of the power to use to create the temperature grid spacing, only used if heat temperature handler is used. (default = 2.5).\
 **tempFile:** A temperature profile is given by the specified file, then linear interpolation is used to fit the data. NOTE: no need for tempParam here.\
 **flux:** The value of the incoming flux in #/nm2/s. If the Fuel case is used it actually corresponds to the fission rate in #/nm3/s.\
 **fluxFile:** A time profile for the flux is given by the specified file, then linear interpolation is used to fit the data. (NOTE: If a flux profile file is given, a constant helium flux should NOT be given).\
@@ -28,6 +29,7 @@ This page provides a description of the different key words/lines used in the in
 **density:** Sets a density in nm-3 for the number of xenon per volume in a bubble for the NE case (default is 10.162795276841 nm-3 as before).\
 **radiusSize:** This option allows the user to set a minimum size for the computation for the average radii, in the same order as the netParam option (default is 0).\
 **perfHandler:** Which set of performance handlers to use. (default = os, available dummy,os,papi).\
+**perfOutputYAML:** Should we write the performance report to a YAML file?\
 **vizHandler:** Which set of handlers to use for the visualization. (default = dummy, available std,dummy).\
 **petscArgs:** All the arguments that will be given to PETSc. See [PETSc Options](https://github.com/ORNL-Fusion/xolotl/wiki/petsc-options).\
 **rng:** Allows user to specify seed used to initialize random number generator (default = determined from current time) and whether each process should print the seed value it uses (default = don't print).\
