@@ -3,7 +3,7 @@ This page provides instructions on how to build Xolotl and its dependencies. All
 CMake is required to build Xolotl, although instructions for it are not included below. We recommend that you download CMake using the package manager on your system. On Red Hat-based systems, this is as simple as running `yum install cmake` or `dnf install cmake` as root. 
 CMake version higher than 3.13 is required.
 
-Xolotl also requires (partial) C++17 support, which is available since GCC 7.1 (if you prefer to use other compilers, Xolotl has been tested with Clang, and Intel compilers, check also [Kokkos](https://github.com/kokkos/kokkos/wiki/Compiling#41-general-information) page), as well as a MPI compiler ([MPICH](https://www.mpich.org/), [Open MPI](https://www.open-mpi.org/), etc.).
+Xolotl also requires (partial) C++17 support, which is available since GCC 9.0 (if you prefer to use other compilers, Xolotl has been tested with Clang, and Intel compilers, check also [Kokkos](https://github.com/kokkos/kokkos/wiki/Compiling#41-general-information) page), as well as a MPI compiler ([MPICH](https://www.mpich.org/), [Open MPI](https://www.open-mpi.org/), etc.).
 
 * [Building Xolotl](#building-xolotl)
 * [Building Xolotl's Dependencies](#building-xolotls-dependencies)
