@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Starting on the new bubble bursting model. Looking at multi-instances.
+
+20230705
+--------
+
+Sophie - Working on the new bursting model and multi-instances in 1D.
