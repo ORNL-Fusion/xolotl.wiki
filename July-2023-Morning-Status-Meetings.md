@@ -9,3 +9,8 @@ Sophie - Starting on the new bubble bursting model. Looking at multi-instances.
 --------
 
 Sophie - Working on the new bursting model and multi-instances in 1D.
+
+20230707
+--------
+
+Sophie - Fixing the updated loop punching.
