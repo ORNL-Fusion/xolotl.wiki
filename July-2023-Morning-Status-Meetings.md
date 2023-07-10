@@ -14,3 +14,8 @@ Sophie - Working on the new bursting model and multi-instances in 1D.
 --------
 
 Sophie - Fixing the updated loop punching.
+
+20230710
+--------
+
+Sophie - Updating bursting rate in large bubble implementation.
