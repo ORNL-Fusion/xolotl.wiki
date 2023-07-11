@@ -19,3 +19,8 @@ Sophie - Fixing the updated loop punching.
 --------
 
 Sophie - Updating bursting rate in large bubble implementation.
+
+20230711
+--------
+
+Sophie - Finishing Qb as an option, and working on adding two He DOF to the recrystallization branch.
