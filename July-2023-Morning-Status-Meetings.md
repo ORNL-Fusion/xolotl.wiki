@@ -24,3 +24,8 @@ Sophie - Updating bursting rate in large bubble implementation.
 --------
 
 Sophie - Finishing Qb as an option, and working on adding two He DOF to the recrystallization branch.
+
+20230712
+--------
+
+Sophie - Updating bubble bursting presentation and starting MeV simulations.
