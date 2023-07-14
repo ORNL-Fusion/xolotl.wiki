@@ -29,3 +29,8 @@ Sophie - Finishing Qb as an option, and working on adding two He DOF to the recr
 --------
 
 Sophie - Updating bubble bursting presentation and starting MeV simulations.
+
+20230714
+--------
+
+Sophie - Looking at bubble coalescence orientation and starting Soret simulations with clustering.
