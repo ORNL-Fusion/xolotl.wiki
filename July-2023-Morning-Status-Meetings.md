@@ -34,3 +34,8 @@ Sophie - Updating bubble bursting presentation and starting MeV simulations.
 --------
 
 Sophie - Looking at bubble coalescence orientation and starting Soret simulations with clustering.
+
+20230717
+--------
+
+Sophie - Analyzing some of the MeV results and continuing Soret with clustering.
