@@ -39,3 +39,8 @@ Sophie - Looking at bubble coalescence orientation and starting Soret simulation
 --------
 
 Sophie - Analyzing some of the MeV results and continuing Soret with clustering.
+
+20230718
+--------
+
+Sophie - Working on Soret clustering and picking up the NE extended network simulations.
