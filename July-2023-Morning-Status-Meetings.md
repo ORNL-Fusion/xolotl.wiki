@@ -44,3 +44,8 @@ Sophie - Analyzing some of the MeV results and continuing Soret with clustering.
 --------
 
 Sophie - Working on Soret clustering and picking up the NE extended network simulations.
+
+20230719
+--------
+
+Sophie - Continuing on Soret and clustering, analyzing MeV results.
