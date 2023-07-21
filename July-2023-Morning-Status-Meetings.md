@@ -49,3 +49,8 @@ Sophie - Working on Soret clustering and picking up the NE extended network simu
 --------
 
 Sophie - Continuing on Soret and clustering, analyzing MeV results.
+
+20230721
+--------
+
+Sophie - Looking at the Soret rates, working on new heat boundary condition.
