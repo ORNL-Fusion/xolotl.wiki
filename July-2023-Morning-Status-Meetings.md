@@ -54,3 +54,8 @@ Sophie - Continuing on Soret and clustering, analyzing MeV results.
 --------
 
 Sophie - Looking at the Soret rates, working on new heat boundary condition.
+
+20230724
+--------
+
+Sophie - Working on new heat boundary condition and bubble coalescence.
