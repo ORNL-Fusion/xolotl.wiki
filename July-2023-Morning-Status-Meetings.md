@@ -59,3 +59,8 @@ Sophie - Looking at the Soret rates, working on new heat boundary condition.
 --------
 
 Sophie - Working on new heat boundary condition and bubble coalescence.
+
+20230725
+--------
+
+Sophie - Analyzing MeV data and fixing the bubble coalescence script.
