@@ -69,3 +69,8 @@ Sophie - Analyzing MeV data and fixing the bubble coalescence script.
 --------
 
 Sophie - Working on Soret simulations (clustering and experiment) and heat flux boundary conditions.
+
+20230728
+--------
+
+Sophie - Continuing on Soret and heat flux boundary conditions.
