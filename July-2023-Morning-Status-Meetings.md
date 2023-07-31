@@ -74,3 +74,8 @@ Sophie - Working on Soret simulations (clustering and experiment) and heat flux 
 --------
 
 Sophie - Continuing on Soret and heat flux boundary conditions.
+
+20230731
+--------
+
+Sophie - Continuing on heat flux boundary conditions, looking at building boost through PETSc.
