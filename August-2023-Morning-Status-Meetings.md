@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Adding Neumann BC for temperature on Perlmutter, working on large NE simulations and installation with MOOSE environment.
+
+20230808
+--------
+
+Sophie - Analyzing MeV data and adding figures to the draft. Adding dislocation density to recrystallization.
