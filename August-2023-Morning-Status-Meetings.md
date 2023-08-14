@@ -9,3 +9,8 @@ Sophie - Adding Neumann BC for temperature on Perlmutter, working on large NE si
 --------
 
 Sophie - Analyzing MeV data and adding figures to the draft. Adding dislocation density to recrystallization.
+
+20230814
+--------
+
+Sophie - Working on dislocation density in recrystallization and NE simulations.
