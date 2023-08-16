@@ -14,3 +14,8 @@ Sophie - Analyzing MeV data and adding figures to the draft. Adding dislocation 
 --------
 
 Sophie - Working on dislocation density in recrystallization and NE simulations.
+
+20230816
+--------
+
+Sophie - Finishing dislocation density and continuing NE simulations.
