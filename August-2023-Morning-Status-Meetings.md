@@ -19,3 +19,8 @@ Sophie - Working on dislocation density in recrystallization and NE simulations.
 --------
 
 Sophie - Finishing dislocation density and continuing NE simulations.
+
+20230818
+--------
+
+Sophie - Looking at deep bursting events in Karl's data. Gathering MeV figures.
