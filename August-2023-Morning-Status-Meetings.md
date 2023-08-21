@@ -24,3 +24,8 @@ Sophie - Finishing dislocation density and continuing NE simulations.
 --------
 
 Sophie - Looking at deep bursting events in Karl's data. Gathering MeV figures.
+
+20230821
+--------
+
+Sophie - Equivalent heat load for Soret simulations.
