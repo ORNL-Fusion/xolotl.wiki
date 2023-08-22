@@ -29,3 +29,8 @@ Sophie - Looking at deep bursting events in Karl's data. Gathering MeV figures.
 --------
 
 Sophie - Equivalent heat load for Soret simulations.
+
+20230822
+--------
+
+Sophie - Analyzing NE data, working on alloy case.
