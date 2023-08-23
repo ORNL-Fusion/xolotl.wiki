@@ -34,3 +34,8 @@ Sophie - Equivalent heat load for Soret simulations.
 --------
 
 Sophie - Analyzing NE data, working on alloy case.
+
+20230823
+--------
+
+Sophie - Continuing to clean up alloy case, running equivalent heat Soret simulations. 
