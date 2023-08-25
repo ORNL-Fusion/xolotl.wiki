@@ -38,4 +38,9 @@ Sophie - Analyzing NE data, working on alloy case.
 20230823
 --------
 
-Sophie - Continuing to clean up alloy case, running equivalent heat Soret simulations. 
+Sophie - Continuing to clean up alloy case, running equivalent heat Soret simulations.
+
+20230825
+--------
+
+Sophie - Analyzing NE data, and large scale MD data for bursting.
