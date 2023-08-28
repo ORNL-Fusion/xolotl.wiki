@@ -44,3 +44,8 @@ Sophie - Continuing to clean up alloy case, running equivalent heat Soret simula
 --------
 
 Sophie - Analyzing NE data, and large scale MD data for bursting.
+
+20230828
+--------
+
+Sophie - Working on NE slides and growth rates in large-scale MD.
