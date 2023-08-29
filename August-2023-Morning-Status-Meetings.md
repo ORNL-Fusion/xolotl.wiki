@@ -49,3 +49,8 @@ Sophie - Analyzing NE data, and large scale MD data for bursting.
 --------
 
 Sophie - Working on NE slides and growth rates in large-scale MD.
+
+20230829
+--------
+
+Sophie - Looking at splitting bubbles in large-scale MD and testing alloy cases.
