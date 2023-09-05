@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Running benchmarking cases for NE extension. Checking on INL simulations.
+
+20230905
+--------
+
+Sophie - Looking at why multi-instances doesn't reproduce previous results, starting on He in FeCr.
