@@ -9,3 +9,8 @@ Sophie - Running benchmarking cases for NE extension. Checking on INL simulation
 --------
 
 Sophie - Looking at why multi-instances doesn't reproduce previous results, starting on He in FeCr.
+
+20230906
+--------
+
+Sophie - Continuing on He in FeCr, looking at Sourav 100 grains file.
