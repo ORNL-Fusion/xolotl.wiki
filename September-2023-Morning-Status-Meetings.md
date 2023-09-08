@@ -14,3 +14,8 @@ Sophie - Looking at why multi-instances doesn't reproduce previous results, star
 --------
 
 Sophie - Continuing on He in FeCr, looking at Sourav 100 grains file.
+
+20230908
+--------
+
+Sophie - Making a presentation on large scale MD analysis.
