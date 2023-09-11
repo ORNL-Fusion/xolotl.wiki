@@ -19,3 +19,8 @@ Sophie - Continuing on He in FeCr, looking at Sourav 100 grains file.
 --------
 
 Sophie - Making a presentation on large scale MD analysis.
+
+20230911
+--------
+
+Sophie - Continuing on bubble bursting MD and Soret simulation with equivalent heat.
