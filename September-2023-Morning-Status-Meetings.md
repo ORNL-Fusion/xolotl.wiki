@@ -24,3 +24,8 @@ Sophie - Making a presentation on large scale MD analysis.
 --------
 
 Sophie - Continuing on bubble bursting MD and Soret simulation with equivalent heat.
+
+20230912
+--------
+
+Sophie - Working on He in FeCr.
