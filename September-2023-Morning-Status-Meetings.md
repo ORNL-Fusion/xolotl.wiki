@@ -29,3 +29,8 @@ Sophie - Continuing on bubble bursting MD and Soret simulation with equivalent h
 --------
 
 Sophie - Working on He in FeCr.
+
+20230913
+--------
+
+Sophie - Continuing on He in FeCr and Soret analysis.
