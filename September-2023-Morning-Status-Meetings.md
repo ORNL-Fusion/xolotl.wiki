@@ -34,3 +34,8 @@ Sophie - Working on He in FeCr.
 --------
 
 Sophie - Continuing on He in FeCr and Soret analysis.
+
+20230915
+--------
+
+Sophie - Sending Richard information to run on Sawtooth, working on cascade overlap.
