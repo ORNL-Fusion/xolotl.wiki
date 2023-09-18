@@ -39,3 +39,8 @@ Sophie - Continuing on He in FeCr and Soret analysis.
 --------
 
 Sophie - Sending Richard information to run on Sawtooth, working on cascade overlap.
+
+20230918
+--------
+
+Sophie - Testing the new PETSc back-end, fixing the tests.
