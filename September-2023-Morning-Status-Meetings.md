@@ -44,3 +44,8 @@ Sophie - Sending Richard information to run on Sawtooth, working on cascade over
 --------
 
 Sophie - Testing the new PETSc back-end, fixing the tests.
+
+20230919
+--------
+
+Sophie - Working on He in FeCr. Making slides for Ane.
