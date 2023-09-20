@@ -49,3 +49,8 @@ Sophie - Testing the new PETSc back-end, fixing the tests.
 --------
 
 Sophie - Working on He in FeCr. Making slides for Ane.
+
+20230920
+--------
+
+Sophie - Finishing He in FeCr, working on bursting in large scale MD.
