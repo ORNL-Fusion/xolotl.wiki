@@ -59,3 +59,8 @@ Sophie - Finishing He in FeCr, working on bursting in large scale MD.
 --------
 
 Sophie - Working on NE paper and bursting in large scale MD.
+
+20230925
+--------
+
+Sophie - Continuing on large scale MD analysis and 800H model.
