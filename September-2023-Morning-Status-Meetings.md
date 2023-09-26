@@ -64,3 +64,8 @@ Sophie - Working on NE paper and bursting in large scale MD.
 --------
 
 Sophie - Continuing on large scale MD analysis and 800H model.
+
+20230926
+--------
+
+Sophie - Looking at sink strength in NE. Testing multi-instances with grouping.
