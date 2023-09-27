@@ -69,3 +69,8 @@ Sophie - Continuing on large scale MD analysis and 800H model.
 --------
 
 Sophie - Looking at sink strength in NE. Testing multi-instances with grouping.
+
+20230927
+--------
+
+Sophie - Profiling multi-instances, continuing on 800H model.
