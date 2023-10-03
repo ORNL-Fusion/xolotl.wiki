@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continuing to profile multi-instances, bubble bursting analysis.
+
+20231003
+--------
+
+Sophie - Starting on the updating BC for heat flux in the bulk.
