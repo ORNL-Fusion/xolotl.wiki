@@ -9,3 +9,8 @@ Sophie - Continuing to profile multi-instances, bubble bursting analysis.
 --------
 
 Sophie - Starting on the updating BC for heat flux in the bulk.
+
+20231004
+--------
+
+Sophie - Continuing on the BC for heat flux in the bulk.
