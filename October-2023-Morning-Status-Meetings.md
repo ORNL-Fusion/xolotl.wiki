@@ -19,3 +19,8 @@ Sophie - Continuing on the BC for heat flux in the bulk.
 --------
 
 Sophie - Adding the fluence to the HDF5 file, starting ICFRM poster.
+
+20231009
+--------
+
+Sophie - Continuing on ICFRM poster and finishing fluence in HDF5 file.
