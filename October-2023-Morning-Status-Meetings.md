@@ -34,3 +34,8 @@ Sophie - Continuing on sparse constant rate passing in multi-instances.
 --------
 
 Sophie - Continuing on the ICFRM poster.
+
+20231013
+--------
+
+Sophie - Working on SummitPLUS proposal and sparse constant rate passing.
