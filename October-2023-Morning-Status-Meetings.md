@@ -44,3 +44,8 @@ Sophie - Working on SummitPLUS proposal and sparse constant rate passing.
 --------
 
 Sophie - Finishing the ICFRM poster and working on SummitPLUS proposal.
+
+20231017
+--------
+
+Sophie - Wrtiting the SummitPLUS proposal.
