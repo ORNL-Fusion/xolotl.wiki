@@ -49,3 +49,8 @@ Sophie - Finishing the ICFRM poster and working on SummitPLUS proposal.
 --------
 
 Sophie - Wrtiting the SummitPLUS proposal.
+
+20231018
+--------
+
+Sophie - Updating plotting script for low flux simulations in W (from 2D to 1D). Working on NE paper.
