@@ -54,3 +54,8 @@ Sophie - Wrtiting the SummitPLUS proposal.
 --------
 
 Sophie - Updating plotting script for low flux simulations in W (from 2D to 1D). Working on NE paper.
+
+20231020
+--------
+
+Sophie - Looking at 800H simulations with updated network.
