@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on 800H and recrystallization.
+
+20231107
+--------
+
+Sophie - Adding dislocation option to recrystallization, working on MeV paper.
