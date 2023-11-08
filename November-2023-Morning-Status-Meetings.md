@@ -9,3 +9,8 @@ Sophie - Working on 800H and recrystallization.
 --------
 
 Sophie - Adding dislocation option to recrystallization, working on MeV paper.
+
+20231108
+--------
+
+Sophie - Merging develop in FeCr, testing coupling code with PETSc-Kokkos.
