@@ -14,3 +14,8 @@ Sophie - Adding dislocation option to recrystallization, working on MeV paper.
 --------
 
 Sophie - Merging develop in FeCr, testing coupling code with PETSc-Kokkos.
+
+20231110
+--------
+
+Sophie - Checking CUDA build on laptop and NE coupling code with PETSc-Kokkos.
