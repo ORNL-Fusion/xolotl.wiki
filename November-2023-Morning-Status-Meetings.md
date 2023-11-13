@@ -19,3 +19,8 @@ Sophie - Merging develop in FeCr, testing coupling code with PETSc-Kokkos.
 --------
 
 Sophie - Checking CUDA build on laptop and NE coupling code with PETSc-Kokkos.
+
+20231113
+--------
+
+Sophie - Trying to make all the code coupling work on Sawtooth.
