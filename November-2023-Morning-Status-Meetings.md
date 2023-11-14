@@ -24,3 +24,8 @@ Sophie - Checking CUDA build on laptop and NE coupling code with PETSc-Kokkos.
 --------
 
 Sophie - Trying to make all the code coupling work on Sawtooth.
+
+20231114
+--------
+
+Sophie - Updating the coupling code with PETSc-Kokkos. Testing improvements to bubble bursting.
