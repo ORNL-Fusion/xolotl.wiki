@@ -29,3 +29,8 @@ Sophie - Trying to make all the code coupling work on Sawtooth.
 --------
 
 Sophie - Updating the coupling code with PETSc-Kokkos. Testing improvements to bubble bursting.
+
+20231115
+--------
+
+Sophie - Building Xolotl on MacOS, continuing on bubble bursting and coupling code.
