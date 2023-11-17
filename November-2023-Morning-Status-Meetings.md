@@ -34,3 +34,8 @@ Sophie - Updating the coupling code with PETSc-Kokkos. Testing improvements to b
 --------
 
 Sophie - Building Xolotl on MacOS, continuing on bubble bursting and coupling code.
+
+20231117
+--------
+
+Sophie - Continuing of bubble bursting and MeV paper.
