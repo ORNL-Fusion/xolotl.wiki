@@ -39,3 +39,8 @@ Sophie - Building Xolotl on MacOS, continuing on bubble bursting and coupling co
 --------
 
 Sophie - Continuing of bubble bursting and MeV paper.
+
+20231120
+--------
+
+Sophie - Working on install on macOS and MeV paper.
