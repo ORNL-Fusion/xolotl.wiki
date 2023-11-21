@@ -44,3 +44,8 @@ Sophie - Continuing of bubble bursting and MeV paper.
 --------
 
 Sophie - Working on install on macOS and MeV paper.
+
+20231121
+--------
+
+Sophie - Adding options for FeCr. Updating coupling code with PETSc-Kokkos.
