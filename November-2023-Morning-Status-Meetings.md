@@ -49,3 +49,8 @@ Sophie - Working on install on macOS and MeV paper.
 --------
 
 Sophie - Adding options for FeCr. Updating coupling code with PETSc-Kokkos.
+
+20231122
+--------
+
+Sophie - Continuing on coupling code and MeV simulations.
