@@ -54,3 +54,8 @@ Sophie - Adding options for FeCr. Updating coupling code with PETSc-Kokkos.
 --------
 
 Sophie - Continuing on coupling code and MeV simulations.
+
+20231127
+--------
+
+Sophie - Working on MeV simulation and Mines presentation.
