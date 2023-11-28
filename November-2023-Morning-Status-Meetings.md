@@ -59,3 +59,8 @@ Sophie - Continuing on coupling code and MeV simulations.
 --------
 
 Sophie - Working on MeV simulation and Mines presentation.
+
+20231128
+--------
+
+Sophie - Implementing TM rate views in multi-instances, computing U self-diffusivity as a function of time. 
