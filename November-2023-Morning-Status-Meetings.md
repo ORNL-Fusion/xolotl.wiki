@@ -64,3 +64,8 @@ Sophie - Working on MeV simulation and Mines presentation.
 --------
 
 Sophie - Implementing TM rate views in multi-instances, computing U self-diffusivity as a function of time. 
+
+20231129
+--------
+
+Sophie - Looking at GB sinks in re-crystallization, merging develop in multi-instances.
