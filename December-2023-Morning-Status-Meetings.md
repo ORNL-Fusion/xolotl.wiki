@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of December 2023.
+
+20231201
+--------
+
+Sophie - Mines presentation.
