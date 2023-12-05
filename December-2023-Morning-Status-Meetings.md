@@ -4,3 +4,13 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Mines presentation.
+
+20231204
+--------
+
+Sophie - Running NE extension with initial defect concentration.
+
+20231205
+--------
+
+Sophie - Continuing to run NE simulations, working on MeV on Perlmutter.
