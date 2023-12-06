@@ -14,3 +14,8 @@ Sophie - Running NE extension with initial defect concentration.
 --------
 
 Sophie - Continuing to run NE simulations, working on MeV on Perlmutter.
+
+20231206
+--------
+
+Sophie - Continuing on the MiNES presentation. 
