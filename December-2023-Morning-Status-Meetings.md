@@ -19,3 +19,8 @@ Sophie - Continuing to run NE simulations, working on MeV on Perlmutter.
 --------
 
 Sophie - Continuing on the MiNES presentation. 
+
+20231208
+--------
+
+Sophie - Continuing on the MiNES presentation. 
