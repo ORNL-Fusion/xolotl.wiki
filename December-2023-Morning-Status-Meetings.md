@@ -24,3 +24,8 @@ Sophie - Continuing on the MiNES presentation.
 --------
 
 Sophie - Continuing on the MiNES presentation. 
+
+20231215
+--------
+
+Sophie - Working on response to reviewers for NE coupling paper. Installing code on Perlmutter.
