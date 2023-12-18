@@ -29,3 +29,8 @@ Sophie - Continuing on the MiNES presentation.
 --------
 
 Sophie - Working on response to reviewers for NE coupling paper. Installing code on Perlmutter.
+
+20231218
+--------
+
+Sophie - Looking at why FeCr creates He and changing binding energy for traps in low flux W cases.
