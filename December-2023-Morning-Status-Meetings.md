@@ -34,3 +34,8 @@ Sophie - Working on response to reviewers for NE coupling paper. Installing code
 --------
 
 Sophie - Looking at why FeCr creates He and changing binding energy for traps in low flux W cases.
+
+20231219
+--------
+
+Sophie - Working on CUDA back-end for NE extension case.
