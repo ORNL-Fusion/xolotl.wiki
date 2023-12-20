@@ -39,3 +39,8 @@ Sophie - Looking at why FeCr creates He and changing binding energy for traps in
 --------
 
 Sophie - Working on CUDA back-end for NE extension case.
+
+20231220
+--------
+
+Sophie - Recompiling code on Perlmutter, checking source term for NE case.
