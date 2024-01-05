@@ -9,3 +9,8 @@ Sophie - Installing OMP code on Perlmutter, working on NE simple comparisons wit
 --------
 
 Sophie - Testing Perlmutter GPU, continuing on NE simulation comparisons, building code on Sawtooth.
+
+20240105
+--------
+
+Sophie - Continuing 800H network update, plotting Soret depth profiles at 80s, continuing on NE comparison with Centipede.
