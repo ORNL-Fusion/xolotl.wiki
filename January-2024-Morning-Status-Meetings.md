@@ -14,3 +14,8 @@ Sophie - Testing Perlmutter GPU, continuing on NE simulation comparisons, buildi
 --------
 
 Sophie - Continuing 800H network update, plotting Soret depth profiles at 80s, continuing on NE comparison with Centipede.
+
+20240108
+--------
+
+Sophie - Recompiling on Perlmutter, finishing 800H update.
