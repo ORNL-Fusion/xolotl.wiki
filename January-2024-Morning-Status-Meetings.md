@@ -19,3 +19,8 @@ Sophie - Continuing 800H network update, plotting Soret depth profiles at 80s, c
 --------
 
 Sophie - Recompiling on Perlmutter, finishing 800H update.
+
+20240109
+--------
+
+Sophie - Extending FeCr network for He. NE scaling study on Sawtooth.
