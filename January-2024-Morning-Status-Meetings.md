@@ -24,3 +24,8 @@ Sophie - Recompiling on Perlmutter, finishing 800H update.
 --------
 
 Sophie - Extending FeCr network for He. NE scaling study on Sawtooth.
+
+20240110
+--------
+
+Sophie - Continuing on extending FeCr network with He. Running single bubble simulation for NE extension.
