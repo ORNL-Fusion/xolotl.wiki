@@ -29,3 +29,13 @@ Sophie - Extending FeCr network for He. NE scaling study on Sawtooth.
 --------
 
 Sophie - Continuing on extending FeCr network with He. Running single bubble simulation for NE extension.
+
+20240112
+--------
+
+Sophie - Running single bubble simulation for NE extension.
+
+20240116
+--------
+
+Sophie - 10 years! CUDA back-end for NE branch.
