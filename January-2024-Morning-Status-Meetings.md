@@ -39,3 +39,8 @@ Sophie - Running single bubble simulation for NE extension.
 --------
 
 Sophie - 10 years! CUDA back-end for NE branch.
+
+20240117
+--------
+
+Sophie - Updating the large bubble branch.
