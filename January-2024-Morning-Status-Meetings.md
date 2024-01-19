@@ -44,3 +44,8 @@ Sophie - 10 years! CUDA back-end for NE branch.
 --------
 
 Sophie - Updating the large bubble branch.
+
+20240119
+--------
+
+Sophie - Preparing develop for release.
