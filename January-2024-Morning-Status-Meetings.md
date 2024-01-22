@@ -49,3 +49,8 @@ Sophie - Updating the large bubble branch.
 --------
 
 Sophie - Preparing develop for release.
+
+20240122
+--------
+
+Sophie - Finishing the release.
