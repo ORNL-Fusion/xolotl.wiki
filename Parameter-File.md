@@ -19,6 +19,7 @@ This page provides a description of the different key words/lines used in the in
 **tempParam:** At most two parameters for temperature handler. Alternatives: constant -> temp; gradient -> surfaceTemp bulkTemp; heat -> heatFlux bulkTemp.\
 **tempGridPower:** The value of the power to use to create the temperature grid spacing, only used if heat temperature handler is used. (default = 2.5).\
 **tempFile:** A temperature profile is given by the specified file, then linear interpolation is used to fit the data. NOTE: no need for tempParam here.\
+**heatLossPortion:** The portion of heat lost in the bulk (-1.0 by default).\
 **flux:** The value of the incoming flux in #/nm2/s. If the Fuel case is used it actually corresponds to the fission rate in #/nm3/s.\
 **fluxFile:** A time profile for the flux is given by the specified file, then linear interpolation is used to fit the data. (NOTE: If a flux profile file is given, a constant helium flux should NOT be given).\
 **fluxDepthProfileFilePath:** The path to the custom flux profile file; the default is an empty string that will use the default material associated flux handler.\
@@ -41,7 +42,11 @@ This page provides a description of the different key words/lines used in the in
 **xenonDiffusivity:** The diffusion coefficient for xenon in nm2 s-1.\
 **fissionYield:** The number of xenon created for each fission (default is 0.25).\
 **heVRatio:** The number of He atoms allowed per V in a bubble.\
-**migrationThreshold:** Set a limit on the migration energy above which the diffusion will be ignored.
+**migrationThreshold:** Set a limit on the migration energy above which the diffusion will be ignored.\
+**basalPortion:** The value of the basal portion generated for each V (0.1 by default).\
+**transitionSize:** The value for the transition within a type of cluster, for instance basal (325 by default).\
+**cascadeDose:** The value of the dose at which the cascade overlap effect takes effect, if negative there won't be an effect (-1.0 by default).\
+**cascadeEfficiency:** The value of the remaining efficiency once the overlap effect started (0.0 by default).
 
 
 "#" can be used in the parameter text file to comment a line.
