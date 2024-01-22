@@ -6,7 +6,6 @@ shell you will have to modify the commands accordingly.
 * [Building Xolotl](#building-xolotl)
 * [Building Dependencies](#building-dependencies)
   * [PETSc](#petsc)
-  * [Kokkos](#Kokkos)
   * [plsm](#plsm)
   * [Performance Libraries](#performance-libraries)
     * [PAPI](#papi)
@@ -78,6 +77,12 @@ The following dependencies must be available in order for Xolotl to compile.
   - see [below](#plsm)
 
 ## PETSc
+
+All of the dependencies above may be built together by PETSc's build system.
+This is made even more convenient by the build script included with Xolotl.
+You may of course build each of these dependencies separately. This may be
+useful for developers, but for most use cases of Xolotl, the managed build
+provided is appropriate (and easier).
 
 [PETSc](http://www.mcs.anl.gov/petsc/) is used to solve the ADR equations in
 Xolotl. PETSc's repository is located at https://gitlab.com/petsc/petsc.git.
