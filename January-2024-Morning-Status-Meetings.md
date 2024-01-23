@@ -54,3 +54,8 @@ Sophie - Preparing develop for release.
 --------
 
 Sophie - Finishing the release.
+
+20240123
+--------
+
+Sophie - Running TDS simulation on Perlmutter. Updating large bubble branch with new release.
