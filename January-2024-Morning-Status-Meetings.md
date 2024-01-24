@@ -59,3 +59,8 @@ Sophie - Finishing the release.
 --------
 
 Sophie - Running TDS simulation on Perlmutter. Updating large bubble branch with new release.
+
+20240124
+--------
+
+Sophie - Looking at why the large bubble branch is using too much memory. Redo multi-instances scaling. 
