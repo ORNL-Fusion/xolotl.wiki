@@ -64,3 +64,8 @@ Sophie - Running TDS simulation on Perlmutter. Updating large bubble branch with
 --------
 
 Sophie - Looking at why the large bubble branch is using too much memory. Redo multi-instances scaling. 
+
+20240126
+--------
+
+Sophie - Updating 800H physics. 
