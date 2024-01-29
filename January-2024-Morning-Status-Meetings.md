@@ -69,3 +69,8 @@ Sophie - Looking at why the large bubble branch is using too much memory. Redo m
 --------
 
 Sophie - Updating 800H physics. 
+
+20240129
+--------
+
+Sophie - Finishing 800H physics, testing reactions on NE extension causing too many vacancies.
