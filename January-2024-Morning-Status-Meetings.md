@@ -74,3 +74,8 @@ Sophie - Updating 800H physics.
 --------
 
 Sophie - Finishing 800H physics, testing reactions on NE extension causing too many vacancies.
+
+20240130
+--------
+
+Sophie - Continuing on NE extension.
