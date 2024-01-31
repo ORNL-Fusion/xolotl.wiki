@@ -79,3 +79,8 @@ Sophie - Finishing 800H physics, testing reactions on NE extension causing too m
 --------
 
 Sophie - Continuing on NE extension.
+
+20240131
+--------
+
+Sophie - Continuing on NE extension and multi-instances scaling with CUDA back-end.
