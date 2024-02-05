@@ -4,3 +4,9 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continuing on NE extension.
+
+
+20240205
+--------
+
+Sophie - Multi-instances scaling and code on ISAAC for undergrad.
