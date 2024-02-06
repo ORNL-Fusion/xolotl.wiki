@@ -10,3 +10,9 @@ Sophie - Continuing on NE extension.
 --------
 
 Sophie - Multi-instances scaling and code on ISAAC for undergrad.
+
+
+20240206
+--------
+
+Sophie - Setting up on Summit.
