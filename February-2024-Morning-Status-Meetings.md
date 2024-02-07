@@ -16,3 +16,9 @@ Sophie - Multi-instances scaling and code on ISAAC for undergrad.
 --------
 
 Sophie - Setting up on Summit.
+
+
+20240207
+--------
+
+Sophie - Testing killable queue on Summit. Sending ISAAC job information to undergrad students.
