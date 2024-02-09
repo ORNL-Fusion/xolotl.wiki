@@ -22,3 +22,9 @@ Sophie - Setting up on Summit.
 --------
 
 Sophie - Testing killable queue on Summit. Sending ISAAC job information to undergrad students.
+
+
+20240209
+--------
+
+Sophie - Working on LDRD pre-proposal.
