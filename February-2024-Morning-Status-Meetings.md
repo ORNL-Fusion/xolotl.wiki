@@ -28,3 +28,9 @@ Sophie - Testing killable queue on Summit. Sending ISAAC job information to unde
 --------
 
 Sophie - Working on LDRD pre-proposal.
+
+
+20240212
+--------
+
+Sophie - Updating Xolotl branches for undergrad project. Updating coupling code with PETSc Kokkos.
