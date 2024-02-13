@@ -34,3 +34,9 @@ Sophie - Working on LDRD pre-proposal.
 --------
 
 Sophie - Updating Xolotl branches for undergrad project. Updating coupling code with PETSc Kokkos.
+
+
+20240213
+--------
+
+Sophie - Working on NE extension and profiling GPU memory.
