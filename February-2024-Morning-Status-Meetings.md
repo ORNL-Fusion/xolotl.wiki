@@ -40,3 +40,9 @@ Sophie - Updating Xolotl branches for undergrad project. Updating coupling code 
 --------
 
 Sophie - Working on NE extension and profiling GPU memory.
+
+
+20240214
+--------
+
+Sophie - Working on NE extension and 800H multi-instances.
