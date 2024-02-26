@@ -64,3 +64,9 @@ Sophie - Xolotl on Summit. Continuing on 800H multi-instances.
 --------
 
 Sophie - Working on NE slides and 800H multi-instances.
+
+
+20240226
+--------
+
+Sophie - Working on 800H multi-instances and Summit.
