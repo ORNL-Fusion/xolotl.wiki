@@ -70,3 +70,9 @@ Sophie - Working on NE slides and 800H multi-instances.
 --------
 
 Sophie - Working on 800H multi-instances and Summit.
+
+
+20240227
+--------
+
+Sophie - Creating killable script for summit, working on stable Xolotl for coupling code.
