@@ -76,3 +76,9 @@ Sophie - Working on 800H multi-instances and Summit.
 --------
 
 Sophie - Creating killable script for summit, working on stable Xolotl for coupling code.
+
+
+20240228
+--------
+
+Sophie - Profiling memory with CUDA back-end. Gathering results for MeV. 
