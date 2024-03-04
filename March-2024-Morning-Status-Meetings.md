@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Testing PETSc-kokkos on Summit. Updating the large bubble branch and effective radius.
+
+20240304
+--------
+
+Sophie - Continuing on effective radius branch. Coupling code with stable on Sawtooth.
