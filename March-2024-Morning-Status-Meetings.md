@@ -9,3 +9,8 @@ Sophie - Testing PETSc-kokkos on Summit. Updating the large bubble branch and ef
 --------
 
 Sophie - Continuing on effective radius branch. Coupling code with stable on Sawtooth.
+
+20240305
+--------
+
+Sophie - Continuing on coupling code on Sawtooth and testing Alpha Zr fork.
