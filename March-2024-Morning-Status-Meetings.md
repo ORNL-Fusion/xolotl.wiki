@@ -14,3 +14,8 @@ Sophie - Continuing on effective radius branch. Coupling code with stable on Saw
 --------
 
 Sophie - Continuing on coupling code on Sawtooth and testing Alpha Zr fork.
+
+20240306
+--------
+
+Sophie - Continuing on coupling code on Sawtooth and testing Alpha Zr fork.
