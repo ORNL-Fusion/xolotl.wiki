@@ -19,3 +19,8 @@ Sophie - Continuing on coupling code on Sawtooth and testing Alpha Zr fork.
 --------
 
 Sophie - Continuing on coupling code on Sawtooth and testing Alpha Zr fork.
+
+20240308
+--------
+
+Sophie - Trying to understand the V profile in time dependent IPS simulations.
