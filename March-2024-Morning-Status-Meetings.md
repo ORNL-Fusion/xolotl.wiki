@@ -24,3 +24,8 @@ Sophie - Continuing on coupling code on Sawtooth and testing Alpha Zr fork.
 --------
 
 Sophie - Trying to understand the V profile in time dependent IPS simulations.
+
+20240311
+--------
+
+Sophie - Computing mobile and trap D concentration in IPS simulations. Working on Soret effect with HeH.
