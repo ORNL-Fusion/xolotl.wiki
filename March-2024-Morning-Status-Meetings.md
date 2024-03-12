@@ -29,3 +29,8 @@ Sophie - Trying to understand the V profile in time dependent IPS simulations.
 --------
 
 Sophie - Computing mobile and trap D concentration in IPS simulations. Working on Soret effect with HeH.
+
+20240312
+--------
+
+Sophie - Computing mobile D concentration in IPS. Looking at thermal drift in Alpha Zr.
