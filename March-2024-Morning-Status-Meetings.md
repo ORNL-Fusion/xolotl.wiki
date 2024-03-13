@@ -34,3 +34,8 @@ Sophie - Computing mobile and trap D concentration in IPS simulations. Working o
 --------
 
 Sophie - Computing mobile D concentration in IPS. Looking at thermal drift in Alpha Zr.
+
+20240313
+--------
+
+Sophie - Updating coupling code with develop branch. Running HeH Soret simulation.
