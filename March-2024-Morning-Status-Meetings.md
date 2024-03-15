@@ -39,3 +39,8 @@ Sophie - Computing mobile D concentration in IPS. Looking at thermal drift in Al
 --------
 
 Sophie - Updating coupling code with develop branch. Running HeH Soret simulation.
+
+20240315
+--------
+
+Sophie - Working on grouping for Alloy multi-instances and He bubble identifications in MD.
