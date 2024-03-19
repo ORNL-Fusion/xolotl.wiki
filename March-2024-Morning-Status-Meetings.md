@@ -44,3 +44,13 @@ Sophie - Updating coupling code with develop branch. Running HeH Soret simulatio
 --------
 
 Sophie - Working on grouping for Alloy multi-instances and He bubble identifications in MD.
+
+20240318
+--------
+
+Sophie - Implementing new source term for 800H and installing code for undergrads (large bubble).
+
+20240319
+--------
+
+Sophie - Using git bisect to find issue with Soret simulation with clustering.
