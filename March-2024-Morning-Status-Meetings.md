@@ -54,3 +54,8 @@ Sophie - Implementing new source term for 800H and installing code for undergrad
 --------
 
 Sophie - Using git bisect to find issue with Soret simulation with clustering.
+
+20240320
+--------
+
+Sophie - Working on long term recycling for IPS simulations, continuing on Soret.
