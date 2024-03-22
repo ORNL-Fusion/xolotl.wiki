@@ -59,3 +59,8 @@ Sophie - Using git bisect to find issue with Soret simulation with clustering.
 --------
 
 Sophie - Working on long term recycling for IPS simulations, continuing on Soret.
+
+20240322
+--------
+
+Sophie - Checking NE simulation status for paper. Analyzing TDS data in MeV case.
