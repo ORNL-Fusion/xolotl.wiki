@@ -64,3 +64,8 @@ Sophie - Working on long term recycling for IPS simulations, continuing on Soret
 --------
 
 Sophie - Checking NE simulation status for paper. Analyzing TDS data in MeV case.
+
+20240325
+--------
+
+Sophie - Working on 800H physics (why I loops are not growing), and long term D recycling.
