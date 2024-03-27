@@ -69,3 +69,8 @@ Sophie - Checking NE simulation status for paper. Analyzing TDS data in MeV case
 --------
 
 Sophie - Working on 800H physics (why I loops are not growing), and long term D recycling.
+
+20240327
+--------
+
+Sophie - Continuing on long term D recycling and reproducing mTM results from 2015.
