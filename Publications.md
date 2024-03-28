@@ -16,3 +16,4 @@ This is a list of publications using Xolotl:
 - Robbe et al., **Global Sensitivity Analysis of a Coupled Multiphysics Model to Predict Surface Evolution in Fusion Plasma-Surface Interactions,** [Computational Materials Science 226, 2023](https://doi.org/10.1016/j.commatsci.2023.112229)
 - Dasgupta et al., **Impact of Soret effect on hydrogen and helium retention in PFC tungsten under ELM-like conditions,** [Nuclear Fusion 63, 2023](https://doi.org/10.1088/1741-4326/acda4a)
 - Lasa et al., **Development of multi-scale computational frameworks to solve fusion materials science challenges,** [Journal of Nuclear Materials, 2024](https://doi.org/10.1016/j.jnucmat.2024.155011)
+- Muntaha et al., **Impact of grain boundary and surface diffusion on predicted fission gas bubble behavior and release in UO2 fuel,** [Journal of Nuclear Materials, 2024](https://doi.org/10.1016/j.jnucmat.2024.155032)
