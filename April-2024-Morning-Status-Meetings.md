@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of April 2024.
+
+20240401
+--------
+
+Sophie - Working on 800H multi instances and checking NE extension data.
