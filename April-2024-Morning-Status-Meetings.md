@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on 800H multi instances and checking NE extension data.
+
+20240402
+--------
+
+Sophie - Continuing on 800H multi instances. Running Soret simulations with HeH.
