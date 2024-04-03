@@ -9,3 +9,8 @@ Sophie - Working on 800H multi instances and checking NE extension data.
 --------
 
 Sophie - Continuing on 800H multi instances. Running Soret simulations with HeH.
+
+20240403
+--------
+
+Sophie - Looking at the MeV TDS data, starting simulations with erosion.
