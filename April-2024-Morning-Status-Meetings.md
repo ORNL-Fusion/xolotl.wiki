@@ -14,3 +14,8 @@ Sophie - Continuing on 800H multi instances. Running Soret simulations with HeH.
 --------
 
 Sophie - Looking at the MeV TDS data, starting simulations with erosion.
+
+20240405
+--------
+
+Sophie - Processing surface model data. Testing CUDA back-end multi-instances.
