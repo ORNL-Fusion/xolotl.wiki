@@ -19,3 +19,8 @@ Sophie - Looking at the MeV TDS data, starting simulations with erosion.
 --------
 
 Sophie - Processing surface model data. Testing CUDA back-end multi-instances.
+
+20240408
+--------
+
+Sophie - Looking at ARC simulations to understand how is V being created, generating input network for IPS simulations.
