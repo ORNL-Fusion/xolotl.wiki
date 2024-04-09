@@ -24,3 +24,8 @@ Sophie - Processing surface model data. Testing CUDA back-end multi-instances.
 --------
 
 Sophie - Looking at ARC simulations to understand how is V being created, generating input network for IPS simulations.
+
+20240409
+--------
+
+Sophie - Merging multi-instance branch. Helping LANL install Xolotl.
