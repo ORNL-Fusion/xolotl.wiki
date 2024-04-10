@@ -29,3 +29,8 @@ Sophie - Looking at ARC simulations to understand how is V being created, genera
 --------
 
 Sophie - Merging multi-instance branch. Helping LANL install Xolotl.
+
+20240410
+--------
+
+Sophie - Finishing input network for IPS simulation, looking at ARC data.
