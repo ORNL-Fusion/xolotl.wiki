@@ -34,3 +34,8 @@ Sophie - Merging multi-instance branch. Helping LANL install Xolotl.
 --------
 
 Sophie - Finishing input network for IPS simulation, looking at ARC data.
+
+20240412
+--------
+
+Sophie - LDRD proposal. Continuing on ARC data.
