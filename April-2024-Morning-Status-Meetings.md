@@ -39,3 +39,8 @@ Sophie - Finishing input network for IPS simulation, looking at ARC data.
 --------
 
 Sophie - LDRD proposal. Continuing on ARC data.
+
+20240415
+--------
+
+Sophie - Looking at restarts in alpha Zr.
