@@ -44,3 +44,8 @@ Sophie - LDRD proposal. Continuing on ARC data.
 --------
 
 Sophie - Looking at restarts in alpha Zr.
+
+20240416
+--------
+
+Sophie - Checking cascade overlap effect in Zr. Fixing Conda environment with CUDA.
