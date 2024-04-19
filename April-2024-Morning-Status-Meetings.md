@@ -54,3 +54,8 @@ Sophie - Checking cascade overlap effect in Zr. Fixing Conda environment with CU
 --------
 
 Sophie - Starting NE extension simulations with full network. Continuing with restart in alpha Zr on Isaac.
+
+20240419
+--------
+
+Sophie - Checking the NE extension results, working on ARC simulations.
