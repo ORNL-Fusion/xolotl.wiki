@@ -59,3 +59,8 @@ Sophie - Starting NE extension simulations with full network. Continuing with re
 --------
 
 Sophie - Checking the NE extension results, working on ARC simulations.
+
+20240422
+--------
+
+Sophie - Analyzing ARC data and working on NE paper.
