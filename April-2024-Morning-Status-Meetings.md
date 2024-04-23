@@ -64,3 +64,8 @@ Sophie - Checking the NE extension results, working on ARC simulations.
 --------
 
 Sophie - Analyzing ARC data and working on NE paper.
+
+20240423
+--------
+
+Sophie - Work on getting rates from AlphaZr. Continuing on NE paper.
