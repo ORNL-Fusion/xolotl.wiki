@@ -69,3 +69,8 @@ Sophie - Analyzing ARC data and working on NE paper.
 --------
 
 Sophie - Work on getting rates from AlphaZr. Continuing on NE paper.
+
+20240424
+--------
+
+Sophie - Woring on AlphaZr and NE paper.
