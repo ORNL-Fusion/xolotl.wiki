@@ -74,3 +74,8 @@ Sophie - Work on getting rates from AlphaZr. Continuing on NE paper.
 --------
 
 Sophie - Woring on AlphaZr and NE paper.
+
+20240426
+--------
+
+Sophie - Maybe actually working on NE paper.
