@@ -79,3 +79,8 @@ Sophie - Woring on AlphaZr and NE paper.
 --------
 
 Sophie - Maybe actually working on NE paper.
+
+20240429
+--------
+
+Sophie - Coupling code installation on Sawtooth.
