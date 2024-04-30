@@ -84,3 +84,8 @@ Sophie - Maybe actually working on NE paper.
 --------
 
 Sophie - Coupling code installation on Sawtooth.
+
+20240430
+--------
+
+Sophie - Making figures for NE paper.
