@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Looking at printing rates in alphaZr.
+
+20240503
+--------
+
+Sophie - Making PSI poster.
