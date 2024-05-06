@@ -9,3 +9,8 @@ Sophie - Looking at printing rates in alphaZr.
 --------
 
 Sophie - Making PSI poster.
+
+20240506
+--------
+
+Sophie - Working on 800H generation terms.
