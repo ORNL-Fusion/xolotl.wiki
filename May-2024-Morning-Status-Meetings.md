@@ -14,3 +14,8 @@ Sophie - Making PSI poster.
 --------
 
 Sophie - Working on 800H generation terms.
+
+20240507
+--------
+
+Sophie - Making Soret effect presentation.
