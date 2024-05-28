@@ -19,3 +19,8 @@ Sophie - Working on 800H generation terms.
 --------
 
 Sophie - Making Soret effect presentation.
+
+20240528
+--------
+
+Sophie - Launching ARC and NE simulations.
