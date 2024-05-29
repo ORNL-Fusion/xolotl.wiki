@@ -24,3 +24,8 @@ Sophie - Making Soret effect presentation.
 --------
 
 Sophie - Launching ARC and NE simulations.
+
+20240529
+--------
+
+Sophie - Continuing on NE simulations.
