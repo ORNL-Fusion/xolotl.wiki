@@ -29,3 +29,8 @@ Sophie - Launching ARC and NE simulations.
 --------
 
 Sophie - Continuing on NE simulations.
+
+20240531
+--------
+
+Sophie - Working on MeV simulations, checking binding energy situation.
