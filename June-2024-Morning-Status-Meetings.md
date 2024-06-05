@@ -9,3 +9,8 @@ Sophie - Extending the 800H network for voids.
 --------
 
 Sophie - Continuing on voids for 800H and starting on re-solution for NE network.
+
+20240605
+--------
+
+Sophie - Continuing to re-run NE simulations.
