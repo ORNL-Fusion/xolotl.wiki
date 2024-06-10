@@ -14,3 +14,8 @@ Sophie - Continuing on voids for 800H and starting on re-solution for NE network
 --------
 
 Sophie - Continuing to re-run NE simulations.
+
+20240610
+--------
+
+Sophie - Fixing restart with large bubble option.
