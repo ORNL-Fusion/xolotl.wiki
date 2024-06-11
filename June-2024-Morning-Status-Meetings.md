@@ -19,3 +19,8 @@ Sophie - Continuing to re-run NE simulations.
 --------
 
 Sophie - Fixing restart with large bubble option.
+
+20240611
+--------
+
+Sophie - Starting on re-solution implementation.
