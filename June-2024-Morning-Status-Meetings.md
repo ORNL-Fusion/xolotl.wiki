@@ -24,3 +24,8 @@ Sophie - Fixing restart with large bubble option.
 --------
 
 Sophie - Starting on re-solution implementation.
+
+20240612
+--------
+
+Sophie - Continuing re-solution implementation.
