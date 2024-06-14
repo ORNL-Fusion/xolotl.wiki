@@ -29,3 +29,8 @@ Sophie - Starting on re-solution implementation.
 --------
 
 Sophie - Continuing re-solution implementation.
+
+20240614
+--------
+
+Sophie - Working on 800H voids.
