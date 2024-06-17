@@ -70,12 +70,12 @@ Documentation
 
 We use JavaDoc style. Anything in the code that is not explicit should be documented.
 
-[Doxygen](https://www.doxygen.nl/index.html) html documentation can be generated from the `$HOME/xolotl-build/doc` folder by running:
+[Doxygen](https://www.doxygen.nl/index.html) html documentation can be generated from the `$HOME/xolotl-build` folder by running:
 ```
-doxygen Doxyfile.xolotlDocs
+make xolotlDocs
 ```
 
-Then the `$HOME/xolotl-build/doc/html/index.html` file can be openned with your favorite web browser.
+Then the `$HOME/xolotl-build/doc/html/index.html` file can be opened with your favorite web browser.
 
 This wiki must be well documented too, sometimes it only means copying and pasting the documentation from the code to here, so it is not such a humongous task. Redundant documentation is better than no documentation.
 
