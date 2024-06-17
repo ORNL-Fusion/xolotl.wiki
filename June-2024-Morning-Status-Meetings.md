@@ -34,3 +34,8 @@ Sophie - Continuing re-solution implementation.
 --------
 
 Sophie - Working on 800H voids.
+
+20240617
+--------
+
+Sophie - Working on WEST paper replies and profiling 800H network generation.
