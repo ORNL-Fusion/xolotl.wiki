@@ -39,3 +39,8 @@ Sophie - Working on 800H voids.
 --------
 
 Sophie - Working on WEST paper replies and profiling 800H network generation.
+
+20240618
+--------
+
+Sophie - Continuing on installing hpctoolkit.
