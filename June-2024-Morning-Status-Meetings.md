@@ -44,3 +44,8 @@ Sophie - Working on WEST paper replies and profiling 800H network generation.
 --------
 
 Sophie - Continuing on installing hpctoolkit.
+
+20240624
+--------
+
+Sophie - Working on proposals.
