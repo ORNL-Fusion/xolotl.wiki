@@ -49,3 +49,8 @@ Sophie - Continuing on installing hpctoolkit.
 --------
 
 Sophie - Working on proposals.
+
+20240625
+--------
+
+Sophie - Working on proposals and checking getTables implementation in alphaZr.
