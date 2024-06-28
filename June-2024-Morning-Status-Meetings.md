@@ -54,3 +54,8 @@ Sophie - Working on proposals.
 --------
 
 Sophie - Working on proposals and checking getTables implementation in alphaZr.
+
+20240628
+--------
+
+Sophie - Looking at mass conservation in 800H.
