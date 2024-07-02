@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Looking at mass imbalance in 800H.
+
+20240702
+--------
+
+Sophie - Analyzing ARC results. Coupling code installation on Sawtooth.
