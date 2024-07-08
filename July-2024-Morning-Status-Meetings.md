@@ -9,3 +9,8 @@ Sophie - Looking at mass imbalance in 800H.
 --------
 
 Sophie - Analyzing ARC results. Coupling code installation on Sawtooth.
+
+20240708
+--------
+
+Sophie - Looking at why loops don't grow in 800H.
