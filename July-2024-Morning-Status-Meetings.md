@@ -14,3 +14,8 @@ Sophie - Analyzing ARC results. Coupling code installation on Sawtooth.
 --------
 
 Sophie - Looking at why loops don't grow in 800H.
+
+20240709
+--------
+
+Sophie - Fixing issues for release.
