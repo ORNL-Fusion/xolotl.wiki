@@ -19,3 +19,8 @@ Sophie - Looking at why loops don't grow in 800H.
 --------
 
 Sophie - Fixing issues for release.
+
+20240710
+--------
+
+Sophie - Continuing on issues for release and starting on T91 implementation.
