@@ -24,3 +24,8 @@ Sophie - Fixing issues for release.
 --------
 
 Sophie - Continuing on issues for release and starting on T91 implementation.
+
+20240712
+--------
+
+Sophie - Gathering ARC data. Continuing T91 implementation.
