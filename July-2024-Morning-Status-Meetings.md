@@ -29,3 +29,8 @@ Sophie - Continuing on issues for release and starting on T91 implementation.
 --------
 
 Sophie - Gathering ARC data. Continuing T91 implementation.
+
+20240715
+--------
+
+Sophie - Testing 800H with neutron flux.
