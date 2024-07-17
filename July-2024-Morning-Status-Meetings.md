@@ -39,3 +39,8 @@ Sophie - Testing 800H with neutron flux.
 --------
 
 Sophie - Continuing on T91 implementation.
+
+20240717
+--------
+
+Sophie - Outputting every rate in the HDF5 file.
