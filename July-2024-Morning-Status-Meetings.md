@@ -44,3 +44,8 @@ Sophie - Continuing on T91 implementation.
 --------
 
 Sophie - Outputting every rate in the HDF5 file.
+
+20240719
+--------
+
+Sophie - Working on issues for release.
