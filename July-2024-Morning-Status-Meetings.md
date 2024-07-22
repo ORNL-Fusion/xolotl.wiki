@@ -49,3 +49,8 @@ Sophie - Outputting every rate in the HDF5 file.
 --------
 
 Sophie - Working on issues for release.
+
+20240722
+--------
+
+Sophie - Working on issues for release.
