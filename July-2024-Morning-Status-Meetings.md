@@ -54,3 +54,8 @@ Sophie - Working on issues for release.
 --------
 
 Sophie - Working on issues for release.
+
+20240723
+--------
+
+Sophie - Working on Soret issue.
