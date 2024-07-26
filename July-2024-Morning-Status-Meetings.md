@@ -64,3 +64,8 @@ Sophie - Working on Soret issue.
 --------
 
 Sophie - Continuing on issues and updating T91 physics.
+
+20240726
+--------
+
+Sophie - Continuing on issues and 800H.
