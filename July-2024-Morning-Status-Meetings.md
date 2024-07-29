@@ -69,3 +69,8 @@ Sophie - Continuing on issues and updating T91 physics.
 --------
 
 Sophie - Continuing on issues and 800H.
+
+20240729
+--------
+
+Sophie - Continuing on Soret issue, NE extension.
