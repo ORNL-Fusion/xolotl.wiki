@@ -74,3 +74,8 @@ Sophie - Continuing on issues and 800H.
 --------
 
 Sophie - Continuing on Soret issue, NE extension.
+
+20240730
+--------
+
+Sophie - Checking multi-instance issues.
