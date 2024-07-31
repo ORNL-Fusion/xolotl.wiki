@@ -79,3 +79,8 @@ Sophie - Continuing on Soret issue, NE extension.
 --------
 
 Sophie - Checking multi-instance issues.
+
+20240731
+--------
+
+Sophie - Continuing on multi-instance restart testing.
