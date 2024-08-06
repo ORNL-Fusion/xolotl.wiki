@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Finishing release.
+
+20240806
+--------
+
+Sophie - Actually finishing release.
