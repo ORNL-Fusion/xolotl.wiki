@@ -9,3 +9,8 @@ Sophie - Finishing release.
 --------
 
 Sophie - Actually finishing release.
+
+20240807
+--------
+
+Sophie - Gathering NE data for paper.
