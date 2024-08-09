@@ -14,3 +14,8 @@ Sophie - Actually finishing release.
 --------
 
 Sophie - Gathering NE data for paper.
+
+20240809
+--------
+
+Sophie - Working on 800H presentation.
