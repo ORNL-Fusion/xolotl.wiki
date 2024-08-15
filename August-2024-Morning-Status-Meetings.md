@@ -19,3 +19,8 @@ Sophie - Gathering NE data for paper.
 --------
 
 Sophie - Working on 800H presentation.
+
+20240815
+--------
+
+Sophie - Updating T91 and working on NE paper.
