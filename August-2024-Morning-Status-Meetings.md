@@ -24,3 +24,8 @@ Sophie - Working on 800H presentation.
 --------
 
 Sophie - Updating T91 and working on NE paper.
+
+20240816
+--------
+
+Sophie - Working on grouping in T91 and NE paper.
