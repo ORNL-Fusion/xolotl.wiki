@@ -29,3 +29,8 @@ Sophie - Updating T91 and working on NE paper.
 --------
 
 Sophie - Working on grouping in T91 and NE paper.
+
+20240819
+--------
+
+Sophie - Looking at re-solution data for NE, bursting simulations with large bubble.
