@@ -34,3 +34,8 @@ Sophie - Working on grouping in T91 and NE paper.
 --------
 
 Sophie - Looking at re-solution data for NE, bursting simulations with large bubble.
+
+20240820
+--------
+
+Sophie - Installing PETSc-Kokkos on laptop. Looking at alphaZr simulations at higher temperature.
