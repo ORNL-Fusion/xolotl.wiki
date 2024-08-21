@@ -39,3 +39,8 @@ Sophie - Looking at re-solution data for NE, bursting simulations with large bub
 --------
 
 Sophie - Installing PETSc-Kokkos on laptop. Looking at alphaZr simulations at higher temperature.
+
+20240821
+--------
+
+Sophie - Looking at T91 recombination reaction.
