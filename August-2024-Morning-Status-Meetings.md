@@ -44,3 +44,8 @@ Sophie - Installing PETSc-Kokkos on laptop. Looking at alphaZr simulations at hi
 --------
 
 Sophie - Looking at T91 recombination reaction.
+
+20240824
+--------
+
+Sophie - Working on proposal.
