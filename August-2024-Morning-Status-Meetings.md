@@ -45,7 +45,12 @@ Sophie - Installing PETSc-Kokkos on laptop. Looking at alphaZr simulations at hi
 
 Sophie - Looking at T91 recombination reaction.
 
-20240824
+20240823
 --------
 
 Sophie - Working on proposal.
+
+20240826
+--------
+
+Sophie - Fixing the HDF5 concentration field name. Looking at multi-instances with temperature ramp.
