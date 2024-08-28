@@ -59,3 +59,8 @@ Sophie - Fixing the HDF5 concentration field name. Looking at multi-instances wi
 --------
 
 Sophie - Finishing the merge for the alphaZr branch and looking at multi-instances with temperature ramp.
+
+20240828
+--------
+
+Sophie - Working on NE results with re-solution.
