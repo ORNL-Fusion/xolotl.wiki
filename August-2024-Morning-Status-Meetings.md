@@ -64,3 +64,8 @@ Sophie - Finishing the merge for the alphaZr branch and looking at multi-instanc
 --------
 
 Sophie - Working on NE results with re-solution.
+
+20240830
+--------
+
+Sophie - Making the writing of the reaction rates in the HDF5 file an option and working in parallel.
