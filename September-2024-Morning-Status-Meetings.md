@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continuing on writing rates in HDF5 file in parallel.
+
+20240904
+--------
+
+Sophie - Finishing on writing rates in HDF5 file in parallel, checking NE re-solution data with different sinks.
