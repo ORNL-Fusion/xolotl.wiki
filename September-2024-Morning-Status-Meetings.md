@@ -9,3 +9,8 @@ Sophie - Continuing on writing rates in HDF5 file in parallel.
 --------
 
 Sophie - Finishing on writing rates in HDF5 file in parallel, checking NE re-solution data with different sinks.
+
+20240906
+--------
+
+Sophie - Cleaning up the NE draft to share it.
