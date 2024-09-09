@@ -14,3 +14,8 @@ Sophie - Finishing on writing rates in HDF5 file in parallel, checking NE re-sol
 --------
 
 Sophie - Cleaning up the NE draft to share it.
+
+20240909
+--------
+
+Sophie - Continuing on the NE draft.
