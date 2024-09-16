@@ -19,3 +19,8 @@ Sophie - Cleaning up the NE draft to share it.
 --------
 
 Sophie - Continuing on the NE draft.
+
+20240916
+--------
+
+Sophie - Working on articles and proposals.
