@@ -24,3 +24,8 @@ Sophie - Continuing on the NE draft.
 --------
 
 Sophie - Working on articles and proposals.
+
+20240917
+--------
+
+Sophie - Reviewing large bubble implementation of DT.
