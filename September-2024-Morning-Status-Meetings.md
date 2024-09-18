@@ -29,3 +29,8 @@ Sophie - Working on articles and proposals.
 --------
 
 Sophie - Reviewing large bubble implementation of DT.
+
+20240918
+--------
+
+Sophie - Looking at the multi-instances restart and working on the NE paper.
