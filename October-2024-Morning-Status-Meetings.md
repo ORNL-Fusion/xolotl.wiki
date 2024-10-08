@@ -1,0 +1,11 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of October 2024.
+
+20241007
+--------
+
+Sophie - Looking at collapsing runs with IPS.
+
+20241008
+--------
+
+Sophie - Looking at large bubble portion in high flux helium runs for undergrads.
