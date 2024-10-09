@@ -9,3 +9,8 @@ Sophie - Looking at collapsing runs with IPS.
 --------
 
 Sophie - Looking at large bubble portion in high flux helium runs for undergrads.
+
+20241009
+--------
+
+Sophie - Adding physics to T91 model.
