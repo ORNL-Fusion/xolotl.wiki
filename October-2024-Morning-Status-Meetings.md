@@ -14,3 +14,8 @@ Sophie - Looking at large bubble portion in high flux helium runs for undergrads
 --------
 
 Sophie - Adding physics to T91 model.
+
+20241014
+--------
+
+Sophie - Working on self-diffusivity in UO2.
