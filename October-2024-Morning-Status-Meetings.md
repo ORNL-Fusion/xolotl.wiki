@@ -19,3 +19,8 @@ Sophie - Adding physics to T91 model.
 --------
 
 Sophie - Working on self-diffusivity in UO2.
+
+20241015
+--------
+
+Sophie - Continuing on self-diffusivity in UO2 and ARC data.
