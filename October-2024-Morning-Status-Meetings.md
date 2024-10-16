@@ -24,3 +24,8 @@ Sophie - Working on self-diffusivity in UO2.
 --------
 
 Sophie - Continuing on self-diffusivity in UO2 and ARC data.
+
+20241016
+--------
+
+Sophie - Working on traps for T91.
