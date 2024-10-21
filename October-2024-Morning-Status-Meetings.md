@@ -34,3 +34,8 @@ Sophie - Working on traps for T91.
 --------
 
 Sophie - Working on grouping for PSI.
+
+20241021
+--------
+
+Sophie - Continuing grouping for PSI.
