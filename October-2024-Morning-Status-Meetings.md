@@ -39,3 +39,8 @@ Sophie - Working on grouping for PSI.
 --------
 
 Sophie - Continuing grouping for PSI.
+
+20241022
+--------
+
+Sophie - Installing new code on Perlmutter.
