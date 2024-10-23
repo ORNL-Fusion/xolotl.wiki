@@ -44,3 +44,8 @@ Sophie - Continuing grouping for PSI.
 --------
 
 Sophie - Installing new code on Perlmutter.
+
+20241023
+--------
+
+Sophie - Looking at segfault in saving rates in HDF5.
