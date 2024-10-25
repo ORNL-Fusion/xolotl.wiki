@@ -49,3 +49,8 @@ Sophie - Installing new code on Perlmutter.
 --------
 
 Sophie - Looking at segfault in saving rates in HDF5.
+
+20241025
+--------
+
+Sophie - Continuing on the segfault.
