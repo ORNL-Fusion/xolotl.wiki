@@ -54,3 +54,8 @@ Sophie - Looking at segfault in saving rates in HDF5.
 --------
 
 Sophie - Continuing on the segfault.
+
+20241028
+--------
+
+Sophie - Updating the wiki on how to install Xolotl.
