@@ -4,6 +4,7 @@ shell you will have to modify the commands accordingly.
 
 * [Prerequisites](#prerequisites)
 * [Building Xolotl](#building-xolotl)
+* [Quick-Start](#quick-start)
 * [Building Dependencies](#building-dependencies)
   * [PETSc](#petsc)
   * [plsm](#plsm)
@@ -60,6 +61,32 @@ make
 **NOTE:** If you get an error while linking some of the tests referring to
 `vtable` (which can happen with a macOS) try using the
 `-DXolotl_INCLUDE_RN_TPP_FILES=ON` CMake option.
+
+# Quick Start
+Basic dependencies can be obtained from [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html):
+```
+conda create -n xolotl
+conda activate xolotl
+conda install cmake bzip2 openmpi openmpi-mpicc openmpi-mpicxx python
+```
+Then PETSc can take care of the remainder:
+```
+cd /opt
+git clone https://gitlab.com/petsc/petsc.git
+cd $HOME
+git clone https://github.com/ORNL-Fusion/xolotl xolotl-source
+cd xolotl-source/scripts
+chmod u+x build_petsc.sh
+./build_petsc.sh --prefix=/opt/petsc-install --petsc-dir=/opt/petsc --get-boost --get-hdf5
+```
+And install Xolotl:
+```
+cd $HOME
+mkdir xolotl-build
+cd xolotl-build
+cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=/opt/petsc-install ../xolotl-source/
+make
+```
 
 # Building Dependencies
 
