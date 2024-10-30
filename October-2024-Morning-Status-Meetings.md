@@ -59,3 +59,8 @@ Sophie - Continuing on the segfault.
 --------
 
 Sophie - Updating the wiki on how to install Xolotl.
+
+20241030
+--------
+
+Sophie - Merging the new time stepper in the alphaZr branch.
