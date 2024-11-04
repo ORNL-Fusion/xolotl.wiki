@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on NE paper.
+
+20241104
+--------
+
+Sophie - Fixing the segfault with large bubble He-D.
