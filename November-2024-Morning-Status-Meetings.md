@@ -9,3 +9,8 @@ Sophie - Working on NE paper.
 --------
 
 Sophie - Fixing the segfault with large bubble He-D.
+
+20241108
+--------
+
+Sophie - Setting up Centipede input files.
