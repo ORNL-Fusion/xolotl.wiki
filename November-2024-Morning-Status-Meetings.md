@@ -14,3 +14,8 @@ Sophie - Fixing the segfault with large bubble He-D.
 --------
 
 Sophie - Setting up Centipede input files.
+
+20241111
+--------
+
+Sophie - Looking at issue with mulit-instances and PETSc option matchstep.
