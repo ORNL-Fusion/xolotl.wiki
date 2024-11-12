@@ -19,3 +19,8 @@ Sophie - Setting up Centipede input files.
 --------
 
 Sophie - Looking at issue with mulit-instances and PETSc option matchstep.
+
+20241112
+--------
+
+Sophie - Working on multi-instances paper and enforcing H to V ratio in large bubble model.
