@@ -24,3 +24,8 @@ Sophie - Looking at issue with mulit-instances and PETSc option matchstep.
 --------
 
 Sophie - Working on multi-instances paper and enforcing H to V ratio in large bubble model.
+
+20241113
+--------
+
+Sophie - Running multi-instances performances on ISAAC.
