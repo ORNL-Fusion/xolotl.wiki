@@ -29,3 +29,8 @@ Sophie - Working on multi-instances paper and enforcing H to V ratio in large bu
 --------
 
 Sophie - Running multi-instances performances on ISAAC.
+
+20241115
+--------
+
+Sophie - Making plans for multi-instance paper.
