@@ -34,3 +34,8 @@ Sophie - Running multi-instances performances on ISAAC.
 --------
 
 Sophie - Making plans for multi-instance paper.
+
+20241118
+--------
+
+Sophie - Continuing on multi-instances paper.
