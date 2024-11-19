@@ -39,3 +39,8 @@ Sophie - Making plans for multi-instance paper.
 --------
 
 Sophie - Continuing on multi-instances paper.
+
+20241119
+--------
+
+Sophie - Installing Xolotl with CUDA back-end on ISAAC.
