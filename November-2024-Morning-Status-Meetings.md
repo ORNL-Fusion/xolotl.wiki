@@ -44,3 +44,8 @@ Sophie - Continuing on multi-instances paper.
 --------
 
 Sophie - Installing Xolotl with CUDA back-end on ISAAC.
+
+20241120
+--------
+
+Sophie - Gathering time data for multi-instances paper.
