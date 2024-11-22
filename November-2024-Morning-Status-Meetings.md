@@ -49,3 +49,8 @@ Sophie - Installing Xolotl with CUDA back-end on ISAAC.
 --------
 
 Sophie - Gathering time data for multi-instances paper.
+
+20241122
+--------
+
+Sophie - Fixing CUDA backend for AlphaZr.
