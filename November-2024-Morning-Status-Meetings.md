@@ -54,3 +54,8 @@ Sophie - Gathering time data for multi-instances paper.
 --------
 
 Sophie - Fixing CUDA backend for AlphaZr.
+
+20241125
+--------
+
+Sophie - Continuing on CUDA backend for AlphaZr.
