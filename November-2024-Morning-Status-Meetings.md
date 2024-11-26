@@ -59,3 +59,8 @@ Sophie - Fixing CUDA backend for AlphaZr.
 --------
 
 Sophie - Continuing on CUDA backend for AlphaZr.
+
+20241126
+--------
+
+Sophie - Continuing on CUDA backend for AlphaZr.
