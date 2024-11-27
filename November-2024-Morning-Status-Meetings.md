@@ -64,3 +64,8 @@ Sophie - Continuing on CUDA backend for AlphaZr.
 --------
 
 Sophie - Continuing on CUDA backend for AlphaZr.
+
+20241127
+--------
+
+Sophie - Continuing on CUDA backend for AlphaZr.
