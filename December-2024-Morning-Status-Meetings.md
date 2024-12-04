@@ -4,3 +4,13 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Checking NE data from centipede and OMP scaling on ISAAC.
+
+20241203
+--------
+
+Sophie - Continuing on CUDA backend.
+
+20241204
+--------
+
+Sophie - Testing OMP scaling on ISAAC with NE case.
