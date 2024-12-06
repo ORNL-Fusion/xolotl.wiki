@@ -14,3 +14,8 @@ Sophie - Continuing on CUDA backend.
 --------
 
 Sophie - Testing OMP scaling on ISAAC with NE case.
+
+20241206
+--------
+
+Sophie - Working on CUDA backend giving different results.
