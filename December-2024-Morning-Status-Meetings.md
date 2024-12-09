@@ -19,3 +19,8 @@ Sophie - Testing OMP scaling on ISAAC with NE case.
 --------
 
 Sophie - Working on CUDA backend giving different results.
+
+20241209
+--------
+
+Sophie - Working on matchstep issue with multi-instance.
