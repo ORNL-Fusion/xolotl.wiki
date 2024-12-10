@@ -24,3 +24,8 @@ Sophie - Working on CUDA backend giving different results.
 --------
 
 Sophie - Working on matchstep issue with multi-instance.
+
+20241210
+--------
+
+Sophie - Comparing multi and single instance timings.
