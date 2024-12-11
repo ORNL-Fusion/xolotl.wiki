@@ -29,3 +29,8 @@ Sophie - Working on matchstep issue with multi-instance.
 --------
 
 Sophie - Comparing multi and single instance timings.
+
+20241211
+--------
+
+Sophie - Preparing slides for 800H meeting and looking at why multi instances results in 1D don't match single instance.
