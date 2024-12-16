@@ -39,3 +39,8 @@ Sophie - Preparing slides for 800H meeting and looking at why multi instances re
 --------
 
 Sophie - Looking at AlphaZr results from coupling.
+
+20241216
+--------
+
+Sophie - Thinking about WEST experiments and testing multi-instances with matchstep option.
