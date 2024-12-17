@@ -44,3 +44,8 @@ Sophie - Looking at AlphaZr results from coupling.
 --------
 
 Sophie - Thinking about WEST experiments and testing multi-instances with matchstep option.
+
+20241217
+--------
+
+Sophie - WEST meeting.
