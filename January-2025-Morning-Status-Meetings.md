@@ -9,3 +9,8 @@ Sophie - Happy New Year! Comparing rates and results for NE self-diffusion with 
 --------
 
 Sophie - Working on updated cascade overlap model.
+
+20250106
+--------
+
+Sophie - Continuing on the updated cascade overlap model. Trying to profile PETSc.
