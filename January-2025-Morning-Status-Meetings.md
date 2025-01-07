@@ -14,3 +14,8 @@ Sophie - Working on updated cascade overlap model.
 --------
 
 Sophie - Continuing on the updated cascade overlap model. Trying to profile PETSc.
+
+20250107
+--------
+
+Sophie - Looking at the sink term in NE. Continuing on cascade overlap.
