@@ -19,3 +19,8 @@ Sophie - Continuing on the updated cascade overlap model. Trying to profile PETS
 --------
 
 Sophie - Looking at the sink term in NE. Continuing on cascade overlap.
+
+20250108
+--------
+
+Sophie - Looking at a few more reaction for alphaZr single size. Optimizing cascade overlap.
