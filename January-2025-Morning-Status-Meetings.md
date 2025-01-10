@@ -23,4 +23,9 @@ Sophie - Looking at the sink term in NE. Continuing on cascade overlap.
 20250108
 --------
 
-Sophie - Looking at a few more reaction for alphaZr single size. Optimizing cascade overlap.
+Sophie - Looking at a few more reactions for alphaZr single size. Optimizing cascade overlap.
+
+20250110
+--------
+
+Sophie - Optimizing cascade overlap. Testing multi-instances with matchstep option.
