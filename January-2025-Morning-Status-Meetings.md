@@ -29,3 +29,8 @@ Sophie - Looking at a few more reactions for alphaZr single size. Optimizing cas
 --------
 
 Sophie - Optimizing cascade overlap. Testing multi-instances with matchstep option.
+
+20250113
+--------
+
+Sophie - Continuing on optimizing cascade overlap. Running NE simulations with bubble.
