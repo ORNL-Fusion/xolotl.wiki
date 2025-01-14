@@ -34,3 +34,8 @@ Sophie - Optimizing cascade overlap. Testing multi-instances with matchstep opti
 --------
 
 Sophie - Continuing on optimizing cascade overlap. Running NE simulations with bubble.
+
+20250114
+--------
+
+Sophie - Running NE simulations with bubble, writing summitPlus report.
