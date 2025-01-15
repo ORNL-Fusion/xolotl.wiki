@@ -39,3 +39,8 @@ Sophie - Continuing on optimizing cascade overlap. Running NE simulations with b
 --------
 
 Sophie - Running NE simulations with bubble, writing summitPlus report.
+
+20250115
+--------
+
+Sophie - Writing summitPlus report.
