@@ -44,3 +44,8 @@ Sophie - Running NE simulations with bubble, writing summitPlus report.
 --------
 
 Sophie - Writing summitPlus report.
+
+20250117
+--------
+
+Sophie - Working on NE simulations with bubbles.
