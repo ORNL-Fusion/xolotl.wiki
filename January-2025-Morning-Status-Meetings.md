@@ -49,3 +49,8 @@ Sophie - Writing summitPlus report.
 --------
 
 Sophie - Working on NE simulations with bubbles.
+
+20250121
+--------
+
+Sophie - Figuring out segfault on Isaac for 800H cascade overlap model.
