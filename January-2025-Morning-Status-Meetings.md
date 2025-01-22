@@ -54,3 +54,8 @@ Sophie - Working on NE simulations with bubbles.
 --------
 
 Sophie - Figuring out segfault on Isaac for 800H cascade overlap model.
+
+20250122
+--------
+
+Sophie - Making PSI EOS compatible with a temperature ramp. 
