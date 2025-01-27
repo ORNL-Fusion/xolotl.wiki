@@ -64,3 +64,8 @@ Sophie - Making PSI EOS compatible with a temperature ramp.
 --------
 
 Sophie - Looking at data for large bubble with H.
+
+20250127
+--------
+
+Sophie - Looking at data for large bubble with H, and why simulations are not working for low flux experiments and mTM.
