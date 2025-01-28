@@ -69,3 +69,8 @@ Sophie - Looking at data for large bubble with H.
 --------
 
 Sophie - Looking at data for large bubble with H, and why simulations are not working for low flux experiments and mTM.
+
+20250128
+--------
+
+Sophie - Looking at data for large bubble with H, checking mass balance for 800H.
