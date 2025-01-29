@@ -74,3 +74,8 @@ Sophie - Looking at data for large bubble with H, and why simulations are not wo
 --------
 
 Sophie - Looking at data for large bubble with H, checking mass balance for 800H.
+
+20250129
+--------
+
+Sophie - Looking at data for large bubble with H, and alphaZr.
