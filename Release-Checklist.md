@@ -3,6 +3,7 @@
 Pre-release (on `develop`):
 - Check that PETSc submodule is set to appropriate version
 - Is CI passing?
+- Run benchmark tests
 - Update Xolotl `VERSION` in `CMakeLists.txt`
 - Check dependency version requirements in calls to `find_package`
 - Update `README.md` if necessary
