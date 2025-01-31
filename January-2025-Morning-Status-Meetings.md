@@ -79,3 +79,8 @@ Sophie - Looking at data for large bubble with H, checking mass balance for 800H
 --------
 
 Sophie - Looking at data for large bubble with H, and alphaZr.
+
+20250131
+--------
+
+Sophie - Continuing on alphaZr data and 800H mass balance.
