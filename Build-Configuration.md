@@ -26,7 +26,7 @@ system. On Red Hat-based systems, this is as simple as running `yum install
 cmake` or `dnf install cmake` as root.  CMake version higher than 3.13 is
 required.
 
-Xolotl also requires (partial) C++17 support, which is available since GCC 9.0
+Xolotl also requires C++17 support, which is available since GCC 9.0
 (if you prefer to use other compilers, Xolotl has been tested with Clang, and
 Intel compilers, check also
 [Kokkos](https://github.com/kokkos/kokkos/wiki/Compiling#41-general-information)
@@ -69,7 +69,27 @@ conda create -n xolotl
 conda activate xolotl
 conda install cmake bzip2 openmpi openmpi-mpicc openmpi-mpicxx python
 ```
-Then PETSc can take care of the remainder:
+Then PETSc can take care of the remainder. As of Xolotl v3.1, it is recommended to let the 
+Xolotl CMake configure step drive the dependency builds.
+```
+cd $HOME
+git clone https://github.com/ORNL-Fusion/xolotl $HOME/xolotl-source
+mkdir $HOME/xolotl-build
+cd $HOME/xolotl-build
+cmake \
+    -DXolotl_BUILD_PETSC=ON \
+    [-DXolotl_ENABLE_CUDA=ON | -DXolotl_ENABLE_OPENMP=ON] \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_INSTALL_PREFIX=$HOME/xolotl-build/install \
+    $HOME/xolotl-source/
+make
+make test
+make install
+```
+Of course, you can still install all of the dependencies separately. Just note that Xolotl
+requires PETSc to be configured with Kokkos and KokkosKernels. Either use or reference our
+[PETSc Build Script](#petsc-build-script) as shown in this example:
+
 ```
 cd /opt
 git clone https://gitlab.com/petsc/petsc.git
@@ -92,15 +112,15 @@ make
 
 The following dependencies must be available in order for Xolotl to compile.
 
-- PETSc (built with Kokkos and Kokkos Kernels)
+- PETSc (>3.22; built with Kokkos and KokkosKernels)
   - see [below](#petsc-build-script)
-- Kokkos (>3.2)
+- Kokkos (>4.4)
 - Boost
   - Program Options
   - Log
   - Test (if building tests)
 - HDF5 (parallel)
-- plsm
+- plsm (>2.0)
   - see [below](#plsm)
 
 ## PETSc
