@@ -19,4 +19,4 @@ This is a list of publications using Xolotl:
 - Muntaha et al., **Impact of grain boundary and surface diffusion on predicted fission gas bubble behavior and release in UO2 fuel,** [Journal of Nuclear Materials, 2024](https://doi.org/10.1016/j.jnucmat.2024.155032)
 - Lasa et al., **Exploring the effect of ELM and code-coupling frequencies on plasma and material modeling of dynamic recycling in divertors,** [Nuclear Fusion, 2024](https://doi.org/10.1088/1741-4326/ad4894)
 - Lasa et al., **Multi-physics modeling of tungsten collector probe samples during the WEST C4 He campaign,** [Nuclear Fusion, 2024](https://doi.org/10.1088/1741-4326/ad6c5b)
-- March-Rico et al., **Atomistically-informed cluster dynamics modeling of concurrent interstitial and vacancy a-loop evolution in irradiated alpha-zirconium,** [Acta Materialia, 2024](https://doi.org/10.1016/j.actamat.2025.120777)
+- March-Rico et al., **Atomistically-informed cluster dynamics modeling of concurrent interstitial and vacancy a-loop evolution in irradiated alpha-zirconium,** [Acta Materialia, 2025](https://doi.org/10.1016/j.actamat.2025.120777)
