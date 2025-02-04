@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Reviewing large bubble model with hydrogen. Continuing on AlphaZr small concentrations in HDF5 file.
+
+20250204
+--------
+
+Sophie - Reactivating Xolotl google group.
