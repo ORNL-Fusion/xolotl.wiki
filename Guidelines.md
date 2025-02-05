@@ -9,6 +9,8 @@ This page presents different guidelines that Xolotl developers should follow. Th
 * [Documentation](#documentation)
 * [Problem or Question](#problem-or-question)
 
+For admins, here is the [release checklist](https://github.com/ORNL-Fusion/xolotl/wiki/Release-Checklist). 
+
 Git
 -----
 
