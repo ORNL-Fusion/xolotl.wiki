@@ -20,5 +20,5 @@ Release:
   - Link to the appropriate milestone issue
 
 Post-release:
-- Update Wiki if necessary
+- Update Wiki if necessary (update the link to the latest release at least)
   - Check [this page](https://github.com/ORNL-Fusion/xolotl/wiki/Parameter-File) against params in help output
