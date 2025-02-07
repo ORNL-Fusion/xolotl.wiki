@@ -14,3 +14,8 @@ Sophie - Reactivating Xolotl google group.
 --------
 
 Sophie - Continuing on Google Group.
+
+20250207
+--------
+
+Sophie - Investigating segfault with openMP in 800H.
