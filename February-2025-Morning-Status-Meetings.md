@@ -19,3 +19,8 @@ Sophie - Continuing on Google Group.
 --------
 
 Sophie - Investigating segfault with openMP in 800H.
+
+20250210
+--------
+
+Sophie - Updating the re-crystallization branch.
