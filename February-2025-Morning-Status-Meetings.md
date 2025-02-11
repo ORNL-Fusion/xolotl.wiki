@@ -24,3 +24,8 @@ Sophie - Investigating segfault with openMP in 800H.
 --------
 
 Sophie - Updating the re-crystallization branch.
+
+20250211
+--------
+
+Sophie - Look at small concentrations in HDF5 for multi Xolotl alpha Zr, adding discussions to gitHub.
