@@ -29,3 +29,8 @@ Sophie - Updating the re-crystallization branch.
 --------
 
 Sophie - Look at small concentrations in HDF5 for multi Xolotl alpha Zr, adding discussions to gitHub.
+
+20250212
+--------
+
+Sophie - Truncating the slab for ARC simulations. Looking at large bubble data from undergrads.
