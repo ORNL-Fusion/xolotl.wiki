@@ -34,3 +34,8 @@ Sophie - Look at small concentrations in HDF5 for multi Xolotl alpha Zr, adding 
 --------
 
 Sophie - Truncating the slab for ARC simulations. Looking at large bubble data from undergrads.
+
+20250214
+--------
+
+Sophie - Looking for view of view in the recrystallization branch.
