@@ -39,3 +39,8 @@ Sophie - Truncating the slab for ARC simulations. Looking at large bubble data f
 --------
 
 Sophie - Looking for view of view in the recrystallization branch.
+
+20250217
+--------
+
+Sophie - Running the NE simulations with the correct sink term.
