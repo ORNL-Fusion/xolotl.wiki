@@ -49,3 +49,8 @@ Sophie - Running the NE simulations with the correct sink term.
 --------
 
 Sophie - Testing the cascade overlap model in 800H.
+
+20250219
+--------
+
+Sophie - Running the NE simulations with full phasespace. Checking the status of T91.
