@@ -54,3 +54,8 @@ Sophie - Testing the cascade overlap model in 800H.
 --------
 
 Sophie - Running the NE simulations with full phasespace. Checking the status of T91.
+
+20250221
+--------
+
+Sophie - Gathering data from 800H. Running the full simulation for NE.
