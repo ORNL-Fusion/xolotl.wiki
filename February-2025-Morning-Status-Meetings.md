@@ -59,3 +59,8 @@ Sophie - Running the NE simulations with full phasespace. Checking the status of
 --------
 
 Sophie - Gathering data from 800H. Running the full simulation for NE.
+
+20250224
+--------
+
+Sophie - Testing having one peak for mTM in low flux He experiments.
