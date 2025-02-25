@@ -64,3 +64,8 @@ Sophie - Gathering data from 800H. Running the full simulation for NE.
 --------
 
 Sophie - Testing having one peak for mTM in low flux He experiments.
+
+20250225
+--------
+
+Sophie - Starting on T91.
