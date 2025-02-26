@@ -69,3 +69,8 @@ Sophie - Testing having one peak for mTM in low flux He experiments.
 --------
 
 Sophie - Starting on T91.
+
+20250226
+--------
+
+Sophie - Continuing on T91, adding traps for He.
