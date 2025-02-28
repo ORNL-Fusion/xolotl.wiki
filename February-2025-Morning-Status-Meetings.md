@@ -74,3 +74,8 @@ Sophie - Starting on T91.
 --------
 
 Sophie - Continuing on T91, adding traps for He.
+
+20250228
+--------
+
+Sophie - Continuing to add traps in T91.
