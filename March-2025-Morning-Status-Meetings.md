@@ -9,3 +9,8 @@ Sophie - Finishing the implementation of traps in T91. Running the test simulati
 --------
 
 Sophie - Making plots for NE paper. Testing strong overlap effect in 800H.
+
+20250305
+--------
+
+Sophie - Looking at He-H large bubble results. Using neutron conditions for 800H and looking at rates.
