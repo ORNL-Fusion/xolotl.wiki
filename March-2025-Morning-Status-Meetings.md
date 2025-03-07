@@ -14,3 +14,8 @@ Sophie - Making plots for NE paper. Testing strong overlap effect in 800H.
 --------
 
 Sophie - Looking at He-H large bubble results. Using neutron conditions for 800H and looking at rates.
+
+20250307
+--------
+
+Sophie - Working on 800H and T91 for next week meeting. 
