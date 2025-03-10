@@ -19,3 +19,8 @@ Sophie - Looking at He-H large bubble results. Using neutron conditions for 800H
 --------
 
 Sophie - Working on 800H and T91 for next week meeting. 
+
+20250310
+--------
+
+Sophie - Making 800H presentation.
