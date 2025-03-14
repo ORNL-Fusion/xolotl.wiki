@@ -24,3 +24,8 @@ Sophie - Working on 800H and T91 for next week meeting.
 --------
 
 Sophie - Making 800H presentation.
+
+20250314
+--------
+
+Sophie - Making poster for OSSFE.
