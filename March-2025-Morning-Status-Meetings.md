@@ -39,3 +39,8 @@ Sophie - Working on Xolotl-MOOSE code.
 --------
 
 Sophie - Testing iron case.
+
+20250321
+--------
+
+Sophie - Working on grouping for iron case and making TMS presentations.
