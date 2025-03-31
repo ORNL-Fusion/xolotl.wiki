@@ -44,3 +44,8 @@ Sophie - Testing iron case.
 --------
 
 Sophie - Working on grouping for iron case and making TMS presentations.
+
+20250331
+--------
+
+Sophie - Continuing on iron case, checking binding energies.
