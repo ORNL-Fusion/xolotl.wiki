@@ -9,3 +9,8 @@ Sophie - Running UO2 Xe simulations.
 --------
 
 Sophie - Continuing on updating the MOOSE coupling code.
+
+20250404
+--------
+
+Sophie - Initialize the Xe concentrations at thermal equilibrium for UO2 cases.
