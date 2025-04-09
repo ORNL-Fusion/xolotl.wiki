@@ -3,7 +3,6 @@ the commands were written for a bash shell, if you are using another type of
 shell you will have to modify the commands accordingly. 
 
 * [Prerequisites](#prerequisites)
-* [Building Xolotl](#building-xolotl)
 * [Quick-Start](#quick-start)
 * [Building Dependencies](#building-dependencies)
   * [PETSc](#petsc)
@@ -33,35 +32,6 @@ Intel compilers, check also
 page), as well as a MPI compiler ([MPICH](https://www.mpich.org/),
 [Open MPI](https://www.open-mpi.org/), etc.).
 
-# Building Xolotl
-
-First things first, let's clone the git repository with:
-
-```
-git clone https://github.com/ORNL-Fusion/xolotl $HOME/xolotl-source
-```
-
-Now, assuming you have all of the dependencies for Xolotl built and a good C++17
-compiler, Xolotl itself is quite easy to build. If you do not have all of the
-dependencies, check out the next section.
-
-Create a directory in which you want to build Xolotl (for instance
-`$HOME/xolotl-build`) and change into it. It can be any directory except for the
-source directory (which is `$HOME/xolotl-source/`). From inside the build
-directory run the following commands:
-
-```
-cmake \
-    -DCMAKE_BUILD_TYPE=Release \
-    -DCMAKE_PREFIX_PATH=/opt/petsc-install \
-    $HOME/xolotl-source/
-make
-```
-
-**NOTE:** If you get an error while linking some of the tests referring to
-`vtable` (which can happen with a macOS) try using the
-`-DXolotl_INCLUDE_RN_TPP_FILES=ON` CMake option.
-
 # Quick Start
 Basic dependencies can be obtained from [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html):
 ```
@@ -86,6 +56,12 @@ make
 make test
 make install
 ```
+
+**NOTE:** If you get an error while linking some of the tests referring to
+`vtable` (which can happen with a macOS) try using the
+`-DXolotl_INCLUDE_RN_TPP_FILES=ON` CMake option.
+
+
 Of course, you can still install all of the dependencies separately. Just note that Xolotl
 requires PETSc to be configured with Kokkos and KokkosKernels. Either use or reference our
 [PETSc Build Script](#petsc-build-script) as shown in this example:
