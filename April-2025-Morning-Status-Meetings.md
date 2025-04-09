@@ -19,3 +19,8 @@ Sophie - Initialize the Xe concentrations at thermal equilibrium for UO2 cases.
 --------
 
 Sophie - Working on iron case.
+
+20250409
+--------
+
+Sophie - Continuing on the NE paper.
