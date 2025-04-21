@@ -44,3 +44,8 @@ Sophie - Continuing on MOOSE coupling code.
 --------
 
 Sophie - Continuing on 800H single size model.
+
+20250421
+--------
+
+Sophie - Working on the NE Xe diffusion simulations.
