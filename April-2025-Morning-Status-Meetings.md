@@ -49,3 +49,8 @@ Sophie - Continuing on 800H single size model.
 --------
 
 Sophie - Working on the NE Xe diffusion simulations.
+
+20250423
+--------
+
+Sophie - Writing draft of large bubble paper.
