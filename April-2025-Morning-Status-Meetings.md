@@ -54,3 +54,8 @@ Sophie - Working on the NE Xe diffusion simulations.
 --------
 
 Sophie - Writing draft of large bubble paper.
+
+20250428
+--------
+
+Sophie - Looking at Spectra-PKA.
