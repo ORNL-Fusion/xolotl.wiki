@@ -59,3 +59,8 @@ Sophie - Writing draft of large bubble paper.
 --------
 
 Sophie - Looking at Spectra-PKA.
+
+20250430
+--------
+
+Sophie - Continuing on large bubble paper.
