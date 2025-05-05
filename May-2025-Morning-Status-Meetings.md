@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on the NE paper.
+
+20250505
+--------
+
+Sophie - Working on large bubble paper and coupling code.
