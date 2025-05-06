@@ -9,3 +9,8 @@ Sophie - Working on the NE paper.
 --------
 
 Sophie - Working on large bubble paper and coupling code.
+
+20250506
+--------
+
+Sophie - Working on the coupling code and spectra-pka.
