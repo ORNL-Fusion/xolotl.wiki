@@ -14,3 +14,8 @@ Sophie - Working on large bubble paper and coupling code.
 --------
 
 Sophie - Working on the coupling code and spectra-pka.
+
+20250507
+--------
+
+Sophie - Continuing on the coupling code and spectra-pka.
