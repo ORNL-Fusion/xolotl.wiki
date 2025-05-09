@@ -19,3 +19,8 @@ Sophie - Working on the coupling code and spectra-pka.
 --------
 
 Sophie - Continuing on the coupling code and spectra-pka.
+
+20250509
+--------
+
+Sophie - Finishing the PFMC poster. Continuing on coupling code.
