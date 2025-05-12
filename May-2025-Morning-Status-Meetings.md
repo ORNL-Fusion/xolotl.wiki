@@ -24,3 +24,8 @@ Sophie - Continuing on the coupling code and spectra-pka.
 --------
 
 Sophie - Finishing the PFMC poster. Continuing on coupling code.
+
+20250512
+--------
+
+Sophie - Looking at W cascade data.
