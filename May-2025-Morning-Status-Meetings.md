@@ -29,3 +29,8 @@ Sophie - Finishing the PFMC poster. Continuing on coupling code.
 --------
 
 Sophie - Looking at W cascade data.
+
+20250513
+--------
+
+Sophie - Continuing on W source term, looking at NE Xe diffusion cases.
