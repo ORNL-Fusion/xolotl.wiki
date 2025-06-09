@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on NE Xe diffusion cases.
+
+20250609
+--------
+
+Sophie - Fixing Xolotl stable installation on ubuntu.
