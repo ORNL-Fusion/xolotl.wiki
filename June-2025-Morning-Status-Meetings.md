@@ -9,3 +9,8 @@ Sophie - Working on NE Xe diffusion cases.
 --------
 
 Sophie - Fixing Xolotl stable installation on ubuntu.
+
+20250610
+--------
+
+Sophie - Merging stable into the 800H branch.
