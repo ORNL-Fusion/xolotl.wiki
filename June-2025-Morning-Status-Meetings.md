@@ -14,3 +14,8 @@ Sophie - Fixing Xolotl stable installation on ubuntu.
 --------
 
 Sophie - Merging stable into the 800H branch.
+
+20250611
+--------
+
+Sophie - Continuing single size bubble implementation in 800H.
