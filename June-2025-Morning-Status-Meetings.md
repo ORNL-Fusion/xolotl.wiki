@@ -19,3 +19,8 @@ Sophie - Merging stable into the 800H branch.
 --------
 
 Sophie - Continuing single size bubble implementation in 800H.
+
+20250613
+--------
+
+Sophie - Continuing single size bubble implementation in 800H.
