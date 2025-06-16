@@ -24,3 +24,8 @@ Sophie - Continuing single size bubble implementation in 800H.
 --------
 
 Sophie - Continuing single size bubble implementation in 800H.
+
+20250616
+--------
+
+Sophie - Continuing single size bubble implementation in 800H and Xe self diffusivity.
