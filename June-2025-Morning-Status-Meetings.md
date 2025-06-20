@@ -34,3 +34,13 @@ Sophie - Continuing single size bubble implementation in 800H and Xe self diffus
 --------
 
 Sophie - Continuing on single size void implementation in 800H and coupling code installation on HPC.
+
+20250618
+--------
+
+Sophie - Running Xe case in NE with degeneracy.
+
+20250620
+--------
+
+Sophie - Testing the single size void implementation.
