@@ -54,3 +54,8 @@ Sophie - Continuing on testing the single size void implementation.
 --------
 
 Sophie - Working on large bubble paper and adding I+Void reactions to SSBM in 800H.
+
+20250625
+--------
+
+Sophie - Cleaning up the void SSBM in 800H.
