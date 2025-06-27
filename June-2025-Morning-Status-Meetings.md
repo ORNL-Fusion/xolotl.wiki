@@ -59,3 +59,8 @@ Sophie - Working on large bubble paper and adding I+Void reactions to SSBM in 80
 --------
 
 Sophie - Cleaning up the void SSBM in 800H.
+
+20250627
+--------
+
+Sophie - Looking at capture radii implementation in AlphaZr.
