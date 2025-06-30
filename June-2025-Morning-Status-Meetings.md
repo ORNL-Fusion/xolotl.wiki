@@ -64,3 +64,8 @@ Sophie - Cleaning up the void SSBM in 800H.
 --------
 
 Sophie - Looking at capture radii implementation in AlphaZr.
+
+20250630
+--------
+
+Sophie - Continuing to improve the SSBM void model in 800H.
