@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on SSBM paper.
+
+20250702
+--------
+
+Sophie - Continuing on SSBM implementation in 800H and looking at H experiments in W.
