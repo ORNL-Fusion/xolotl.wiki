@@ -14,3 +14,8 @@ Sophie - Continuing on SSBM implementation in 800H and looking at H experiments 
 --------
 
 Sophie - Preparing presentation for naval meeting on T91 and precipitates.
+
+20250708
+--------
+
+Sophie - Continuing 800 SSBM implementation and testing installation of alphaZr on bitterroot.
