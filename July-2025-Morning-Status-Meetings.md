@@ -19,3 +19,8 @@ Sophie - Preparing presentation for naval meeting on T91 and precipitates.
 --------
 
 Sophie - Continuing 800 SSBM implementation and testing installation of alphaZr on bitterroot.
+
+20250709
+--------
+
+Sophie - Working on installation on Bitterroot and SSBM paper.
