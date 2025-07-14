@@ -24,3 +24,8 @@ Sophie - Continuing 800 SSBM implementation and testing installation of alphaZr 
 --------
 
 Sophie - Working on installation on Bitterroot and SSBM paper.
+
+20250714
+--------
+
+Sophie - Working on 800H and NE paper and simulations.
