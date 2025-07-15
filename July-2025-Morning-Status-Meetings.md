@@ -29,3 +29,8 @@ Sophie - Working on installation on Bitterroot and SSBM paper.
 --------
 
 Sophie - Working on 800H and NE paper and simulations.
+
+20250715
+--------
+
+Sophie - Generating neutron term for W irradiation.
