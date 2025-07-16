@@ -34,3 +34,8 @@ Sophie - Working on 800H and NE paper and simulations.
 --------
 
 Sophie - Generating neutron term for W irradiation.
+
+20250716
+--------
+
+Sophie - Continuing to generate neutron term for W irradiation.
