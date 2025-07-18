@@ -39,3 +39,8 @@ Sophie - Generating neutron term for W irradiation.
 --------
 
 Sophie - Continuing to generate neutron term for W irradiation, test the coupling code again.
+
+20250718
+--------
+
+Sophie - Cleaning NE figures, getting ready for a release.
