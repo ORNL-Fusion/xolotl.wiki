@@ -44,3 +44,8 @@ Sophie - Continuing to generate neutron term for W irradiation, test the couplin
 --------
 
 Sophie - Cleaning NE figures, getting ready for a release.
+
+202507121
+--------
+
+Sophie - Testing the coupling code on laptop and continuing the release process.
