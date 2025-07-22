@@ -45,7 +45,12 @@ Sophie - Continuing to generate neutron term for W irradiation, test the couplin
 
 Sophie - Cleaning NE figures, getting ready for a release.
 
-202507121
+20250721
 --------
 
 Sophie - Testing the coupling code on laptop and continuing the release process.
+
+20250722
+--------
+
+Sophie - Continuing the release process and 800H transform reaction in SSBM.
