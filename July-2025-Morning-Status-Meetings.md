@@ -54,3 +54,8 @@ Sophie - Testing the coupling code on laptop and continuing the release process.
 --------
 
 Sophie - Continuing the release process and 800H transform reaction in SSBM.
+
+20250723
+--------
+
+Sophie - Getting cuda backend to work on laptop, continuing on the 800H SSBM.
