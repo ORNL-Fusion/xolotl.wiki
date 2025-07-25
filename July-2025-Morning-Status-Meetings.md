@@ -59,3 +59,8 @@ Sophie - Continuing the release process and 800H transform reaction in SSBM.
 --------
 
 Sophie - Getting cuda backend to work on laptop, continuing on the 800H SSBM.
+
+20250725
+--------
+
+Sophie - Continuing on the 800H SSBM.
