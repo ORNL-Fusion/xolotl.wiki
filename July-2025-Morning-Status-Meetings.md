@@ -64,3 +64,8 @@ Sophie - Getting cuda backend to work on laptop, continuing on the 800H SSBM.
 --------
 
 Sophie - Continuing on the 800H SSBM.
+
+20250728
+--------
+
+Sophie - Writing NE paper and continuing on release.
