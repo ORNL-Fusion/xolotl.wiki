@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Checking radius discrepency in 800H SSBM implementation. Using spektra PKA for neutron irradiation in vanadium.
+
+20250804
+--------
+
+Sophie - Continuing to prepare the code release.
