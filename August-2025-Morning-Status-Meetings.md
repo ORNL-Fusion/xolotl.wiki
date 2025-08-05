@@ -9,3 +9,8 @@ Sophie - Checking radius discrepency in 800H SSBM implementation. Using spektra 
 --------
 
 Sophie - Continuing to prepare the code release.
+
+20250805
+--------
+
+Sophie - Continuing to prepare the code release, make a new branch for naval alloy.
