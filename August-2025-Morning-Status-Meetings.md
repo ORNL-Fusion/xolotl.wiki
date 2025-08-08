@@ -19,3 +19,8 @@ Sophie - Continuing to prepare the code release, make a new branch for naval all
 --------
 
 Sophie - Testing naval alloy branch, looking at adding single size to it.
+
+20250808
+--------
+
+Sophie - Continuing on naval alloy branch and making presentation.
