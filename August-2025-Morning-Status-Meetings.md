@@ -24,3 +24,8 @@ Sophie - Testing naval alloy branch, looking at adding single size to it.
 --------
 
 Sophie - Continuing on naval alloy branch and making presentation.
+
+20250811
+--------
+
+Sophie - Working on interstitial loop SSBM in 800H.
