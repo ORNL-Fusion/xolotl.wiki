@@ -29,3 +29,8 @@ Sophie - Continuing on naval alloy branch and making presentation.
 --------
 
 Sophie - Working on interstitial loop SSBM in 800H.
+
+20250812
+--------
+
+Sophie - Continuing on interstitial loops in 800H, working on NE paper.
