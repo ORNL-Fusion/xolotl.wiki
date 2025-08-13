@@ -34,3 +34,8 @@ Sophie - Working on interstitial loop SSBM in 800H.
 --------
 
 Sophie - Continuing on interstitial loops in 800H, working on NE paper.
+
+20250813
+--------
+
+Sophie - Testing cascade overlap V0 with SSBM, working on plsm segfault with CUDA.
