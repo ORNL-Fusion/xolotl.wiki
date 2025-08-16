@@ -37,7 +37,7 @@ Basic dependencies can be obtained from [Conda](https://docs.conda.io/projects/c
 ```
 conda create -n xolotl
 conda activate xolotl
-conda install cmake bzip2 openmpi openmpi-mpicc openmpi-mpicxx python
+conda install cmake bzip2 python=3.10 mpich mpich-mpicc mpich-mpicxx gcc=11.4.0
 ```
 Then PETSc can take care of the remainder. As of Xolotl v3.1, it is recommended to let the 
 Xolotl CMake configure step drive the dependency builds.
