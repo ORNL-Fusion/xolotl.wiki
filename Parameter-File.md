@@ -67,7 +67,7 @@ This page provides a description of the different key words/lines used in the in
 **interfaceLoc:** The value (in nm) of the interface location between two materials (-1000.0 nm by default).\
 **netParam:** This option allows the user to define the boundaries of the network. To do so, simply write the values in order maxHe/Xe/Basal maxD maxT maxV maxI.\
 **restartFile:** The HDF5 file to use for restart.\
-**process:** List of all the processes to use in the simulation (reaction, diff, advec, modifiedTM, movingSurface, bursting, attenuation, resolution, heterogeneous, sink, constant, noSolve).\
+**process:** List of all the processes to use in the simulation (reaction, diff, advec, modifiedTM, movingSurface, bursting, attenuation, resolution, heterogeneous, soret, sink, constant, noSolve).\
 **burstingDepth:** The depth (in nm) after which there is an exponential decrease in the probability of bursting (10.0 nm if nothing is specified).\
 **burstingFactor:** This option allows the user to set the factor used in computing the likelihood of a bursting event.\
 **material:** The material options are as follows: {W100, W110, W111, W211, Pulsed, Fuel, Fe, 800H, AlphaZr}.\
