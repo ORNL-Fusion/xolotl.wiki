@@ -39,3 +39,8 @@ Sophie - Continuing on interstitial loops in 800H, working on NE paper.
 --------
 
 Sophie - Testing cascade overlap V0 with SSBM, working on plsm segfault with CUDA.
+
+20250818
+--------
+
+Sophie - Working on hydrogen bubble growth in W.
