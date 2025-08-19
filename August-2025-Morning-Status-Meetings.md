@@ -44,3 +44,8 @@ Sophie - Testing cascade overlap V0 with SSBM, working on plsm segfault with CUD
 --------
 
 Sophie - Working on hydrogen bubble growth in W.
+
+20250819
+--------
+
+Sophie - Continuing on hydrogen bubble growth in W.
