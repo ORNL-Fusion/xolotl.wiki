@@ -54,3 +54,8 @@ Sophie - Continuing on hydrogen bubble growth in W.
 --------
 
 Sophie - Continuing on hydrogen bubble growth in W.
+
+20250822
+--------
+
+Sophie - Testing coupling code on ISAAC, seeing what parameter will have void grow in 800H.
