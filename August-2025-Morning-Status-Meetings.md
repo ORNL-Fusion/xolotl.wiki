@@ -64,3 +64,8 @@ Sophie - Testing coupling code on ISAAC, seeing what parameter will have void gr
 --------
 
 Sophie - Continuing on growing voids in 800H.
+
+20250826
+--------
+
+Sophie - Checking the physics in T91.
