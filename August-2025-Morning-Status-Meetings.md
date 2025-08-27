@@ -69,3 +69,8 @@ Sophie - Continuing on growing voids in 800H.
 --------
 
 Sophie - Checking the physics in T91.
+
+20250827
+--------
+
+Sophie - Continuing on T91 physics without traps.
