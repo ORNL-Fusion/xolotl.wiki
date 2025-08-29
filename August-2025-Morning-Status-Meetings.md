@@ -74,3 +74,8 @@ Sophie - Checking the physics in T91.
 --------
 
 Sophie - Continuing on T91 physics without traps.
+
+20250829
+--------
+
+Sophie - Reading about He bubbles in Ni alloys.
