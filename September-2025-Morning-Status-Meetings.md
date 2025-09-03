@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continuing implementation of H bubbles in W.
+
+20250903
+--------
+
+Sophie - Continuing implementation of H bubbles in W. Testing effect of sink on void growth in 800H.
