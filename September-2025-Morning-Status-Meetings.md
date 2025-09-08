@@ -9,3 +9,8 @@ Sophie - Continuing implementation of H bubbles in W.
 --------
 
 Sophie - Continuing implementation of H bubbles in W. Testing effect of sink on void growth in 800H.
+
+20250908
+--------
+
+Sophie - Gathering the SSBM results for 800H.
