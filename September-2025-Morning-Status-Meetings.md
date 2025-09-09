@@ -14,3 +14,8 @@ Sophie - Continuing implementation of H bubbles in W. Testing effect of sink on 
 --------
 
 Sophie - Gathering the SSBM results for 800H.
+
+20250909
+--------
+
+Sophie - Changing binding energies for T91 model.
