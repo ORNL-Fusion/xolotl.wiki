@@ -19,3 +19,13 @@ Sophie - Gathering the SSBM results for 800H.
 --------
 
 Sophie - Changing binding energies for T91 model.
+
+20250910
+--------
+
+Sophie - Updating the outputs for the iron model.
+
+20250912
+--------
+
+Sophie - Adding He to 800H model.
