@@ -29,3 +29,8 @@ Sophie - Updating the outputs for the iron model.
 --------
 
 Sophie - Adding He to 800H model.
+
+20250915
+--------
+
+Sophie - Working on Li model.
