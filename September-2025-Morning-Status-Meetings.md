@@ -34,3 +34,8 @@ Sophie - Adding He to 800H model.
 --------
 
 Sophie - Working on Li model.
+
+20250916
+--------
+
+Sophie - Working on HeV SSBM for 800H.
