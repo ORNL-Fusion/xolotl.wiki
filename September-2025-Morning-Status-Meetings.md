@@ -39,3 +39,8 @@ Sophie - Working on Li model.
 --------
 
 Sophie - Working on HeV SSBM for 800H.
+
+20250917
+--------
+
+Sophie - Testing HeV SSBM for 800H.
