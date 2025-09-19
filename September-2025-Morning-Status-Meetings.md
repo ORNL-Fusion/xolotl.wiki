@@ -44,3 +44,8 @@ Sophie - Working on HeV SSBM for 800H.
 --------
 
 Sophie - Testing HeV SSBM for 800H.
+
+20250919
+--------
+
+Sophie - Gathering data of He in 800H.
