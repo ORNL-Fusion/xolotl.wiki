@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Updating the NE paper.
+
+20251007
+--------
+
+Sophie - Understanding why defects are not growing in 800H with He.
