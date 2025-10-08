@@ -9,3 +9,8 @@ Sophie - Updating the NE paper.
 --------
 
 Sophie - Understanding why defects are not growing in 800H with He.
+
+20251008
+--------
+
+Sophie - Finishing NE paper.
