@@ -14,3 +14,8 @@ Sophie - Understanding why defects are not growing in 800H with He.
 --------
 
 Sophie - Finishing NE paper.
+
+20251010
+--------
+
+Sophie - Implementing spherical coordinates for 1D diffusion.
