@@ -19,3 +19,8 @@ Sophie - Finishing NE paper.
 --------
 
 Sophie - Implementing spherical coordinates for 1D diffusion.
+
+20251013
+--------
+
+Sophie - Adding tests to spherical coordinates. Starting on I loops for RPV.
