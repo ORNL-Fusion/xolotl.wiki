@@ -24,3 +24,8 @@ Sophie - Implementing spherical coordinates for 1D diffusion.
 --------
 
 Sophie - Adding tests to spherical coordinates. Starting on I loops for RPV.
+
+20251014
+--------
+
+Sophie - Continuing on loops for RPV and SSBM in 800H. 
