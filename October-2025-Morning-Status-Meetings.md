@@ -29,3 +29,8 @@ Sophie - Adding tests to spherical coordinates. Starting on I loops for RPV.
 --------
 
 Sophie - Continuing on loops for RPV and SSBM in 800H. 
+
+20251015
+--------
+
+Sophie - Continuing on loops for RPV and SSBM in 800H. 
