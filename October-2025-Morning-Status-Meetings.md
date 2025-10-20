@@ -39,3 +39,8 @@ Sophie - Continuing on loops for RPV and SSBM in 800H.
 --------
 
 Sophie - Making 800H presentation, continuing on spherical geometry diffusion.
+
+20251020
+--------
+
+Sophie - Analyzing H growth and 800H simulations. 
