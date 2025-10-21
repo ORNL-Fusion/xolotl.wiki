@@ -44,3 +44,8 @@ Sophie - Making 800H presentation, continuing on spherical geometry diffusion.
 --------
 
 Sophie - Analyzing H growth and 800H simulations. 
+
+20251021
+--------
+
+Sophie - Running H growth simulations at higher T and flux. 
