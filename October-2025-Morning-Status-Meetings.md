@@ -49,3 +49,8 @@ Sophie - Analyzing H growth and 800H simulations.
 --------
 
 Sophie - Running H growth simulations at higher T and flux. 
+
+20251022
+--------
+
+Sophie - Continuing on 800H simulation analysis, starting on module for BC in a pebble.
