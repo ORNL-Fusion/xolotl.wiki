@@ -59,3 +59,8 @@ Sophie - Continuing on 800H simulation analysis, starting on module for BC in a 
 --------
 
 Sophie - Making 800H presentation and continuing on module for BC in a pebble.
+
+20251027
+--------
+
+Sophie - Continuing on module for BC in pebble.
