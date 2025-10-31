@@ -69,3 +69,8 @@ Sophie - Continuing on module for BC in pebble.
 --------
 
 Sophie - Continuing on module for BC in pebble.
+
+20251031
+--------
+
+Sophie - Including last comments for NE paper and continuing on module for BC.
