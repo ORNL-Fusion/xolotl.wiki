@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Adding grouping for H growth, continuing on defining complex BC for pebbles.
+
+20251104
+--------
+
+Sophie - Adding SSBM for H growth, continuing on complex BC for pebbles.
