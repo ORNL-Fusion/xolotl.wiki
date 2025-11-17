@@ -14,3 +14,8 @@ Sophie - Adding SSBM for H growth, continuing on complex BC for pebbles.
 --------
 
 Sophie - Continuing on SSBM for H and complex BC.
+
+20251117
+--------
+
+Sophie - Making MiNES presentation, working on SSBM.
