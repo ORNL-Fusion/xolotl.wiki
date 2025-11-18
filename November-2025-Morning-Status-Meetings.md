@@ -19,3 +19,8 @@ Sophie - Continuing on SSBM for H and complex BC.
 --------
 
 Sophie - Making MiNES presentation, working on SSBM.
+
+20251118
+--------
+
+Sophie - Continuing on SSBM and advanced BC.
