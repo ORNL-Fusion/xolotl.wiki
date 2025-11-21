@@ -29,3 +29,8 @@ Sophie - Continuing on SSBM and advanced BC.
 --------
 
 Sophie - Continuing on advanced BC.
+
+20251121
+--------
+
+Sophie - Continuing on advanced BC and testing SSBM in 800H.
