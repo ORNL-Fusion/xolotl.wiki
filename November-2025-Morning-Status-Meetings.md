@@ -39,3 +39,13 @@ Sophie - Continuing on advanced BC and testing SSBM in 800H.
 --------
 
 Sophie - Continuing on advanced BC in pebble.
+
+20251125
+--------
+
+Sophie - Continuing on testing SSBM.
+
+20251126
+--------
+
+Sophie - Continuing on SSBM in H growth, 800H, and alphaZr.
