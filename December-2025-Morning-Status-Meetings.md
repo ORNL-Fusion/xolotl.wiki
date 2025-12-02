@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Updating the coupling code with new Xe phasespace. Continuing on BC implementation in Li.
+
+20251202
+--------
+
+Sophie - Figuring out why the V1 cluster is missing in 800H, continuing on BC for Li.
