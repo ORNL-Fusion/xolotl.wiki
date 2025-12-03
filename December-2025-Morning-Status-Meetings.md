@@ -9,3 +9,8 @@ Sophie - Updating the coupling code with new Xe phasespace. Continuing on BC imp
 --------
 
 Sophie - Figuring out why the V1 cluster is missing in 800H, continuing on BC for Li.
+
+20251203
+--------
+
+Sophie - Finishing updating the coupling code, continuing on BC for Li.
