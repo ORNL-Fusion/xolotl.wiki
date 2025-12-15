@@ -14,3 +14,8 @@ Sophie - Figuring out why the V1 cluster is missing in 800H, continuing on BC fo
 --------
 
 Sophie - Finishing updating the coupling code, continuing on BC for Li.
+
+20251215
+--------
+
+Sophie - Adding README to Doxygen, continuing on trapping reactions for T91.
