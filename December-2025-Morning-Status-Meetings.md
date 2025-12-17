@@ -19,3 +19,13 @@ Sophie - Finishing updating the coupling code, continuing on BC for Li.
 --------
 
 Sophie - Adding README to Doxygen, continuing on trapping reactions for T91.
+
+20251216
+--------
+
+Sophie - Discussing what type of additional experiments would be useful to understand the He TDS results.
+
+20251217
+--------
+
+Sophie - Running single grain simulations for H in W.
