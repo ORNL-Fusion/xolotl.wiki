@@ -29,3 +29,8 @@ Sophie - Discussing what type of additional experiments would be useful to under
 --------
 
 Sophie - Running single grain simulations for H in W.
+
+20251218
+--------
+
+Sophie - Finishing the SSBM for H in W.
