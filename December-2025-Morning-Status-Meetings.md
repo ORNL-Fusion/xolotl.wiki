@@ -34,3 +34,8 @@ Sophie - Running single grain simulations for H in W.
 --------
 
 Sophie - Finishing the SSBM for H in W.
+
+20251219
+--------
+
+Sophie - Analyzing 800H data.
