@@ -9,3 +9,8 @@ Sophie - Testing the Li model.
 --------
 
 Sophie - Adding BC to the spherical diffusion, creating input file for simple case generalizing the network inputs.
+
+20260107
+--------
+
+Sophie - Debugging the Li model.
