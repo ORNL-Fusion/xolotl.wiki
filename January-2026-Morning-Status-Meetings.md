@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Testing the Li model.
+
+20260106
+--------
+
+Sophie - Adding BC to the spherical diffusion, creating input file for simple case generalizing the network inputs.
