@@ -14,3 +14,8 @@ Sophie - Adding BC to the spherical diffusion, creating input file for simple ca
 --------
 
 Sophie - Debugging the Li model.
+
+20260109
+--------
+
+Sophie - Checking dimensionality in the Li model, running single grain simulations with H bubble growth.
