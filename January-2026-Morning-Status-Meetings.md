@@ -19,3 +19,13 @@ Sophie - Debugging the Li model.
 --------
 
 Sophie - Checking dimensionality in the Li model, running single grain simulations with H bubble growth.
+
+20260112
+--------
+
+Sophie - Presenting seminar at PIIM, testing the effect of self-trapping threshold in PSI.
+
+20260113
+--------
+
+Sophie - Analyzing single grain simulations with H bubble growth.
