@@ -29,3 +29,8 @@ Sophie - Presenting seminar at PIIM, testing the effect of self-trapping thresho
 --------
 
 Sophie - Analyzing single grain simulations with H bubble growth.
+
+20260114
+--------
+
+Sophie - Continuing on H bubble growth and Li model.
