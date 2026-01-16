@@ -34,3 +34,9 @@ Sophie - Analyzing single grain simulations with H bubble growth.
 --------
 
 Sophie - Continuing on H bubble growth and Li model.
+
+20260116
+--------
+
+Sophie - Fixing the SSBM model in H growth. Continuing on debugging Li model.
+
