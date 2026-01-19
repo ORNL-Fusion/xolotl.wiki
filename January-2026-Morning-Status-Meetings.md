@@ -40,3 +40,8 @@ Sophie - Continuing on H bubble growth and Li model.
 
 Sophie - Fixing the SSBM model in H growth. Continuing on debugging Li model.
 
+20260119
+--------
+
+Sophie - Continuing on debugging Li model and bursting as reaction.
+
