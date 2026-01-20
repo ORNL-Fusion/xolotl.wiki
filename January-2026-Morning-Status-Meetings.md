@@ -45,3 +45,8 @@ Sophie - Fixing the SSBM model in H growth. Continuing on debugging Li model.
 
 Sophie - Continuing on debugging Li model and bursting as reaction.
 
+20260120
+--------
+
+Sophie - Running the Li model and setting up T91 simulations.
+
