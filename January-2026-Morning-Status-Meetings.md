@@ -50,3 +50,8 @@ Sophie - Continuing on debugging Li model and bursting as reaction.
 
 Sophie - Running the Li model and setting up T91 simulations.
 
+20260121
+--------
+
+Sophie - Continuing on Li model.
+
