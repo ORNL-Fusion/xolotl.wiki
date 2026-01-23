@@ -55,3 +55,8 @@ Sophie - Running the Li model and setting up T91 simulations.
 
 Sophie - Continuing on Li model.
 
+20260123
+--------
+
+Sophie - Working on TDS and 800H model.
+
