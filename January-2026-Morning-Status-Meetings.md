@@ -60,3 +60,8 @@ Sophie - Continuing on Li model.
 
 Sophie - Working on TDS and 800H model.
 
+20260126
+--------
+
+Sophie - Testing 800H model with different conditions and Li restart.
+
