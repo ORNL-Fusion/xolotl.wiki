@@ -70,3 +70,8 @@ Sophie - Testing 800H model with different conditions and Li restart.
 
 Sophie - Continuing on Li and 800H.
 
+20260130
+--------
+
+Sophie - Testing bursting and TDS. 
+
