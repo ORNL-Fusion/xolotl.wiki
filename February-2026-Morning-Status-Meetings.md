@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Testing the release formula in Li model.
+
+20260203
+--------
+
+Sophie - Working on the coupling code for W.
