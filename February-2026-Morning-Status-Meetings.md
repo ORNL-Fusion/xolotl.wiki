@@ -9,3 +9,8 @@ Sophie - Testing the release formula in Li model.
 --------
 
 Sophie - Working on the coupling code for W.
+
+20260204
+--------
+
+Sophie - Looking at what could decrease V size in SSBM model in W.
