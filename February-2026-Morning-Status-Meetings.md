@@ -14,3 +14,8 @@ Sophie - Working on the coupling code for W.
 --------
 
 Sophie - Looking at what could decrease V size in SSBM model in W.
+
+20260206
+--------
+
+Sophie - Implementing nucleation for 800H.
