@@ -19,3 +19,8 @@ Sophie - Looking at what could decrease V size in SSBM model in W.
 --------
 
 Sophie - Implementing nucleation for 800H.
+
+20260209
+--------
+
+Sophie - Implementing I loops for RPV.
