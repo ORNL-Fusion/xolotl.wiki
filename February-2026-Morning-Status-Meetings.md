@@ -24,3 +24,8 @@ Sophie - Implementing nucleation for 800H.
 --------
 
 Sophie - Implementing I loops for RPV.
+
+20260210
+--------
+
+Sophie - Testing nucleation for 800H.
