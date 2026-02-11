@@ -29,3 +29,8 @@ Sophie - Implementing I loops for RPV.
 --------
 
 Sophie - Testing nucleation for 800H.
+
+20260211
+--------
+
+Sophie - Continuing to test Li model and SSBM with H in W.
