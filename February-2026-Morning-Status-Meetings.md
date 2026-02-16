@@ -39,3 +39,8 @@ Sophie - Continuing to test Li model and SSBM with H in W.
 --------
 
 Sophie - Continuing on Li model, nucleation in 800H, and H in W.
+
+20260216
+--------
+
+Sophie - Analyzing Li data, continuing with H in W.
