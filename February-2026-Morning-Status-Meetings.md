@@ -44,3 +44,8 @@ Sophie - Continuing on Li model, nucleation in 800H, and H in W.
 --------
 
 Sophie - Analyzing Li data, continuing with H in W.
+
+20260217
+--------
+
+Sophie - Continuing on H in W.
