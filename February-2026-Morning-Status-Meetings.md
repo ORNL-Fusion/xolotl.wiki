@@ -49,3 +49,8 @@ Sophie - Analyzing Li data, continuing with H in W.
 --------
 
 Sophie - Continuing on H in W.
+
+20260218
+--------
+
+Sophie - Looking at each term in the BC for Li. Testing transform energy in 800H.
