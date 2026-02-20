@@ -54,3 +54,8 @@ Sophie - Continuing on H in W.
 --------
 
 Sophie - Looking at each term in the BC for Li. Testing transform energy in 800H.
+
+20260220
+--------
+
+Sophie - Implementing time dependent heat flux for PSI.
