@@ -59,3 +59,8 @@ Sophie - Looking at each term in the BC for Li. Testing transform energy in 800H
 --------
 
 Sophie - Implementing time dependent heat flux for PSI.
+
+20260223
+--------
+
+Sophie - Preparing Xolotl release.
