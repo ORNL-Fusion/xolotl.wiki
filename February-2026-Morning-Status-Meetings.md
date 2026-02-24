@@ -64,3 +64,8 @@ Sophie - Implementing time dependent heat flux for PSI.
 --------
 
 Sophie - Preparing Xolotl release.
+
+20260224
+--------
+
+Sophie - Generalizing the custom fit flux handler for 0D.
