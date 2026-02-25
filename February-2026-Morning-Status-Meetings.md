@@ -69,3 +69,8 @@ Sophie - Preparing Xolotl release.
 --------
 
 Sophie - Generalizing the custom fit flux handler for 0D.
+
+20260225
+--------
+
+Sophie - Testing the Li model at higher temperature.
