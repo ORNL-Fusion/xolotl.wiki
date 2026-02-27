@@ -74,3 +74,8 @@ Sophie - Generalizing the custom fit flux handler for 0D.
 --------
 
 Sophie - Testing the Li model at higher temperature.
+
+20260227
+--------
+
+Sophie - Continuing on release and Li model.
