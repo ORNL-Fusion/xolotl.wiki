@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on Li model.
+
+20260303
+--------
+
+Sophie - Analyzing 800H data with different energy barrier for transform.
