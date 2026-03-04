@@ -9,3 +9,8 @@ Sophie - Working on Li model.
 --------
 
 Sophie - Analyzing 800H data with different energy barrier for transform.
+
+20260304
+--------
+
+Sophie - Starting on generalizing passing information to MOOSE.
