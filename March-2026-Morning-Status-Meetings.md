@@ -29,3 +29,8 @@ Sophie - Continuing on generalizing MOOSE coupling and gathering 800H data.
 --------
 
 Sophie - Continuing on generalizing MOOSE coupling.
+
+20260311
+--------
+
+Sophie - Deriving Li equations with gamma in it.
