@@ -34,3 +34,8 @@ Sophie - Continuing on generalizing MOOSE coupling.
 --------
 
 Sophie - Deriving Li equations with gamma in it.
+
+20260313
+--------
+
+Sophie - Looking at transform reaction in 800H.
