@@ -49,3 +49,8 @@ Sophie - Continuing on generalizing MOOSE coupling.
 --------
 
 Sophie - Continuing on generalizing MOOSE coupling.
+
+20260318
+--------
+
+Sophie - Loop implementation in RPV model.
