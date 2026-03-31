@@ -64,3 +64,8 @@ Sophie - Continuing on RPV model and SSBM for HV in W.
 --------
 
 Sophie - Continuing on generalizing MOOSE coupling.
+
+20260331
+--------
+
+Sophie - Continuing on generalizing MOOSE coupling and why SSBM with HV is slow.
