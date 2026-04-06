@@ -20,3 +20,4 @@ This is a list of publications using Xolotl:
 - Lasa et al., **Exploring the effect of ELM and code-coupling frequencies on plasma and material modeling of dynamic recycling in divertors,** [Nuclear Fusion, 2024](https://doi.org/10.1088/1741-4326/ad4894)
 - Lasa et al., **Multi-physics modeling of tungsten collector probe samples during the WEST C4 He campaign,** [Nuclear Fusion, 2024](https://doi.org/10.1088/1741-4326/ad6c5b)
 - March-Rico et al., **Atomistically-informed cluster dynamics modeling of concurrent interstitial and vacancy a-loop evolution in irradiated alpha-zirconium,** [Acta Materialia, 2025](https://doi.org/10.1016/j.actamat.2025.120777)
+- Lasa et al., **Subsurface Gas Dynamics in the ARC Divertor Under Prolonged Exposure to Detached Plasma Conditions,** [Fusion Science and Technology, 2026](https://doi.org/10.1080/15361055.2026.2635253)
