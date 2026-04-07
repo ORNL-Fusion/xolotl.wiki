@@ -9,3 +9,8 @@ Sophie - Continuing on generalizing MOOSE coupling.
 --------
 
 Sophie - Running longer RPV simulation and continuing to update MOOSE coupling.
+
+20260407
+--------
+
+Sophie - Testing H bubble growth with different sigmoid formula, continuing on MOOSE coupling.
