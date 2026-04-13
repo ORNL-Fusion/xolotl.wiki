@@ -24,3 +24,8 @@ Sophie - Continuing on H bubble growth and RPV loop implementation.
 --------
 
 Sophie - Continuing on the MOOSE coupling code.
+
+20260413
+--------
+
+Sophie - Finalizing RPV loop implementation.
