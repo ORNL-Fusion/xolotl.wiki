@@ -34,3 +34,8 @@ Sophie - Finalizing RPV loop implementation.
 --------
 
 Sophie - Continuing on MOOSE coupling code.
+
+20260415
+--------
+
+Sophie - Finishing on MOOSE coupling code for W. Implement new Li parameters for diffusion.
