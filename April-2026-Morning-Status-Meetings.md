@@ -39,3 +39,8 @@ Sophie - Continuing on MOOSE coupling code.
 --------
 
 Sophie - Finishing on MOOSE coupling code for W. Implement new Li parameters for diffusion.
+
+20260417
+--------
+
+Sophie - Making the MOOSE coupling available. Investigating negative V content in H SSBM.
