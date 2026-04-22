@@ -44,3 +44,8 @@ Sophie - Finishing on MOOSE coupling code for W. Implement new Li parameters for
 --------
 
 Sophie - Making the MOOSE coupling available. Investigating negative V content in H SSBM.
+
+20260422
+--------
+
+Sophie - Investigating negative V content in H SSBM.
