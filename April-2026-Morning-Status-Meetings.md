@@ -54,3 +54,8 @@ Sophie - Investigating negative V content in H SSBM.
 --------
 
 Sophie - Testing the W coupling code.
+
+20260427
+--------
+
+Sophie - Fixing the bubble interaction with I in W.
