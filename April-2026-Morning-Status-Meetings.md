@@ -59,3 +59,8 @@ Sophie - Testing the W coupling code.
 --------
 
 Sophie - Fixing the bubble interaction with I in W.
+
+20260428
+--------
+
+Sophie - Working on the network generation input files.
