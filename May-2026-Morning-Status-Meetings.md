@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of May 2026.
+
+20260501
+--------
+
+Sophie - Plotting data from the simple Fe generalization case. Creating script for radial distribution in a sphere.
