@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Plotting data from the simple Fe generalization case. Creating script for radial distribution in a sphere.
+
+20260504
+--------
+
+Sophie - Testing the HV SSBM in W with recombination.
