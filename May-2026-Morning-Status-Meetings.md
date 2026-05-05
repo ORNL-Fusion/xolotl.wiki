@@ -9,3 +9,8 @@ Sophie - Plotting data from the simple Fe generalization case. Creating script f
 --------
 
 Sophie - Testing the HV SSBM in W with recombination.
+
+20260505
+--------
+
+Sophie - Checking the data passed to MOOSE in W, continuing on SSBM recombination.
