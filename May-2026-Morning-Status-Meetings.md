@@ -14,3 +14,13 @@ Sophie - Testing the HV SSBM in W with recombination.
 --------
 
 Sophie - Checking the data passed to MOOSE in W, continuing on SSBM recombination.
+
+20260506
+--------
+
+Sophie - Finishing SSBM recombination model.
+
+20260508
+--------
+
+Sophie - Adding trapping reactions to gas in W.
