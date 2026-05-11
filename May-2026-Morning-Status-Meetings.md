@@ -24,3 +24,8 @@ Sophie - Finishing SSBM recombination model.
 --------
 
 Sophie - Adding trapping reactions to gas in W.
+
+20260511
+--------
+
+Sophie - Fixing the RPV grouping.
