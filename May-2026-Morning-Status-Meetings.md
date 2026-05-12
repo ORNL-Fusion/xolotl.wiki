@@ -29,3 +29,8 @@ Sophie - Adding trapping reactions to gas in W.
 --------
 
 Sophie - Fixing the RPV grouping.
+
+20260512
+--------
+
+Sophie - Continuing on trapping reactions in W.
