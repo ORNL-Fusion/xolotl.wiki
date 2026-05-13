@@ -34,3 +34,8 @@ Sophie - Fixing the RPV grouping.
 --------
 
 Sophie - Continuing on trapping reactions in W.
+
+20260513
+--------
+
+Sophie - Fixing the network with traps in PSI.
