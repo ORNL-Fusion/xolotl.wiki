@@ -39,3 +39,8 @@ Sophie - Continuing on trapping reactions in W.
 --------
 
 Sophie - Fixing the network with traps in PSI.
+
+20260515
+--------
+
+Sophie - Checking trap and grouping implementation in T91.
