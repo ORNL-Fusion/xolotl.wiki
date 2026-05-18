@@ -44,3 +44,8 @@ Sophie - Fixing the network with traps in PSI.
 --------
 
 Sophie - Checking trap and grouping implementation in T91.
+
+20260518
+--------
+
+Sophie - Continuing on trap and grouping in T91.
