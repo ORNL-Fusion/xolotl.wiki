@@ -49,3 +49,8 @@ Sophie - Checking trap and grouping implementation in T91.
 --------
 
 Sophie - Continuing on trap and grouping in T91.
+
+20260519
+--------
+
+Sophie - Continuing on trap and grouping in T91.
