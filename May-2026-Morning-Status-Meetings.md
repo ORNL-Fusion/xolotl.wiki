@@ -54,3 +54,8 @@ Sophie - Continuing on trap and grouping in T91.
 --------
 
 Sophie - Continuing on trap and grouping in T91.
+
+20260520
+--------
+
+Sophie - Looking at the data sent in the coupling with MOOSE.
