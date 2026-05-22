@@ -59,3 +59,8 @@ Sophie - Continuing on trap and grouping in T91.
 --------
 
 Sophie - Looking at the data sent in the coupling with MOOSE.
+
+20260522
+--------
+
+Sophie - Testing different radius for network generation.
