@@ -69,3 +69,8 @@ Sophie - Testing different radius for network generation.
 --------
 
 Sophie - Looking at 800H cascade overlap model with SSBM.
+
+20260529
+--------
+
+Sophie - Continuing on cascade overlap model.
