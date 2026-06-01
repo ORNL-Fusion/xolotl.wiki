@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of June 2026.
+
+20260601
+--------
+
+Sophie - Working on radius formula in simple iron case for network generation.
