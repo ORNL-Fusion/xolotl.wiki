@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Working on radius formula in simple iron case for network generation.
+
+20260602
+--------
+
+Sophie - Helping with implementation of single size model in T91.
