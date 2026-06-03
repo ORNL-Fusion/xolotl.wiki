@@ -9,3 +9,8 @@ Sophie - Working on radius formula in simple iron case for network generation.
 --------
 
 Sophie - Helping with implementation of single size model in T91.
+
+20260603
+--------
+
+Sophie - Preparing documents introducing Xolotl and POSEIDON.
