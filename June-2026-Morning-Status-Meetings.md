@@ -14,3 +14,8 @@ Sophie - Helping with implementation of single size model in T91.
 --------
 
 Sophie - Preparing documents introducing Xolotl and POSEIDON.
+
+20260605
+--------
+
+Sophie - Defining the precipitate model in RPV.
