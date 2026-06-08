@@ -19,3 +19,8 @@ Sophie - Preparing documents introducing Xolotl and POSEIDON.
 --------
 
 Sophie - Defining the precipitate model in RPV.
+
+20260608
+--------
+
+Sophie - Continuing on the precipitate model and grouping in T91.
