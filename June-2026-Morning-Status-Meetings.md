@@ -29,3 +29,8 @@ Sophie - Continuing on the precipitate model and grouping in T91.
 --------
 
 Sophie - Helping with single size model implementation.
+
+20260610
+--------
+
+Sophie - Testing trap implementation in T91 and optimizing grouping.
