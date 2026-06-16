@@ -44,3 +44,8 @@ Sophie - Helping with single size model implementation in iron.
 --------
 
 Sophie - Continuing on the generated network implementation.
+
+20260616
+--------
+
+Sophie - Working on the NE paper revisions.
