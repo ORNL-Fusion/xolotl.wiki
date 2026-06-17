@@ -49,3 +49,8 @@ Sophie - Continuing on the generated network implementation.
 --------
 
 Sophie - Working on the NE paper revisions.
+
+20260617
+--------
+
+Sophie - Adding dissociations to the SSBM.
