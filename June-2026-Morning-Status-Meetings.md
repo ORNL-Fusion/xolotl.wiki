@@ -54,3 +54,8 @@ Sophie - Working on the NE paper revisions.
 --------
 
 Sophie - Adding dissociations to the SSBM.
+
+20260622
+--------
+
+Sophie - Continuing on dissociations to the SSBM.
