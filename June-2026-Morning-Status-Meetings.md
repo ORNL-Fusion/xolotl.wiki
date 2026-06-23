@@ -59,3 +59,8 @@ Sophie - Adding dissociations to the SSBM.
 --------
 
 Sophie - Continuing on dissociations to the SSBM.
+
+20260623
+--------
+
+Sophie - Working on loops addition in T91. Continuing on dissociations in SSBM.
