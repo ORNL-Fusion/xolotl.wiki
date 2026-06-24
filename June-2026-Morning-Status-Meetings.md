@@ -64,3 +64,8 @@ Sophie - Continuing on dissociations to the SSBM.
 --------
 
 Sophie - Working on loops addition in T91. Continuing on dissociations in SSBM.
+
+20260624
+--------
+
+Sophie - Start defining the precipitate model for RPV in the code.
