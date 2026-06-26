@@ -69,3 +69,8 @@ Sophie - Working on loops addition in T91. Continuing on dissociations in SSBM.
 --------
 
 Sophie - Start defining the precipitate model for RPV in the code.
+
+20260626
+--------
+
+Sophie - NE paper revisions and implementing spatial dependent densities for trap reactions.
