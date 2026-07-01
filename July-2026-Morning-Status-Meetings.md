@@ -1,0 +1,6 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of July 2026.
+
+20260701
+--------
+
+Sophie - Checking the SSBM for H is consistent between flux and partial derivatives, continuing on the spatially dependent traps.
