@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Checking the SSBM for H is consistent between flux and partial derivatives, continuing on the spatially dependent traps.
+
+20260707
+--------
+
+Sophie - Continuing with spatially dependent traps.
