@@ -9,3 +9,8 @@ Sophie - Checking the SSBM for H is consistent between flux and partial derivati
 --------
 
 Sophie - Continuing with spatially dependent traps.
+
+20260708
+--------
+
+Sophie - Tracking solver issue in H SSBM.
