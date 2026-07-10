@@ -14,3 +14,8 @@ Sophie - Continuing with spatially dependent traps.
 --------
 
 Sophie - Tracking solver issue in H SSBM.
+
+20260710
+--------
+
+Sophie - Continuing on the RPV precipitate model. 
