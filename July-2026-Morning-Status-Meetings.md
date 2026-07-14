@@ -19,3 +19,8 @@ Sophie - Tracking solver issue in H SSBM.
 --------
 
 Sophie - Continuing on the RPV precipitate model. 
+
+20260714
+--------
+
+Sophie - Continuing on RPV and partial derivatives for H SSBM.
