@@ -24,3 +24,8 @@ Sophie - Continuing on the RPV precipitate model.
 --------
 
 Sophie - Continuing on RPV and partial derivatives for H SSBM.
+
+20260715
+--------
+
+Sophie - Adding traps to Li, continuing on partial derivatives for H SSBM.
