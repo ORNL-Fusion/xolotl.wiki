@@ -29,3 +29,8 @@ Sophie - Continuing on RPV and partial derivatives for H SSBM.
 --------
 
 Sophie - Adding traps to Li, continuing on partial derivatives for H SSBM.
+
+20260717
+--------
+
+Sophie - Continuing on RPV.
