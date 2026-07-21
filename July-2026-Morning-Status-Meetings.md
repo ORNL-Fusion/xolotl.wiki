@@ -34,3 +34,13 @@ Sophie - Adding traps to Li, continuing on partial derivatives for H SSBM.
 --------
 
 Sophie - Continuing on RPV.
+
+20260720
+--------
+
+Sophie - Continuing on RPV.
+
+20260721
+--------
+
+Sophie - Looking at bursting in H in W.
