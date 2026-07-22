@@ -44,3 +44,8 @@ Sophie - Continuing on RPV.
 --------
 
 Sophie - Looking at bursting in H in W.
+
+20260722
+--------
+
+Sophie - Continuing on bursting and RPV.
