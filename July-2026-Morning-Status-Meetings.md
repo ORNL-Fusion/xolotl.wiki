@@ -49,3 +49,8 @@ Sophie - Looking at bursting in H in W.
 --------
 
 Sophie - Continuing on bursting and RPV.
+
+20260724
+--------
+
+Sophie - Adding partial derivative contribution from sigmoid.
