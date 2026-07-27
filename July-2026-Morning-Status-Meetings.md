@@ -54,3 +54,8 @@ Sophie - Continuing on bursting and RPV.
 --------
 
 Sophie - Adding partial derivative contribution from sigmoid.
+
+20260727
+--------
+
+Sophie - Adding bursting to SSBM in W.
