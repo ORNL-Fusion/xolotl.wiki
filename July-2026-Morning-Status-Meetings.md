@@ -69,3 +69,8 @@ Sophie - Continuing on bursting to SSBM in W.
 --------
 
 Sophie - Continuing on bursting to SSBM in W.
+
+20260731
+--------
+
+Sophie - FESTIM workshop.
