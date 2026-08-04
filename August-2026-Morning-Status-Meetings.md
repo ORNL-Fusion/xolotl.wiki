@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - Continuing on bursting for H SSBM.
+
+20260804
+--------
+
+Sophie - Fixing the spatially dependent trap densities.
