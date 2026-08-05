@@ -9,3 +9,8 @@ Sophie - Continuing on bursting for H SSBM.
 --------
 
 Sophie - Fixing the spatially dependent trap densities.
+
+20260805
+--------
+
+Sophie - Continuing on bursting for H SSBM.
