@@ -14,3 +14,8 @@ Sophie - Fixing the spatially dependent trap densities.
 --------
 
 Sophie - Continuing on bursting for H SSBM.
+
+20260807
+--------
+
+Sophie - Testing the RPV model with precipitates.
