@@ -19,3 +19,8 @@ Sophie - Continuing on bursting for H SSBM.
 --------
 
 Sophie - Testing the RPV model with precipitates.
+
+20260811
+--------
+
+Sophie - Debugging the RPV model with precipitates.
