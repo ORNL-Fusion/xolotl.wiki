@@ -24,3 +24,8 @@ Sophie - Testing the RPV model with precipitates.
 --------
 
 Sophie - Debugging the RPV model with precipitates.
+
+20260812
+--------
+
+Sophie - Debugging the RPV model with precipitates, cascade overlap for SSBM in 800H.
