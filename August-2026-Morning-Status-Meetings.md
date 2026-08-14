@@ -29,3 +29,8 @@ Sophie - Debugging the RPV model with precipitates.
 --------
 
 Sophie - Debugging the RPV model with precipitates, cascade overlap for SSBM in 800H.
+
+20260814
+--------
+
+Sophie - Reviewing NE code changes by Anton.
