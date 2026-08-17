@@ -34,3 +34,8 @@ Sophie - Debugging the RPV model with precipitates, cascade overlap for SSBM in 
 --------
 
 Sophie - Reviewing NE code changes by Anton.
+
+20260817
+--------
+
+Sophie - Running TDS simulation on H in W.
