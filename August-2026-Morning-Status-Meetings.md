@@ -39,3 +39,8 @@ Sophie - Reviewing NE code changes by Anton.
 --------
 
 Sophie - Running TDS simulation on H in W.
+
+20260818
+--------
+
+Sophie - Continuing TDS simulation on H in W and testing T91 restart.
