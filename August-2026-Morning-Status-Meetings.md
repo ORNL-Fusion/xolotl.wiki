@@ -49,3 +49,8 @@ Sophie - Continuing TDS simulation on H in W and testing T91 restart.
 --------
 
 Sophie - Continuing TDS simulation on H in W and testing T91 restart.
+
+20260821
+--------
+
+Sophie - Figuring why the network size changes for TDS simulation.
