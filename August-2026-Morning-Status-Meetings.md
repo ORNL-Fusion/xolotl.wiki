@@ -54,3 +54,8 @@ Sophie - Continuing TDS simulation on H in W and testing T91 restart.
 --------
 
 Sophie - Figuring why the network size changes for TDS simulation.
+
+20260824
+--------
+
+Sophie - Checking moving surface with trap reactions.
