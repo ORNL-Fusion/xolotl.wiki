@@ -59,3 +59,8 @@ Sophie - Figuring why the network size changes for TDS simulation.
 --------
 
 Sophie - Checking moving surface with trap reactions.
+
+20260825
+--------
+
+Sophie - Continuing on moving surface with trap reactions.
