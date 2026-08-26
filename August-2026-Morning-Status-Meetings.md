@@ -64,3 +64,8 @@ Sophie - Checking moving surface with trap reactions.
 --------
 
 Sophie - Continuing on moving surface with trap reactions.
+
+20260826
+--------
+
+Sophie - Thinking of diffusion through GB for multigrain W.
