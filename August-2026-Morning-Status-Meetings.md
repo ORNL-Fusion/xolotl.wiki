@@ -69,3 +69,8 @@ Sophie - Continuing on moving surface with trap reactions.
 --------
 
 Sophie - Thinking of diffusion through GB for multigrain W.
+
+20260828
+--------
+
+Sophie - Finish release.
