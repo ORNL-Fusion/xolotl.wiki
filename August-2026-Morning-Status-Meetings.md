@@ -73,4 +73,9 @@ Sophie - Thinking of diffusion through GB for multigrain W.
 20260828
 --------
 
-Sophie - Finish release.
+Sophie - Finishing release.
+
+20260831
+--------
+
+Sophie - Updating RPV model.
