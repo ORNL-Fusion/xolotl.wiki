@@ -1,0 +1,11 @@
+This page contains a brief summary of the status of the Xolotl development team each morning during the month of September 2026.
+
+20260801
+--------
+
+Sophie - Updating the RPV energies.
+
+20260802
+--------
+
+Sophie - Gathering Cu model parameters and making presentation with them.
