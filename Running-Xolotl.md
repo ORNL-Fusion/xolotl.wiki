@@ -1,16 +1,26 @@
 It is very easy to run Xolotl. After building Xolotl (see [Build Configuration](https://github.com/ORNL-Fusion/xolotl/wiki/Build-Configuration)) you can use one of the benchmark parameter files (see [Benchmark Problems](https://github.com/ORNL-Fusion/xolotl/wiki/Benchmark-Problems)), and all you have to do to run it is something like the following from the build directory:
 
+Running the tests:
+```
+make test
+```
+**NOTE:** if a lot of the tests do not pass, the path to the Boost libraries likely need to be added to the `LD_LIBRARY_PATH`
+```
+export LD_LIBRARY_PATH=$HOME/xolotl-build/external/petsc_install/lib/:$LD_LIBRARY_PATH
+```
+
 Running in serial:
 ```
-./xolotl <input_parameter_file> 
+xolotl/xolotl <input_parameter_file> 
 ```
 
 Running in parallel:
 ```
-mpiexec -n 4 ./xolotl <input_parameter_file> 
+mpiexec -n 4 xolotl/xolotl <input_parameter_file> 
 ```
 
 This will work from any other directory if Xolotl is on your path. 
+
 
 How to Submit Parallel Jobs with Slurm
 --------
