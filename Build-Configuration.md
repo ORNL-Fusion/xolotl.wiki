@@ -25,7 +25,7 @@ system. On Red Hat-based systems, this is as simple as running `yum install
 cmake` or `dnf install cmake` as root.  CMake version higher than 3.13 is
 required.
 
-Xolotl also requires C++17 support, which is available since GCC 9.0
+Xolotl also requires C++20 support, which is available since GCC 9.0
 (if you prefer to use other compilers, Xolotl has been tested with Clang, and
 Intel compilers, check also
 [Kokkos](https://github.com/kokkos/kokkos/wiki/Compiling#41-general-information)
