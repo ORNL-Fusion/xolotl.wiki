@@ -9,3 +9,8 @@ Sophie - Updating the RPV energies.
 --------
 
 Sophie - Gathering Cu model parameters and making presentation with them.
+
+20260904
+--------
+
+Sophie - Reviewing Fe SSBM model.
