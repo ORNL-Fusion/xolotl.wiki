@@ -14,3 +14,8 @@ Sophie - Gathering Cu model parameters and making presentation with them.
 --------
 
 Sophie - Reviewing Fe SSBM model.
+
+20260908
+--------
+
+Sophie - Starting on a copper model.
