@@ -19,3 +19,8 @@ Sophie - Reviewing Fe SSBM model.
 --------
 
 Sophie - Starting on a copper model.
+
+20260909
+--------
+
+Sophie - Continuing on a copper model.
