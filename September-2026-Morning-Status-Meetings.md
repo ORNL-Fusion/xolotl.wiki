@@ -24,3 +24,8 @@ Sophie - Starting on a copper model.
 --------
 
 Sophie - Continuing on a copper model.
+
+20260910
+--------
+
+Sophie - Adding heterogeneous nucleation.
