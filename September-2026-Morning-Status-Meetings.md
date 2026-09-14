@@ -29,3 +29,8 @@ Sophie - Continuing on a copper model.
 --------
 
 Sophie - Adding heterogeneous nucleation.
+
+20260914
+--------
+
+Sophie - Debugging heterogeneous nucleation in RPV.
