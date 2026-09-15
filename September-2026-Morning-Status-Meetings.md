@@ -34,3 +34,8 @@ Sophie - Adding heterogeneous nucleation.
 --------
 
 Sophie - Debugging heterogeneous nucleation in RPV.
+
+20260915
+--------
+
+Sophie - Debugging grouping in RPV.
