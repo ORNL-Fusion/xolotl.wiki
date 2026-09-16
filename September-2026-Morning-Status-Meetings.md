@@ -39,3 +39,8 @@ Sophie - Debugging heterogeneous nucleation in RPV.
 --------
 
 Sophie - Debugging grouping in RPV.
+
+20260916
+--------
+
+Sophie - Working on GB boundary conditions in W.
