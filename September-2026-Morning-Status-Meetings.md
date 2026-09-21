@@ -44,3 +44,8 @@ Sophie - Debugging grouping in RPV.
 --------
 
 Sophie - Working on GB boundary conditions in W.
+
+20260921
+--------
+
+Sophie - Preparing presentation for Naval meeting.
