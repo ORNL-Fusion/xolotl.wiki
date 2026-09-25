@@ -49,3 +49,8 @@ Sophie - Working on GB boundary conditions in W.
 --------
 
 Sophie - Preparing presentation for Naval meeting.
+
+20260925
+--------
+
+Sophie - Summary of naval meeting and literature review for solid breeder.
