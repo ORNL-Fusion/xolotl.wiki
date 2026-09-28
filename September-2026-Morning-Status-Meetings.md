@@ -54,3 +54,8 @@ Sophie - Preparing presentation for Naval meeting.
 --------
 
 Sophie - Summary of naval meeting and literature review for solid breeder.
+
+20260928
+--------
+
+Sophie - Continuing on copper model.
