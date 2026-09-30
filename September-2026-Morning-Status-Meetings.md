@@ -64,3 +64,8 @@ Sophie - Continuing on copper model.
 --------
 
 Sophie - Continuing on copper model.
+
+20260930
+--------
+
+Sophie - Creating the generation term for cascades in Cu from MD results.
