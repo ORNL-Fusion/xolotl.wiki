@@ -9,3 +9,8 @@ Sophie - Checking Fe case for input generalization and looking at precipitate gr
 --------
 
 Sophie - Looking at precipitate growth in RPV, working on H growth model in W.
+
+20261007
+--------
+
+Sophie - Precipitate growth in RPV and SSBM He model in W.
