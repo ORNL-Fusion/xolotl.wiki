@@ -19,3 +19,8 @@ Sophie - Precipitate growth in RPV and SSBM He model in W.
 --------
 
 Sophie - Writing report for FLAME FIRE.
+
+20261012
+--------
+
+Sophie - Looking at different H in LiO2.
