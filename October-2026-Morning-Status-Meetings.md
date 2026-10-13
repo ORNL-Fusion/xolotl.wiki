@@ -24,3 +24,8 @@ Sophie - Writing report for FLAME FIRE.
 --------
 
 Sophie - Looking at different H in LiO2.
+
+20261013
+--------
+
+Sophie - Continuing Cu implementation.
