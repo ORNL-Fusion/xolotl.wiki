@@ -29,3 +29,8 @@ Sophie - Looking at different H in LiO2.
 --------
 
 Sophie - Continuing Cu implementation.
+
+20261014
+--------
+
+Sophie - Continuing Cu implementation, and H in W.
