@@ -34,3 +34,8 @@ Sophie - Continuing Cu implementation.
 --------
 
 Sophie - Continuing Cu implementation, and H in W.
+
+20261016
+--------
+
+Sophie - Continuing simple FeCr implementation, and H in W.
