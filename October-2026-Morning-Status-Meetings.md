@@ -39,3 +39,8 @@ Sophie - Continuing Cu implementation, and H in W.
 --------
 
 Sophie - Continuing simple FeCr implementation, and H in W.
+
+20261019
+--------
+
+Sophie - Testing why Cu vacancies are not growing.
