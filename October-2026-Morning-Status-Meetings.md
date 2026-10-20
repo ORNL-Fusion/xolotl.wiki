@@ -44,3 +44,8 @@ Sophie - Continuing simple FeCr implementation, and H in W.
 --------
 
 Sophie - Testing why Cu vacancies are not growing.
+
+20261020
+--------
+
+Sophie - Summarizing chemical states of T effect in Li2O, updating RPV kinetics.
