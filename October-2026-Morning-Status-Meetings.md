@@ -49,3 +49,8 @@ Sophie - Testing why Cu vacancies are not growing.
 --------
 
 Sophie - Summarizing chemical states of T effect in Li2O, updating RPV kinetics.
+
+20261021
+--------
+
+Sophie - Continuing on RPV and trying traps at GB in W.
