@@ -54,3 +54,8 @@ Sophie - Summarizing chemical states of T effect in Li2O, updating RPV kinetics.
 --------
 
 Sophie - Continuing on RPV and trying traps at GB in W.
+
+20261023
+--------
+
+Sophie - Adding T- to Li model.
