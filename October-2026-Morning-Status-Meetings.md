@@ -59,3 +59,8 @@ Sophie - Continuing on RPV and trying traps at GB in W.
 --------
 
 Sophie - Adding T- to Li model.
+
+20261026
+--------
+
+Sophie - Continuing on T- in Li model.
