@@ -64,3 +64,8 @@ Sophie - Adding T- to Li model.
 --------
 
 Sophie - Continuing on T- in Li model.
+
+20261027
+--------
+
+Sophie - Analyzing NE data with higher sink.
