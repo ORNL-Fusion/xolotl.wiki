@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - RPV sensitivity analysis.
+
+20261118
+--------
+
+Sophie - GB model for H in W.
