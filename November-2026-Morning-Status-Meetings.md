@@ -9,3 +9,8 @@ Sophie - RPV sensitivity analysis.
 --------
 
 Sophie - GB model for H in W.
+
+20261123
+--------
+
+Sophie - Ionic state model in Li.
