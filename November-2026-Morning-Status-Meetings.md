@@ -14,3 +14,8 @@ Sophie - GB model for H in W.
 --------
 
 Sophie - Ionic state model in Li.
+
+20261124
+--------
+
+Sophie - GB model for H in W.
