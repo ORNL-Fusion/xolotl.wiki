@@ -19,3 +19,8 @@ Sophie - Ionic state model in Li.
 --------
 
 Sophie - GB model for H in W.
+
+20261130
+--------
+
+Sophie - Iron generation term. NE paper revisions.
