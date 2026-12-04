@@ -4,3 +4,8 @@ This page contains a brief summary of the status of the Xolotl development team 
 --------
 
 Sophie - NE paper discussion, running ionic states Li simulation.
+
+20261201
+--------
+
+Sophie - Finishing NE paper discussion.
