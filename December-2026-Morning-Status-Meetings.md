@@ -9,3 +9,8 @@ Sophie - NE paper discussion, running ionic states Li simulation.
 --------
 
 Sophie - Finishing NE paper discussion.
+
+20261207
+--------
+
+Sophie - Continuing to test ionic state simulation.
