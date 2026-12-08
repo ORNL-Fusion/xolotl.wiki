@@ -14,3 +14,8 @@ Sophie - Finishing NE paper discussion.
 --------
 
 Sophie - Continuing to test ionic state simulation.
+
+20261208
+--------
+
+Sophie - Continuing on NE paper draft.
