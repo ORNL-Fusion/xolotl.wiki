@@ -34,3 +34,8 @@ Sophie - Continuing on NE paper draft.
 --------
 
 Sophie - Testing which quantities affect the precipitate growth in RPV.
+
+20261215
+--------
+
+Sophie - Working on H in W paper.
