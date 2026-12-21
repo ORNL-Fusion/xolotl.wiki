@@ -44,3 +44,13 @@ Sophie - Working on H in W paper.
 --------
 
 Sophie - Working on H in W paper.
+
+20261218
+--------
+
+Sophie - Finishing NE paper revisions.
+
+20261221
+--------
+
+Sophie - Looking at precipitate growth in RPV.
